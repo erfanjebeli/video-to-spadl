@@ -1,0 +1,11 @@
+{
+  "match_id": 3869685,
+  "period": 1,
+  "broadcast": "BBC",
+  "source_page": "https://archive.org/details/argentina-vs-france-fifa-world-cup-2022-final",
+  "video_url": "https://archive.org/download/argentina-vs-france-fifa-world-cup-2022-final/1%20Argentina%20v%20France%20-%20BBC%20UHD%20-%20Full%20Coverage.mp4",
+  "kickoff_source_seconds": 4212.0,
+  "reference_half_seconds": 3154.569,
+  "alignment": "Kickoff checked against the actual BBC MP4 frames",
+  "reference": "https://github.com/hudl/open-data/blob/master/data/events/3869685.json"
+}
