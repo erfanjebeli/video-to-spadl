@@ -65,8 +65,14 @@ def setup(args):
     requirements = ["gdown==5.2.0", "timm==1.0.32", "SoccerNet", "wandb", "tabulate", "openpyxl",
                     "pandas>=2,<3", "scipy", "opencv-python<5"]
     if not args.spot_only:
-        requirements += ["boxmot==15.0.2", "ultralytics==8.3.184", "albumentations==2.0.8"]
+        requirements += ["ultralytics==8.3.184", "albumentations==2.0.8"]
     subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *requirements], check=True)
+    if not args.spot_only:
+        # The pinned BoxMOT wheel is pure Python. Its <=3.13 metadata rejects
+        # Python 3.13 patch releases, including the current Colab interpreter.
+        compatibility = ["--ignore-requires-python"] if sys.version_info[:2] == (3, 13) else []
+        subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *compatibility,
+                        "boxmot==15.0.2"], check=True)
 
     args.root.mkdir(parents=True, exist_ok=True)
     args.cache.mkdir(parents=True, exist_ok=True)
