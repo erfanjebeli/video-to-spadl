@@ -27,31 +27,31 @@ def make_notebook():
 
 Run T-DEED for event marks and Eagle for estimated pitch locations and track IDs. The default benchmark is Argentina–France on 18 December 2022, StatsBomb match `3869685`. The annotated first half runs from kickoff to **52:34.569**, including stoppage time.
 
-1. Choose a GPU in **Runtime → Change runtime type**. Upload a match video with Colab's Files sidebar and set `VIDEO_FILE`, or set `VIDEO_URL` to an authorized direct file download. [FIFA's public replay](https://www.youtube.com/watch?v=RgqKdplLIk4) is a viewing link. [OpenSportsLab's research dataset](https://huggingface.co/datasets/OpenSportsLab/rule-based-headers-FWC2022) lists a file for the final and requires approved access.
-2. Set `KICKOFF_VIDEO_TIME` from the video timeline. A kickoff-aligned file can use zero. Use `HALF_END_VIDEO_TIME` if the recording's halftime whistle differs from the default.
-3. Run setup and the report cell. `RUN_SMOKE_TEST` limits the run to the first 30 seconds. Outputs appear under `/content/`. To preserve them across VM resets, grant this notebook access to the Colab Secret `SPADL_GITHUB_TOKEN`, using a credential with write access to the repository. Keep the same input bytes and analysis settings to resume saved chunks. Checkpoints and reports appear on the public `colab-results` branch.
+1. Choose a GPU in **Runtime → Change runtime type**. The notebook is configured for the BBC coverage MP4 from the [Internet Archive match collection](https://archive.org/details/argentina-vs-france-fifa-world-cup-2022-final). For a different recording, set `VIDEO_FILE`, `VIDEO_URL`, and `KICKOFF_VIDEO_TIME` to match that file.
+2. Run setup and **Start or resume the first-half report**. The report uses Colab's temporary `/content/` filesystem. `RUN_SMOKE_TEST` limits the run to 30 seconds.
+3. **Check progress** shows completed chunks. **Download report and checkpoints** exports the current results for GitHub backup. The next run restores saved chunks from the public `colab-results` branch if the source and settings match. A Colab Secret named `SPADL_GITHUB_TOKEN` can also enable direct writes to the branch.
 
 Event annotations are supplied by [StatsBomb Open Data](https://github.com/hudl/open-data/blob/master/data/events/3869685.json). The evaluation compares shared labels on the selected timeline. The workbook identifies the source of each event table.
         """),
         cell("config", "code", """
 from pathlib import Path
 import os
-import shutil
 import subprocess
 import sys
 from urllib.request import urlopen
 
 from google.colab import userdata
 
-VIDEO_FILE = Path('/content/argentina-france-2022.mp4')
-VIDEO_URL = ''                # Optional direct video file URL
+VIDEO_FILE = Path('/content/argentina-france-2022-bbc.mp4')
+VIDEO_URL = ('https://archive.org/download/argentina-vs-france-fifa-world-cup-2022-final/'
+             '1%20Argentina%20v%20France%20-%20BBC%20UHD%20-%20Full%20Coverage.mp4')
 OUTPUT = Path('/content/argentina-france-2022-first-half')
 MODEL_CACHE = Path('/content/video-model-cache')
 MODEL_ROOT = Path('/content/video-models')
 PROJECT = Path('/content/video-to-spadl-colab')
 GITHUB_REPOSITORY = 'erfanjebeli/video-to-spadl'  # Set to '' for local results only
 
-KICKOFF_VIDEO_TIME = 0.0   # Seconds from beginning of the video file
+KICKOFF_VIDEO_TIME = 4212.0  # Seconds from beginning of the BBC MP4
 HALF_END_VIDEO_TIME = None # Replace with the whistle time in seconds if needed
 REFERENCE_HALF_SECONDS = 52 * 60 + 34.569
 MATCH_ID = 3869685
@@ -72,12 +72,11 @@ end_time = HALF_END_VIDEO_TIME if HALF_END_VIDEO_TIME is not None else KICKOFF_V
 if VIDEO_URL and not VIDEO_FILE.is_file():
     VIDEO_FILE.parent.mkdir(parents=True, exist_ok=True)
     partial = VIDEO_FILE.with_suffix(VIDEO_FILE.suffix + '.download')
-    with urlopen(VIDEO_URL, timeout=60) as response:
-        content_type = response.headers.get_content_type()
-        if not (content_type.startswith('video/') or content_type == 'application/octet-stream'):
-            raise ValueError(f'VIDEO_URL must return a downloadable video file. Received {content_type}.')
-        with partial.open('wb') as file:
-            shutil.copyfileobj(response, file)
+    print(f'Downloading {VIDEO_FILE.name} into Colab temporary storage.', flush=True)
+    subprocess.run(['curl', '--fail', '--location', '--retry', '5', '--continue-at', '-',
+                    '--output', str(partial), VIDEO_URL], check=True)
+    subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
+                    '-show_entries', 'stream=width,height,r_frame_rate', str(partial)], check=True)
     partial.replace(VIDEO_FILE)
 if not VIDEO_FILE.is_file():
     raise FileNotFoundError(f'Upload your match file to {VIDEO_FILE} or provide its direct download URL.')
@@ -87,7 +86,7 @@ if GITHUB_REPOSITORY:
     try:
         github_token = userdata.get('SPADL_GITHUB_TOKEN')
     except (userdata.SecretNotFoundError, userdata.NotebookAccessError):
-        print('GitHub sync is off. Results will be saved in this Colab VM.')
+        print('Use the checkpoint download cell to back up this run through GitHub.')
         """),
         cell("install", "code", """
 #@title Install the models and notebook code
@@ -110,6 +109,39 @@ if SPOT_ONLY:
 subprocess.run(setup, cwd=PROJECT, check=True)
         """, cellView="form"),
         cell("run", "code", """
+#@title Start or resume the first-half report
+from io import BytesIO
+from urllib.error import HTTPError
+from zipfile import ZipFile
+
+report_dir = OUTPUT / 'smoke-test' if RUN_SMOKE_TEST else OUTPUT
+report_dir.mkdir(parents=True, exist_ok=True)
+report_log = report_dir / 'run.log'
+
+def restore_public_checkpoints():
+    if not GITHUB_REPOSITORY or github_token:
+        return
+    branch = f'https://codeload.github.com/{GITHUB_REPOSITORY}/zip/refs/heads/colab-results'
+    try:
+        with urlopen(branch, timeout=60) as response:
+            data = response.read()
+    except HTTPError as error:
+        if error.code != 404:
+            raise
+        return
+    root = f'output/colab/{GAME_ID}-period-{PERIOD}/'
+    with ZipFile(BytesIO(data)) as archive:
+        for name in archive.namelist():
+            if root not in name:
+                continue
+            digest, directory, file = (name.split(root, 1)[1].split('/') + ['', ''])[:3]
+            if len(digest) != 16 or directory != 'checkpoints' or not file.startswith('chunk-') or not file.endswith('.json'):
+                continue
+            path = report_dir / 'checkpoints' / digest / file
+            path.parent.mkdir(parents=True, exist_ok=True)
+            if not path.exists():
+                path.write_bytes(archive.read(name))
+
 def run_report(output, end):
     command = [sys.executable, '-u', '-m', 'colab.half_report', '--video', str(VIDEO_FILE),
                '--start', str(KICKOFF_VIDEO_TIME), '--end', str(end), '--output', str(output),
@@ -128,25 +160,65 @@ def run_report(output, end):
     if GITHUB_REPOSITORY and github_token:
         command += ['--github-repository', GITHUB_REPOSITORY]
         environment['SPADL_GITHUB_TOKEN'] = github_token
-    subprocess.run(command, cwd=PROJECT, check=True, env=environment)
+    with report_log.open('w', encoding='utf-8') as log:
+        return subprocess.Popen(command, cwd=PROJECT, env=environment, stdout=log, stderr=subprocess.STDOUT)
 
-report_dir = OUTPUT / 'smoke-test' if RUN_SMOKE_TEST else OUTPUT
-run_report(report_dir, min(end_time, KICKOFF_VIDEO_TIME + 30) if RUN_SMOKE_TEST else end_time)
+if 'report_process' in globals() and report_process.poll() is None:
+    print(f'Report already running (PID {report_process.pid}).')
+else:
+    restore_public_checkpoints()
+    report_process = run_report(report_dir, min(end_time, KICKOFF_VIDEO_TIME + 30) if RUN_SMOKE_TEST else end_time)
+    print(f'Report started (PID {report_process.pid}). Use the progress and backup cells below.')
+        """),
+        cell("status", "code", """
+#@title Check progress
+completed = list(report_dir.glob('checkpoints/*/chunk-*.json'))
+print(f'{len(completed)} saved chunks, process status: {report_process.poll()} (None means running)')
+if report_log.exists():
+    print(chr(10).join(report_log.read_text(encoding='utf-8', errors='replace').splitlines()[-15:]))
+        """),
+        cell("backup", "code", """
+#@title Download report and checkpoints
+from datetime import datetime, timezone
+from google.colab import files
+from zipfile import ZIP_DEFLATED, ZipFile
+
+run_configs = sorted(report_dir.glob('checkpoints/*/run_config.json'), key=lambda p: p.stat().st_mtime)
+if run_configs:
+    current = run_configs[-1].parent
+    prefix = f'output/colab/{GAME_ID}-period-{PERIOD}/{current.name}'
+    stamp = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
+    bundle = Path('/content') / f'spadl-backup-{stamp}.zip'
+    with ZipFile(bundle, 'w', compression=ZIP_DEFLATED) as archive:
+        archive.write(run_configs[-1], f'{prefix}/checkpoints/run_config.json')
+        for checkpoint in sorted(current.glob('chunk-*.json')):
+            archive.write(checkpoint, f'{prefix}/checkpoints/{checkpoint.name}')
+        if report_process.poll() == 0:
+            for name in ('spadl.xlsx', 'actions.csv', 'events.json', 'spadl.notes.json'):
+                archive.write(report_dir / name, f'{prefix}/{name}')
+    print(f'Checkpoint bundle ready: {bundle.name}')
+    files.download(str(bundle))
+else:
+    print('No chunk state to back up yet.')
         """),
         cell("output", "code", """
+#@title Show the report and StatsBomb comparison
 import json
 import pandas as pd
 from IPython.display import display
 
-summary = json.loads((report_dir / 'spadl.notes.json').read_text())
-display(summary)
 workbook_path = report_dir / 'spadl.xlsx'
-with pd.ExcelFile(workbook_path) as workbook:
-    display(pd.read_excel(workbook, sheet_name='actions', nrows=15)[
-        ['time_seconds', 'type_name', 'tdeed_confidence', 'team_track_key', 'player_track_key', 'review_reasons']])
-    if 'evaluation' in workbook.sheet_names:
-        display(pd.read_excel(workbook, sheet_name='evaluation'))
-print(f'Workbook, CSV and detection JSON are saved in {report_dir}')
+if report_process.poll() != 0 or not workbook_path.is_file():
+    print('The full report is pending. Run Check progress to see the latest status.')
+else:
+    summary = json.loads((report_dir / 'spadl.notes.json').read_text())
+    display(summary)
+    with pd.ExcelFile(workbook_path) as workbook:
+        display(pd.read_excel(workbook, sheet_name='actions', nrows=15)[
+            ['time_seconds', 'type_name', 'tdeed_confidence', 'team_track_key', 'player_track_key', 'review_reasons']])
+        if 'evaluation' in workbook.sheet_names:
+            display(pd.read_excel(workbook, sheet_name='evaluation'))
+    print(f'Workbook, CSV and detection JSON are saved in {report_dir}')
         """),
         cell("interpret", "markdown", """
 ## Reading the output
