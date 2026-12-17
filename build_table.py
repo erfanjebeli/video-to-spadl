@@ -13,11 +13,6 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "Eagle"))
-
-from eagle.orient import image_left_is_eagle_right, to_image_left_origin
-
 FIELD_LENGTH = 105.0
 FIELD_WIDTH = 68.0
 GOAL_MOUTH_Y = 34.0
@@ -122,7 +117,7 @@ def median(values):
     return ordered[len(ordered) // 2]
 
 
-def side_by_goalkeeper(processed, team_mapping, mirror):
+def side_by_goalkeeper(processed, team_mapping, pitch_point):
     """Map each Eagle color group to left or right from where its goalkeeper stands.
 
     Left means the goal at x = 0. A keeper standing past the halfway line belongs
@@ -133,7 +128,7 @@ def side_by_goalkeeper(processed, team_mapping, mirror):
         for person in people(frame):
             if person["type"] != "Goalkeeper":
                 continue
-            point = to_image_left_origin(person["point"], mirror)
+            point = pitch_point(person["point"])
             tracks.setdefault(person["id"], []).append(point)
 
     sides = {}
@@ -165,7 +160,8 @@ def nearest_person(frame, ball):
     return chosen, distance
 
 
-def build(video_stem, tdeed_path, eagle_dir, output_path, period_id, fps, frame_width=None):
+def build_actions(video_stem, tdeed_path, eagle_dir, period_id, fps, frame_width=None,
+                  *, native_axes=False, max_actor_distance=None):
     eagle_dir = Path(eagle_dir)
     processed = load_json(eagle_dir / "processed_data.json")
     raw = load_json(eagle_dir / "raw_coordinates.json")
@@ -181,13 +177,23 @@ def build(video_stem, tdeed_path, eagle_dir, output_path, period_id, fps, frame_
             for point in (frame.get("Keypoints") or {}).values():
                 if isinstance(point, (list, tuple)) and point:
                     capture_width = max(capture_width, float(point[0]))
-    mirror = image_left_is_eagle_right(raw, capture_width)
-    if mirror is None:
+    if native_axes:
         mirror = False
-        origin = "unknown_kept_eagle_axes"
+        origin = "eagle_native_axes"
+
+        def pitch_point(point):
+            return point
     else:
-        origin = "image_left_goal_is_x0"
-    sides = side_by_goalkeeper(processed, team_mapping, mirror)
+        root = Path(__file__).resolve().parents[1]
+        sys.path.insert(0, str(root / "Eagle"))
+        from eagle.orient import image_left_is_eagle_right, to_image_left_origin
+
+        mirror = image_left_is_eagle_right(raw, capture_width)
+        origin = "unknown_kept_eagle_axes" if mirror is None else "image_left_goal_is_x0"
+
+        def pitch_point(point):
+            return to_image_left_origin(point, bool(mirror))
+    sides = side_by_goalkeeper(processed, team_mapping, pitch_point)
     if len(sides) == 1:
         known_team, known_side = next(iter(sides.items()))
         other_side = "right" if known_side == "left" else "left"
@@ -205,13 +211,15 @@ def build(video_stem, tdeed_path, eagle_dir, output_path, period_id, fps, frame_
         start_eagle = ball_point(processed[start_frame])
         end_eagle = ball_point(processed[end_frame]) if end_frame is not None and 0 <= end_frame < len(processed) else None
         actor, distance = nearest_person(processed[start_frame], start_eagle)
+        if max_actor_distance is not None and distance is not None and distance > max_actor_distance:
+            actor = None
         eagle_team = team_mapping.get(actor["id"]) if actor else None
         team_id = eagle_team
         team_name = None if eagle_team is None else f"team_{eagle_team}"
         team_side = sides.get(eagle_team)
 
-        start = to_image_left_origin(start_eagle, mirror)
-        end = to_image_left_origin(end_eagle, mirror)
+        start = pitch_point(start_eagle)
+        end = pitch_point(end_eagle)
         label = str(event["label"])
         rows.append(
             {
@@ -250,9 +258,6 @@ def build(video_stem, tdeed_path, eagle_dir, output_path, period_id, fps, frame_
         )
 
     frame = pd.DataFrame(rows, columns=COLUMNS)
-    output_path = Path(output_path)
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    frame.to_excel(output_path, sheet_name="actions", index=False)
     notes = {
         "origin": origin,
         "mirrored": bool(mirror),
@@ -263,5 +268,13 @@ def build(video_stem, tdeed_path, eagle_dir, output_path, period_id, fps, frame_
         "fps": fps,
         "frames": len(processed),
     }
+    return frame, notes
+
+
+def build(video_stem, tdeed_path, eagle_dir, output_path, period_id, fps, frame_width=None):
+    frame, notes = build_actions(video_stem, tdeed_path, eagle_dir, period_id, fps, frame_width)
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    frame.to_excel(output_path, sheet_name="actions", index=False)
     output_path.with_suffix(".notes.json").write_text(json.dumps(notes, indent=2), encoding="utf-8")
     return output_path, frame
