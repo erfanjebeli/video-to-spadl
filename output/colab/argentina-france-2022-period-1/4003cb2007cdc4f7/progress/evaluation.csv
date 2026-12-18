@@ -1,7 +1,7 @@
 label,predictions,reference_events,matched,extra_detections,missed_reference,precision,recall,f1,mean_absolute_time_error_seconds
-PASS,161,141,62,99,79,0.38509316770186336,0.4397163120567376,0.4105960264900662,0.48785483870967744
+PASS,170,150,64,106,86,0.3764705882352941,0.4266666666666667,0.4,0.487421875
 CROSS,2,4,0,2,4,0.0,0.0,0.0,
-THROW IN,9,3,0,9,3,0.0,0.0,0.0,
+THROW IN,11,4,0,11,4,0.0,0.0,0.0,
 FREE KICK,0,10,0,0,10,,0.0,0.0,
 SHOT,6,2,0,6,2,0.0,0.0,0.0,
 GOAL,3,0,0,3,0,0.0,,0.0,
