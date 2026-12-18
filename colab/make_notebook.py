@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ("build_table.py", "colab/half_report.py", "colab/github_results.py", "colab/model_worker.py",
-           "colab/reference.py", "colab/setup_models.py")
+           "colab/reference.py", "colab/setup_models.py", "colab/checkpoint_monitor.py")
 
 
 def cell(id_, kind, text, **metadata):
@@ -29,7 +29,7 @@ Run T-DEED for event marks and Eagle for estimated pitch locations and track IDs
 
 1. Choose a GPU in **Runtime → Change runtime type**. The notebook is configured for the BBC coverage MP4 from the [Internet Archive match collection](https://archive.org/details/argentina-vs-france-fifa-world-cup-2022-final). For a different recording, set `VIDEO_FILE`, `VIDEO_URL`, and `KICKOFF_VIDEO_TIME` to match that file.
 2. Run setup and **Start or resume the first-half report**. Video chunks are read directly into Colab's temporary `/content/` filesystem. `RUN_SMOKE_TEST` limits the run to 30 seconds. The event timing report is exported before adding pitch coordinates with Eagle.
-3. With a Colab Secret named `SPADL_GITHUB_TOKEN`, **Monitor and back up the report** verifies automatic writes to the results branch and disconnects the GPU after completion. Without that secret, run **Download report and checkpoints** periodically as a standalone cell. The next run restores saved chunks from the public `colab-results` branch when the source and settings match.
+3. With a Colab Secret named `SPADL_GITHUB_TOKEN` or a temporary `/content/spadl-relay-connection.json` from the local checkpoint relay, **Monitor and back up the report** verifies automatic writes to the results branch and disconnects the GPU after completion. Otherwise, run **Download report and checkpoints** periodically as a standalone cell. The next run restores saved chunks from the public `colab-results` branch when the source and settings match.
 
 Event annotations are supplied by [StatsBomb Open Data](https://github.com/hudl/open-data/blob/master/data/events/3869685.json). The evaluation compares shared labels on the selected timeline. The workbook identifies the source of each event table.
         """),
@@ -210,6 +210,12 @@ backup_results()
 import hashlib
 import time
 from IPython.display import clear_output
+
+relay_connection = Path('/content/spadl-relay-connection.json')
+if relay_connection.is_file() and not github_token:
+    sys.path.insert(0, str(PROJECT))
+    from colab.checkpoint_monitor import monitor_relay
+    monitor_relay(report_process, report_dir, report_log, GAME_ID, PERIOD, GITHUB_REPOSITORY, relay_connection)
 
 exit_code = report_process.poll()
 while github_token and exit_code is None:
