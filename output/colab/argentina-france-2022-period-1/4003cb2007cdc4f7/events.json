@@ -1,0 +1,7319 @@
+{
+  "predictions": [
+    {
+      "frame": 34,
+      "label": "PASS",
+      "confidence": 0.3249511719,
+      "time_seconds": 1.36,
+      "chunk_id": 1
+    },
+    {
+      "frame": 38,
+      "label": "HIGH PASS",
+      "confidence": 0.564453125,
+      "time_seconds": 1.52,
+      "chunk_id": 1
+    },
+    {
+      "frame": 150,
+      "label": "OUT",
+      "confidence": 0.4133300781,
+      "time_seconds": 6.0,
+      "chunk_id": 1
+    },
+    {
+      "frame": 174,
+      "label": "OUT",
+      "confidence": 0.7237548828,
+      "time_seconds": 6.96,
+      "chunk_id": 1
+    },
+    {
+      "frame": 380,
+      "label": "THROW IN",
+      "confidence": 0.9833984375,
+      "time_seconds": 15.2,
+      "chunk_id": 1
+    },
+    {
+      "frame": 404,
+      "label": "DRIVE",
+      "confidence": 0.5375366211,
+      "time_seconds": 16.16,
+      "chunk_id": 1
+    },
+    {
+      "frame": 764,
+      "label": "PASS",
+      "confidence": 0.8673095703,
+      "time_seconds": 30.56,
+      "chunk_id": 1
+    },
+    {
+      "frame": 840,
+      "label": "PASS",
+      "confidence": 0.7109375,
+      "time_seconds": 33.6,
+      "chunk_id": 1
+    },
+    {
+      "frame": 930,
+      "label": "PASS",
+      "confidence": 0.4357299805,
+      "time_seconds": 37.2,
+      "chunk_id": 1
+    },
+    {
+      "frame": 954,
+      "label": "PASS",
+      "confidence": 0.7585449219,
+      "time_seconds": 38.16,
+      "chunk_id": 1
+    },
+    {
+      "frame": 984,
+      "label": "DRIVE",
+      "confidence": 0.5239257812,
+      "time_seconds": 39.36,
+      "chunk_id": 1
+    },
+    {
+      "frame": 1054,
+      "label": "PASS",
+      "confidence": 0.8453369141,
+      "time_seconds": 42.16,
+      "chunk_id": 1
+    },
+    {
+      "frame": 1114,
+      "label": "PASS",
+      "confidence": 0.5236002803,
+      "time_seconds": 44.56,
+      "chunk_id": 1
+    },
+    {
+      "frame": 1190,
+      "label": "OUT",
+      "confidence": 0.391418457,
+      "time_seconds": 47.6,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1214,
+      "label": "OUT",
+      "confidence": 0.6384277344,
+      "time_seconds": 48.56,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1238,
+      "label": "OUT",
+      "confidence": 0.5414428711,
+      "time_seconds": 49.52,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1496,
+      "label": "THROW IN",
+      "confidence": 0.4560546875,
+      "time_seconds": 59.84,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1520,
+      "label": "PASS",
+      "confidence": 0.3467102051,
+      "time_seconds": 60.8,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1560,
+      "label": "DRIVE",
+      "confidence": 0.4150390625,
+      "time_seconds": 62.4,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1592,
+      "label": "PASS",
+      "confidence": 0.4784545898,
+      "time_seconds": 63.68,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1726,
+      "label": "PASS",
+      "confidence": 0.3822937012,
+      "time_seconds": 69.04,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1764,
+      "label": "PASS",
+      "confidence": 0.7109375,
+      "time_seconds": 70.56,
+      "chunk_id": 2
+    },
+    {
+      "frame": 1912,
+      "label": "PASS",
+      "confidence": 0.7067871094,
+      "time_seconds": 76.48,
+      "chunk_id": 2
+    },
+    {
+      "frame": 2024,
+      "label": "PASS",
+      "confidence": 0.8302001953,
+      "time_seconds": 80.96,
+      "chunk_id": 2
+    },
+    {
+      "frame": 2072,
+      "label": "PASS",
+      "confidence": 0.5041503906,
+      "time_seconds": 82.88,
+      "chunk_id": 2
+    },
+    {
+      "frame": 2120,
+      "label": "DRIVE",
+      "confidence": 0.3533630371,
+      "time_seconds": 84.8,
+      "chunk_id": 2
+    },
+    {
+      "frame": 2164,
+      "label": "HIGH PASS",
+      "confidence": 0.9191894531,
+      "time_seconds": 86.56,
+      "chunk_id": 2
+    },
+    {
+      "frame": 2260,
+      "label": "PASS",
+      "confidence": 0.3094482422,
+      "time_seconds": 90.4,
+      "chunk_id": 3
+    },
+    {
+      "frame": 2358,
+      "label": "DRIVE",
+      "confidence": 0.3133544922,
+      "time_seconds": 94.32,
+      "chunk_id": 3
+    },
+    {
+      "frame": 2392,
+      "label": "DRIVE",
+      "confidence": 0.4711303711,
+      "time_seconds": 95.68,
+      "chunk_id": 3
+    },
+    {
+      "frame": 2420,
+      "label": "PASS",
+      "confidence": 0.3219604492,
+      "time_seconds": 96.8,
+      "chunk_id": 3
+    },
+    {
+      "frame": 2870,
+      "label": "PASS",
+      "confidence": 0.7672119141,
+      "time_seconds": 114.8,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3028,
+      "label": "PASS",
+      "confidence": 0.8498535156,
+      "time_seconds": 121.12,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3088,
+      "label": "PASS",
+      "confidence": 0.4666748047,
+      "time_seconds": 123.52,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3114,
+      "label": "OUT",
+      "confidence": 0.3163757324,
+      "time_seconds": 124.56,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3138,
+      "label": "OUT",
+      "confidence": 0.4433746338,
+      "time_seconds": 125.52,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3162,
+      "label": "OUT",
+      "confidence": 0.3647918701,
+      "time_seconds": 126.48,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3250,
+      "label": "THROW IN",
+      "confidence": 0.8907470703,
+      "time_seconds": 130.0,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3282,
+      "label": "DRIVE",
+      "confidence": 0.3106689453,
+      "time_seconds": 131.28,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3340,
+      "label": "PASS",
+      "confidence": 0.6432291865,
+      "time_seconds": 133.6,
+      "chunk_id": 3
+    },
+    {
+      "frame": 3378,
+      "label": "DRIVE",
+      "confidence": 0.31640625,
+      "time_seconds": 135.12,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3396,
+      "label": "PASS",
+      "confidence": 0.5542602539,
+      "time_seconds": 135.84,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3624,
+      "label": "PASS",
+      "confidence": 0.3348693848,
+      "time_seconds": 144.96,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3654,
+      "label": "PASS",
+      "confidence": 0.3524780273,
+      "time_seconds": 146.16,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3676,
+      "label": "DRIVE",
+      "confidence": 0.4610290527,
+      "time_seconds": 147.04,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3686,
+      "label": "SHOT",
+      "confidence": 0.6727294922,
+      "time_seconds": 147.44,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3722,
+      "label": "SHOT",
+      "confidence": 0.9050292969,
+      "time_seconds": 148.88,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3738,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.3625488281,
+      "time_seconds": 149.52,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3754,
+      "label": "GOAL",
+      "confidence": 0.8829345703,
+      "time_seconds": 150.16,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3884,
+      "label": "PASS",
+      "confidence": 0.3306274414,
+      "time_seconds": 155.36,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3902,
+      "label": "DRIVE",
+      "confidence": 0.5141601562,
+      "time_seconds": 156.08,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3920,
+      "label": "PASS",
+      "confidence": 0.5802001953,
+      "time_seconds": 156.8,
+      "chunk_id": 4
+    },
+    {
+      "frame": 3946,
+      "label": "DRIVE",
+      "confidence": 0.4016113281,
+      "time_seconds": 157.84,
+      "chunk_id": 4
+    },
+    {
+      "frame": 4000,
+      "label": "PASS",
+      "confidence": 0.3711242676,
+      "time_seconds": 160.0,
+      "chunk_id": 4
+    },
+    {
+      "frame": 4050,
+      "label": "HIGH PASS",
+      "confidence": 0.4328384399,
+      "time_seconds": 162.0,
+      "chunk_id": 4
+    },
+    {
+      "frame": 4456,
+      "label": "HIGH PASS",
+      "confidence": 0.4808044434,
+      "time_seconds": 178.24,
+      "chunk_id": 4
+    },
+    {
+      "frame": 4480,
+      "label": "HIGH PASS",
+      "confidence": 0.871419251,
+      "time_seconds": 179.2,
+      "chunk_id": 4
+    },
+    {
+      "frame": 4614,
+      "label": "DRIVE",
+      "confidence": 0.3936767578,
+      "time_seconds": 184.56,
+      "chunk_id": 5
+    },
+    {
+      "frame": 4676,
+      "label": "PASS",
+      "confidence": 0.7430419922,
+      "time_seconds": 187.04,
+      "chunk_id": 5
+    },
+    {
+      "frame": 4700,
+      "label": "DRIVE",
+      "confidence": 0.6470947266,
+      "time_seconds": 188.0,
+      "chunk_id": 5
+    },
+    {
+      "frame": 4734,
+      "label": "PASS",
+      "confidence": 0.6516723633,
+      "time_seconds": 189.36,
+      "chunk_id": 5
+    },
+    {
+      "frame": 4768,
+      "label": "DRIVE",
+      "confidence": 0.3086853027,
+      "time_seconds": 190.72,
+      "chunk_id": 5
+    },
+    {
+      "frame": 4792,
+      "label": "DRIVE",
+      "confidence": 0.3883666992,
+      "time_seconds": 191.68,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5398,
+      "label": "DRIVE",
+      "confidence": 0.3186645508,
+      "time_seconds": 215.92,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5432,
+      "label": "PASS",
+      "confidence": 0.5413818359,
+      "time_seconds": 217.28,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5502,
+      "label": "PASS",
+      "confidence": 0.6856689453,
+      "time_seconds": 220.08,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5546,
+      "label": "PASS",
+      "confidence": 0.7320556641,
+      "time_seconds": 221.84,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5584,
+      "label": "DRIVE",
+      "confidence": 0.3459472656,
+      "time_seconds": 223.36,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5616,
+      "label": "PASS",
+      "confidence": 0.5838215947,
+      "time_seconds": 224.64,
+      "chunk_id": 5
+    },
+    {
+      "frame": 5668,
+      "label": "PASS",
+      "confidence": 0.5678710938,
+      "time_seconds": 226.72,
+      "chunk_id": 6
+    },
+    {
+      "frame": 5756,
+      "label": "DRIVE",
+      "confidence": 0.4522094727,
+      "time_seconds": 230.24,
+      "chunk_id": 6
+    },
+    {
+      "frame": 5812,
+      "label": "DRIVE",
+      "confidence": 0.300567627,
+      "time_seconds": 232.48,
+      "chunk_id": 6
+    },
+    {
+      "frame": 5864,
+      "label": "PASS",
+      "confidence": 0.4583740234,
+      "time_seconds": 234.56,
+      "chunk_id": 6
+    },
+    {
+      "frame": 5874,
+      "label": "HIGH PASS",
+      "confidence": 0.6278076172,
+      "time_seconds": 234.96,
+      "chunk_id": 6
+    },
+    {
+      "frame": 5932,
+      "label": "HIGH PASS",
+      "confidence": 0.3372573853,
+      "time_seconds": 237.28,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6138,
+      "label": "OUT",
+      "confidence": 0.442199707,
+      "time_seconds": 245.52,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6172,
+      "label": "OUT",
+      "confidence": 0.40625,
+      "time_seconds": 246.88,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6302,
+      "label": "THROW IN",
+      "confidence": 0.9431152344,
+      "time_seconds": 252.08,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6394,
+      "label": "THROW IN",
+      "confidence": 0.7344970703,
+      "time_seconds": 255.76,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6428,
+      "label": "DRIVE",
+      "confidence": 0.4318237305,
+      "time_seconds": 257.12,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6454,
+      "label": "PASS",
+      "confidence": 0.7442626953,
+      "time_seconds": 258.16,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6516,
+      "label": "PASS",
+      "confidence": 0.6525878906,
+      "time_seconds": 260.64,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6572,
+      "label": "PASS",
+      "confidence": 0.7435302734,
+      "time_seconds": 262.88,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6620,
+      "label": "PASS",
+      "confidence": 0.4293823242,
+      "time_seconds": 264.8,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6644,
+      "label": "DRIVE",
+      "confidence": 0.3354492188,
+      "time_seconds": 265.76,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6716,
+      "label": "PASS",
+      "confidence": 0.4799804688,
+      "time_seconds": 268.64,
+      "chunk_id": 6
+    },
+    {
+      "frame": 6838,
+      "label": "DRIVE",
+      "confidence": 0.3533935547,
+      "time_seconds": 273.52,
+      "chunk_id": 7
+    },
+    {
+      "frame": 6858,
+      "label": "PASS",
+      "confidence": 0.391418457,
+      "time_seconds": 274.32,
+      "chunk_id": 7
+    },
+    {
+      "frame": 6940,
+      "label": "DRIVE",
+      "confidence": 0.4393920898,
+      "time_seconds": 277.6,
+      "chunk_id": 7
+    },
+    {
+      "frame": 6970,
+      "label": "SHOT",
+      "confidence": 0.9694824219,
+      "time_seconds": 278.8,
+      "chunk_id": 7
+    },
+    {
+      "frame": 6996,
+      "label": "GOAL",
+      "confidence": 0.588684082,
+      "time_seconds": 279.84,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7214,
+      "label": "PASS",
+      "confidence": 0.4000244141,
+      "time_seconds": 288.56,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7248,
+      "label": "DRIVE",
+      "confidence": 0.4259643555,
+      "time_seconds": 289.92,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7268,
+      "label": "PASS",
+      "confidence": 0.4573364258,
+      "time_seconds": 290.72,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7292,
+      "label": "PASS",
+      "confidence": 0.7166748047,
+      "time_seconds": 291.68,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7324,
+      "label": "DRIVE",
+      "confidence": 0.5433349609,
+      "time_seconds": 292.96,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7356,
+      "label": "PASS",
+      "confidence": 0.7132568359,
+      "time_seconds": 294.24,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7384,
+      "label": "DRIVE",
+      "confidence": 0.6251220703,
+      "time_seconds": 295.36,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7400,
+      "label": "PASS",
+      "confidence": 0.8303222656,
+      "time_seconds": 296.0,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7476,
+      "label": "PASS",
+      "confidence": 0.3056640625,
+      "time_seconds": 299.04,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7490,
+      "label": "OUT",
+      "confidence": 0.3457813263,
+      "time_seconds": 299.6,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7526,
+      "label": "DRIVE",
+      "confidence": 0.3568725586,
+      "time_seconds": 301.04,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7556,
+      "label": "PASS",
+      "confidence": 0.4306640625,
+      "time_seconds": 302.24,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7590,
+      "label": "DRIVE",
+      "confidence": 0.3469848633,
+      "time_seconds": 303.6,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7614,
+      "label": "PASS",
+      "confidence": 0.7906494141,
+      "time_seconds": 304.56,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7664,
+      "label": "DRIVE",
+      "confidence": 0.3994140625,
+      "time_seconds": 306.56,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7696,
+      "label": "PASS",
+      "confidence": 0.8134765625,
+      "time_seconds": 307.84,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7758,
+      "label": "PASS",
+      "confidence": 0.6212158203,
+      "time_seconds": 310.32,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7802,
+      "label": "PASS",
+      "confidence": 0.4774780273,
+      "time_seconds": 312.08,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7832,
+      "label": "PASS",
+      "confidence": 0.4259033203,
+      "time_seconds": 313.28,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7864,
+      "label": "DRIVE",
+      "confidence": 0.3706054688,
+      "time_seconds": 314.56,
+      "chunk_id": 7
+    },
+    {
+      "frame": 7884,
+      "label": "PASS",
+      "confidence": 0.4937133789,
+      "time_seconds": 315.36,
+      "chunk_id": 8
+    },
+    {
+      "frame": 7926,
+      "label": "OUT",
+      "confidence": 0.4408569336,
+      "time_seconds": 317.04,
+      "chunk_id": 8
+    },
+    {
+      "frame": 7950,
+      "label": "OUT",
+      "confidence": 0.5805664062,
+      "time_seconds": 318.0,
+      "chunk_id": 8
+    },
+    {
+      "frame": 7974,
+      "label": "PASS",
+      "confidence": 0.6047973633,
+      "time_seconds": 318.96,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8014,
+      "label": "DRIVE",
+      "confidence": 0.3083496094,
+      "time_seconds": 320.56,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8106,
+      "label": "PASS",
+      "confidence": 0.3432617188,
+      "time_seconds": 324.24,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8130,
+      "label": "PASS",
+      "confidence": 0.8594970703,
+      "time_seconds": 325.2,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8168,
+      "label": "DRIVE",
+      "confidence": 0.4057006836,
+      "time_seconds": 326.72,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8196,
+      "label": "HIGH PASS",
+      "confidence": 0.5807291865,
+      "time_seconds": 327.84,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8198,
+      "label": "PASS",
+      "confidence": 0.3545532227,
+      "time_seconds": 327.92,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8266,
+      "label": "DRIVE",
+      "confidence": 0.3707275391,
+      "time_seconds": 330.64,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8314,
+      "label": "DRIVE",
+      "confidence": 0.5159301758,
+      "time_seconds": 332.56,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8378,
+      "label": "PASS",
+      "confidence": 0.7601318359,
+      "time_seconds": 335.12,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8412,
+      "label": "DRIVE",
+      "confidence": 0.3474731445,
+      "time_seconds": 336.48,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8430,
+      "label": "PASS",
+      "confidence": 0.4763183594,
+      "time_seconds": 337.2,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8480,
+      "label": "PASS",
+      "confidence": 0.6731567383,
+      "time_seconds": 339.2,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8566,
+      "label": "DRIVE",
+      "confidence": 0.3696899414,
+      "time_seconds": 342.64,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8838,
+      "label": "PASS",
+      "confidence": 0.3147583008,
+      "time_seconds": 353.52,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8884,
+      "label": "PASS",
+      "confidence": 0.3203735352,
+      "time_seconds": 355.36,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8952,
+      "label": "PASS",
+      "confidence": 0.4028320312,
+      "time_seconds": 358.08,
+      "chunk_id": 8
+    },
+    {
+      "frame": 8984,
+      "label": "PASS",
+      "confidence": 0.6764323115,
+      "time_seconds": 359.36,
+      "chunk_id": 8
+    },
+    {
+      "frame": 9056,
+      "label": "PASS",
+      "confidence": 0.3726806641,
+      "time_seconds": 362.24,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9094,
+      "label": "DRIVE",
+      "confidence": 0.4149169922,
+      "time_seconds": 363.76,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9110,
+      "label": "PASS",
+      "confidence": 0.4591064453,
+      "time_seconds": 364.4,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9134,
+      "label": "PASS",
+      "confidence": 0.5888671875,
+      "time_seconds": 365.36,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9160,
+      "label": "DRIVE",
+      "confidence": 0.3405151367,
+      "time_seconds": 366.4,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9224,
+      "label": "PASS",
+      "confidence": 0.6178588867,
+      "time_seconds": 368.96,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9248,
+      "label": "DRIVE",
+      "confidence": 0.3837280273,
+      "time_seconds": 369.92,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9272,
+      "label": "DRIVE",
+      "confidence": 0.3125,
+      "time_seconds": 370.88,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9374,
+      "label": "PASS",
+      "confidence": 0.8568115234,
+      "time_seconds": 374.96,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9416,
+      "label": "DRIVE",
+      "confidence": 0.5364379883,
+      "time_seconds": 376.64,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9438,
+      "label": "PASS",
+      "confidence": 0.3228149414,
+      "time_seconds": 377.52,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9474,
+      "label": "PASS",
+      "confidence": 0.7592773438,
+      "time_seconds": 378.96,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9512,
+      "label": "DRIVE",
+      "confidence": 0.5806884766,
+      "time_seconds": 380.48,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9570,
+      "label": "PASS",
+      "confidence": 0.3287658691,
+      "time_seconds": 382.8,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9622,
+      "label": "PASS",
+      "confidence": 0.7739257812,
+      "time_seconds": 384.88,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9656,
+      "label": "DRIVE",
+      "confidence": 0.4492797852,
+      "time_seconds": 386.24,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9712,
+      "label": "PASS",
+      "confidence": 0.5900268555,
+      "time_seconds": 388.48,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9720,
+      "label": "HIGH PASS",
+      "confidence": 0.5380859375,
+      "time_seconds": 388.8,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9776,
+      "label": "DRIVE",
+      "confidence": 0.3174743652,
+      "time_seconds": 391.04,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9840,
+      "label": "DRIVE",
+      "confidence": 0.4122924805,
+      "time_seconds": 393.6,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9874,
+      "label": "PASS",
+      "confidence": 0.6085205078,
+      "time_seconds": 394.96,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9918,
+      "label": "DRIVE",
+      "confidence": 0.3067932129,
+      "time_seconds": 396.72,
+      "chunk_id": 9
+    },
+    {
+      "frame": 9998,
+      "label": "DRIVE",
+      "confidence": 0.3141174316,
+      "time_seconds": 399.92,
+      "chunk_id": 9
+    },
+    {
+      "frame": 10162,
+      "label": "PASS",
+      "confidence": 0.4105224609,
+      "time_seconds": 406.48,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10212,
+      "label": "PASS",
+      "confidence": 0.6126708984,
+      "time_seconds": 408.48,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10348,
+      "label": "PASS",
+      "confidence": 0.8951416016,
+      "time_seconds": 413.92,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10382,
+      "label": "DRIVE",
+      "confidence": 0.3973999023,
+      "time_seconds": 415.28,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10404,
+      "label": "PASS",
+      "confidence": 0.4559326172,
+      "time_seconds": 416.16,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10412,
+      "label": "HIGH PASS",
+      "confidence": 0.448404938,
+      "time_seconds": 416.48,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10472,
+      "label": "PASS",
+      "confidence": 0.3645019531,
+      "time_seconds": 418.88,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10550,
+      "label": "HEADER",
+      "confidence": 0.404510498,
+      "time_seconds": 422.0,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10706,
+      "label": "PASS",
+      "confidence": 0.3099975586,
+      "time_seconds": 428.24,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10732,
+      "label": "PASS",
+      "confidence": 0.8195800781,
+      "time_seconds": 429.28,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10904,
+      "label": "DRIVE",
+      "confidence": 0.5495605469,
+      "time_seconds": 436.16,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10920,
+      "label": "PASS",
+      "confidence": 0.4170532227,
+      "time_seconds": 436.8,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10946,
+      "label": "PASS",
+      "confidence": 0.3495483398,
+      "time_seconds": 437.84,
+      "chunk_id": 10
+    },
+    {
+      "frame": 10982,
+      "label": "DRIVE",
+      "confidence": 0.3480224609,
+      "time_seconds": 439.28,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11002,
+      "label": "PASS",
+      "confidence": 0.4547729492,
+      "time_seconds": 440.08,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11036,
+      "label": "PASS",
+      "confidence": 0.630859375,
+      "time_seconds": 441.44,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11064,
+      "label": "DRIVE",
+      "confidence": 0.4234619141,
+      "time_seconds": 442.56,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11086,
+      "label": "PASS",
+      "confidence": 0.3062133789,
+      "time_seconds": 443.44,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11120,
+      "label": "PASS",
+      "confidence": 0.8493652344,
+      "time_seconds": 444.8,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11216,
+      "label": "DRIVE",
+      "confidence": 0.5437825322,
+      "time_seconds": 448.64,
+      "chunk_id": 10
+    },
+    {
+      "frame": 11330,
+      "label": "DRIVE",
+      "confidence": 0.306060791,
+      "time_seconds": 453.2,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11366,
+      "label": "SHOT",
+      "confidence": 0.6081542969,
+      "time_seconds": 454.64,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11394,
+      "label": "OUT",
+      "confidence": 0.3330688477,
+      "time_seconds": 455.76,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11418,
+      "label": "OUT",
+      "confidence": 0.7565917969,
+      "time_seconds": 456.72,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11438,
+      "label": "OUT",
+      "confidence": 0.3787146674,
+      "time_seconds": 457.52,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11598,
+      "label": "DRIVE",
+      "confidence": 0.4639282227,
+      "time_seconds": 463.92,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11642,
+      "label": "PASS",
+      "confidence": 0.4603271484,
+      "time_seconds": 465.68,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11686,
+      "label": "DRIVE",
+      "confidence": 0.326171875,
+      "time_seconds": 467.44,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11744,
+      "label": "PASS",
+      "confidence": 0.4671630859,
+      "time_seconds": 469.76,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11868,
+      "label": "OUT",
+      "confidence": 0.3528747559,
+      "time_seconds": 474.72,
+      "chunk_id": 11
+    },
+    {
+      "frame": 11896,
+      "label": "OUT",
+      "confidence": 0.385559082,
+      "time_seconds": 475.84,
+      "chunk_id": 11
+    },
+    {
+      "frame": 12518,
+      "label": "CROSS",
+      "confidence": 0.9808349609,
+      "time_seconds": 500.72,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12634,
+      "label": "DRIVE",
+      "confidence": 0.3706054688,
+      "time_seconds": 505.36,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12682,
+      "label": "PASS",
+      "confidence": 0.4525146484,
+      "time_seconds": 507.28,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12736,
+      "label": "PASS",
+      "confidence": 0.6500244141,
+      "time_seconds": 509.44,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12766,
+      "label": "DRIVE",
+      "confidence": 0.461730957,
+      "time_seconds": 510.64,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12806,
+      "label": "CROSS",
+      "confidence": 0.619466126,
+      "time_seconds": 512.24,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12808,
+      "label": "PASS",
+      "confidence": 0.4392089844,
+      "time_seconds": 512.32,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12934,
+      "label": "THROW IN",
+      "confidence": 0.5487365723,
+      "time_seconds": 517.36,
+      "chunk_id": 12
+    },
+    {
+      "frame": 12974,
+      "label": "HEADER",
+      "confidence": 0.5989379883,
+      "time_seconds": 518.96,
+      "chunk_id": 12
+    },
+    {
+      "frame": 13030,
+      "label": "OUT",
+      "confidence": 0.4432373047,
+      "time_seconds": 521.2,
+      "chunk_id": 12
+    },
+    {
+      "frame": 13344,
+      "label": "HIGH PASS",
+      "confidence": 0.3223571777,
+      "time_seconds": 533.76,
+      "chunk_id": 12
+    },
+    {
+      "frame": 13368,
+      "label": "HIGH PASS",
+      "confidence": 0.5966796875,
+      "time_seconds": 534.72,
+      "chunk_id": 12
+    },
+    {
+      "frame": 13526,
+      "label": "HIGH PASS",
+      "confidence": 0.3485107422,
+      "time_seconds": 541.04,
+      "chunk_id": 13
+    },
+    {
+      "frame": 13578,
+      "label": "HEADER",
+      "confidence": 0.5256652832,
+      "time_seconds": 543.12,
+      "chunk_id": 13
+    },
+    {
+      "frame": 14450,
+      "label": "THROW IN",
+      "confidence": 0.3685302734,
+      "time_seconds": 578.0,
+      "chunk_id": 13
+    },
+    {
+      "frame": 15852,
+      "label": "THROW IN",
+      "confidence": 0.460105896,
+      "time_seconds": 634.08,
+      "chunk_id": 15
+    },
+    {
+      "frame": 15954,
+      "label": "OUT",
+      "confidence": 0.3488769531,
+      "time_seconds": 638.16,
+      "chunk_id": 15
+    },
+    {
+      "frame": 16544,
+      "label": "HIGH PASS",
+      "confidence": 0.3027648926,
+      "time_seconds": 661.76,
+      "chunk_id": 15
+    },
+    {
+      "frame": 16568,
+      "label": "HIGH PASS",
+      "confidence": 0.916015625,
+      "time_seconds": 662.72,
+      "chunk_id": 15
+    },
+    {
+      "frame": 16790,
+      "label": "HEADER",
+      "confidence": 0.5850982666,
+      "time_seconds": 671.6,
+      "chunk_id": 15
+    },
+    {
+      "frame": 16842,
+      "label": "DRIVE",
+      "confidence": 0.4371744692,
+      "time_seconds": 673.68,
+      "chunk_id": 15
+    },
+    {
+      "frame": 16878,
+      "label": "PASS",
+      "confidence": 0.6807861328,
+      "time_seconds": 675.12,
+      "chunk_id": 16
+    },
+    {
+      "frame": 16894,
+      "label": "DRIVE",
+      "confidence": 0.3565063477,
+      "time_seconds": 675.76,
+      "chunk_id": 16
+    },
+    {
+      "frame": 16918,
+      "label": "PASS",
+      "confidence": 0.4985351562,
+      "time_seconds": 676.72,
+      "chunk_id": 16
+    },
+    {
+      "frame": 16944,
+      "label": "DRIVE",
+      "confidence": 0.504699707,
+      "time_seconds": 677.76,
+      "chunk_id": 16
+    },
+    {
+      "frame": 16956,
+      "label": "PASS",
+      "confidence": 0.4848632812,
+      "time_seconds": 678.24,
+      "chunk_id": 16
+    },
+    {
+      "frame": 16986,
+      "label": "PASS",
+      "confidence": 0.5548095703,
+      "time_seconds": 679.44,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17018,
+      "label": "DRIVE",
+      "confidence": 0.4340209961,
+      "time_seconds": 680.72,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17036,
+      "label": "PASS",
+      "confidence": 0.4254150391,
+      "time_seconds": 681.44,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17088,
+      "label": "PASS",
+      "confidence": 0.4300537109,
+      "time_seconds": 683.52,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17114,
+      "label": "OUT",
+      "confidence": 0.3026733398,
+      "time_seconds": 684.56,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17138,
+      "label": "OUT",
+      "confidence": 0.394317627,
+      "time_seconds": 685.52,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17164,
+      "label": "OUT",
+      "confidence": 0.4624633789,
+      "time_seconds": 686.56,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17262,
+      "label": "DRIVE",
+      "confidence": 0.5349121094,
+      "time_seconds": 690.48,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17284,
+      "label": "HIGH PASS",
+      "confidence": 0.4857788086,
+      "time_seconds": 691.36,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17290,
+      "label": "PASS",
+      "confidence": 0.453125,
+      "time_seconds": 691.6,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17322,
+      "label": "DRIVE",
+      "confidence": 0.3246459961,
+      "time_seconds": 692.88,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17362,
+      "label": "PASS",
+      "confidence": 0.4302978516,
+      "time_seconds": 694.48,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17470,
+      "label": "DRIVE",
+      "confidence": 0.4392089844,
+      "time_seconds": 698.8,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17554,
+      "label": "HIGH PASS",
+      "confidence": 0.3775901794,
+      "time_seconds": 702.16,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17632,
+      "label": "PASS",
+      "confidence": 0.4982910156,
+      "time_seconds": 705.28,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17674,
+      "label": "PASS",
+      "confidence": 0.7259521484,
+      "time_seconds": 706.96,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17712,
+      "label": "DRIVE",
+      "confidence": 0.3140258789,
+      "time_seconds": 708.48,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17752,
+      "label": "DRIVE",
+      "confidence": 0.3154907227,
+      "time_seconds": 710.08,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17784,
+      "label": "PASS",
+      "confidence": 0.3256835938,
+      "time_seconds": 711.36,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17830,
+      "label": "DRIVE",
+      "confidence": 0.3379821777,
+      "time_seconds": 713.2,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17884,
+      "label": "PASS",
+      "confidence": 0.3516235352,
+      "time_seconds": 715.36,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17944,
+      "label": "DRIVE",
+      "confidence": 0.3519287109,
+      "time_seconds": 717.76,
+      "chunk_id": 16
+    },
+    {
+      "frame": 17986,
+      "label": "PASS",
+      "confidence": 0.621419251,
+      "time_seconds": 719.44,
+      "chunk_id": 16
+    },
+    {
+      "frame": 18002,
+      "label": "DRIVE",
+      "confidence": 0.3542480469,
+      "time_seconds": 720.08,
+      "chunk_id": 17
+    },
+    {
+      "frame": 18018,
+      "label": "PASS",
+      "confidence": 0.3185916477,
+      "time_seconds": 720.72,
+      "chunk_id": 17
+    },
+    {
+      "frame": 18040,
+      "label": "PASS",
+      "confidence": 0.6589355469,
+      "time_seconds": 721.6,
+      "chunk_id": 17
+    },
+    {
+      "frame": 18156,
+      "label": "OUT",
+      "confidence": 0.5288085938,
+      "time_seconds": 726.24,
+      "chunk_id": 17
+    },
+    {
+      "frame": 18182,
+      "label": "OUT",
+      "confidence": 0.6198730469,
+      "time_seconds": 727.28,
+      "chunk_id": 17
+    },
+    {
+      "frame": 18852,
+      "label": "HIGH PASS",
+      "confidence": 0.7626953125,
+      "time_seconds": 754.08,
+      "chunk_id": 17
+    },
+    {
+      "frame": 19038,
+      "label": "DRIVE",
+      "confidence": 0.4697875977,
+      "time_seconds": 761.52,
+      "chunk_id": 17
+    },
+    {
+      "frame": 19064,
+      "label": "DRIVE",
+      "confidence": 0.3148803711,
+      "time_seconds": 762.56,
+      "chunk_id": 17
+    },
+    {
+      "frame": 19144,
+      "label": "PASS",
+      "confidence": 0.7014160156,
+      "time_seconds": 765.76,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19186,
+      "label": "DRIVE",
+      "confidence": 0.3343505859,
+      "time_seconds": 767.44,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19204,
+      "label": "PASS",
+      "confidence": 0.3695678711,
+      "time_seconds": 768.16,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19222,
+      "label": "DRIVE",
+      "confidence": 0.3356323242,
+      "time_seconds": 768.88,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19264,
+      "label": "PASS",
+      "confidence": 0.3997192383,
+      "time_seconds": 770.56,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19310,
+      "label": "DRIVE",
+      "confidence": 0.4610595703,
+      "time_seconds": 772.4,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19356,
+      "label": "THROW IN",
+      "confidence": 0.6950073242,
+      "time_seconds": 774.24,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19432,
+      "label": "PASS",
+      "confidence": 0.3013000488,
+      "time_seconds": 777.28,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19472,
+      "label": "DRIVE",
+      "confidence": 0.3129882812,
+      "time_seconds": 778.88,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19612,
+      "label": "PASS",
+      "confidence": 0.3403320312,
+      "time_seconds": 784.48,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19640,
+      "label": "PASS",
+      "confidence": 0.4280090332,
+      "time_seconds": 785.6,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19704,
+      "label": "SHOT",
+      "confidence": 0.5318603516,
+      "time_seconds": 788.16,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19726,
+      "label": "GOAL",
+      "confidence": 0.7746582031,
+      "time_seconds": 789.04,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19862,
+      "label": "PASS",
+      "confidence": 0.3068237305,
+      "time_seconds": 794.48,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19892,
+      "label": "PASS",
+      "confidence": 0.373840332,
+      "time_seconds": 795.68,
+      "chunk_id": 18
+    },
+    {
+      "frame": 19936,
+      "label": "PASS",
+      "confidence": 0.3121643066,
+      "time_seconds": 797.44,
+      "chunk_id": 18
+    },
+    {
+      "frame": 20012,
+      "label": "PASS",
+      "confidence": 0.3011474609,
+      "time_seconds": 800.48,
+      "chunk_id": 18
+    },
+    {
+      "frame": 20100,
+      "label": "PASS",
+      "confidence": 0.4186401367,
+      "time_seconds": 804.0,
+      "chunk_id": 18
+    },
+    {
+      "frame": 20182,
+      "label": "PASS",
+      "confidence": 0.6306762695,
+      "time_seconds": 807.28,
+      "chunk_id": 18
+    },
+    {
+      "frame": 20214,
+      "label": "PASS",
+      "confidence": 0.6821289062,
+      "time_seconds": 808.56,
+      "chunk_id": 18
+    },
+    {
+      "frame": 20234,
+      "label": "DRIVE",
+      "confidence": 0.5096842647,
+      "time_seconds": 809.36,
+      "chunk_id": 18
+    },
+    {
+      "frame": 20262,
+      "label": "PASS",
+      "confidence": 0.4066162109,
+      "time_seconds": 810.48,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20302,
+      "label": "DRIVE",
+      "confidence": 0.5877685547,
+      "time_seconds": 812.08,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20328,
+      "label": "HIGH PASS",
+      "confidence": 0.6067504883,
+      "time_seconds": 813.12,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20436,
+      "label": "HEADER",
+      "confidence": 0.5106811523,
+      "time_seconds": 817.44,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20458,
+      "label": "DRIVE",
+      "confidence": 0.3618164062,
+      "time_seconds": 818.32,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20474,
+      "label": "PASS",
+      "confidence": 0.3992919922,
+      "time_seconds": 818.96,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20482,
+      "label": "DRIVE",
+      "confidence": 0.4051920474,
+      "time_seconds": 819.28,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20506,
+      "label": "PASS",
+      "confidence": 0.673828125,
+      "time_seconds": 820.24,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20550,
+      "label": "DRIVE",
+      "confidence": 0.5322875977,
+      "time_seconds": 822.0,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20660,
+      "label": "PASS",
+      "confidence": 0.4852294922,
+      "time_seconds": 826.4,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20686,
+      "label": "DRIVE",
+      "confidence": 0.3082580566,
+      "time_seconds": 827.44,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20712,
+      "label": "DRIVE",
+      "confidence": 0.5966186523,
+      "time_seconds": 828.48,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20738,
+      "label": "SHOT",
+      "confidence": 0.7734375,
+      "time_seconds": 829.52,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20774,
+      "label": "DRIVE",
+      "confidence": 0.3130187988,
+      "time_seconds": 830.96,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20796,
+      "label": "PASS",
+      "confidence": 0.5403442383,
+      "time_seconds": 831.84,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20816,
+      "label": "DRIVE",
+      "confidence": 0.3458862305,
+      "time_seconds": 832.64,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20896,
+      "label": "OUT",
+      "confidence": 0.6683349609,
+      "time_seconds": 835.84,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20920,
+      "label": "OUT",
+      "confidence": 0.494140625,
+      "time_seconds": 836.8,
+      "chunk_id": 19
+    },
+    {
+      "frame": 20990,
+      "label": "HIGH PASS",
+      "confidence": 0.3312988281,
+      "time_seconds": 839.6,
+      "chunk_id": 19
+    },
+    {
+      "frame": 21014,
+      "label": "HIGH PASS",
+      "confidence": 0.5091552734,
+      "time_seconds": 840.56,
+      "chunk_id": 19
+    },
+    {
+      "frame": 21114,
+      "label": "DRIVE",
+      "confidence": 0.4493103027,
+      "time_seconds": 844.56,
+      "chunk_id": 19
+    },
+    {
+      "frame": 21160,
+      "label": "PASS",
+      "confidence": 0.3805847168,
+      "time_seconds": 846.4,
+      "chunk_id": 19
+    },
+    {
+      "frame": 21614,
+      "label": "HIGH PASS",
+      "confidence": 0.8621826172,
+      "time_seconds": 864.56,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21698,
+      "label": "HEADER",
+      "confidence": 0.7341918945,
+      "time_seconds": 867.92,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21766,
+      "label": "PASS",
+      "confidence": 0.4217529297,
+      "time_seconds": 870.64,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21790,
+      "label": "DRIVE",
+      "confidence": 0.3159790039,
+      "time_seconds": 871.6,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21828,
+      "label": "PASS",
+      "confidence": 0.6519775391,
+      "time_seconds": 873.12,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21850,
+      "label": "DRIVE",
+      "confidence": 0.5792236328,
+      "time_seconds": 874.0,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21872,
+      "label": "PASS",
+      "confidence": 0.3923339844,
+      "time_seconds": 874.88,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21920,
+      "label": "DRIVE",
+      "confidence": 0.3369750977,
+      "time_seconds": 876.8,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21962,
+      "label": "PASS",
+      "confidence": 0.4671020508,
+      "time_seconds": 878.48,
+      "chunk_id": 20
+    },
+    {
+      "frame": 21978,
+      "label": "DRIVE",
+      "confidence": 0.3670043945,
+      "time_seconds": 879.12,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22012,
+      "label": "PASS",
+      "confidence": 0.5849609375,
+      "time_seconds": 880.48,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22054,
+      "label": "DRIVE",
+      "confidence": 0.3758544922,
+      "time_seconds": 882.16,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22078,
+      "label": "PASS",
+      "confidence": 0.5879516602,
+      "time_seconds": 883.12,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22120,
+      "label": "DRIVE",
+      "confidence": 0.4848022461,
+      "time_seconds": 884.8,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22134,
+      "label": "PASS",
+      "confidence": 0.6505126953,
+      "time_seconds": 885.36,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22162,
+      "label": "DRIVE",
+      "confidence": 0.4193115234,
+      "time_seconds": 886.48,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22188,
+      "label": "PASS",
+      "confidence": 0.8123779297,
+      "time_seconds": 887.52,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22210,
+      "label": "DRIVE",
+      "confidence": 0.6628417969,
+      "time_seconds": 888.4,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22230,
+      "label": "PASS",
+      "confidence": 0.3732299805,
+      "time_seconds": 889.2,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22260,
+      "label": "PASS",
+      "confidence": 0.5455322266,
+      "time_seconds": 890.4,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22318,
+      "label": "PASS",
+      "confidence": 0.5407714844,
+      "time_seconds": 892.72,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22354,
+      "label": "DRIVE",
+      "confidence": 0.3590087891,
+      "time_seconds": 894.16,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22394,
+      "label": "PASS",
+      "confidence": 0.8478190303,
+      "time_seconds": 895.76,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22450,
+      "label": "DRIVE",
+      "confidence": 0.3922729492,
+      "time_seconds": 898.0,
+      "chunk_id": 20
+    },
+    {
+      "frame": 22508,
+      "label": "PASS",
+      "confidence": 0.8585205078,
+      "time_seconds": 900.32,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22538,
+      "label": "DRIVE",
+      "confidence": 0.4437255859,
+      "time_seconds": 901.52,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22564,
+      "label": "PASS",
+      "confidence": 0.5543212891,
+      "time_seconds": 902.56,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22590,
+      "label": "OUT",
+      "confidence": 0.3768005371,
+      "time_seconds": 903.6,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22614,
+      "label": "OUT",
+      "confidence": 0.61328125,
+      "time_seconds": 904.56,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22638,
+      "label": "OUT",
+      "confidence": 0.3267211914,
+      "time_seconds": 905.52,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22688,
+      "label": "THROW IN",
+      "confidence": 0.3641357422,
+      "time_seconds": 907.52,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22696,
+      "label": "PASS",
+      "confidence": 0.5687866211,
+      "time_seconds": 907.84,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22726,
+      "label": "DRIVE",
+      "confidence": 0.48828125,
+      "time_seconds": 909.04,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22762,
+      "label": "PASS",
+      "confidence": 0.8151041865,
+      "time_seconds": 910.48,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22796,
+      "label": "DRIVE",
+      "confidence": 0.3990478516,
+      "time_seconds": 911.84,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22844,
+      "label": "PASS",
+      "confidence": 0.3385009766,
+      "time_seconds": 913.76,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22948,
+      "label": "PASS",
+      "confidence": 0.4154663086,
+      "time_seconds": 917.92,
+      "chunk_id": 21
+    },
+    {
+      "frame": 22982,
+      "label": "PASS",
+      "confidence": 0.6787109375,
+      "time_seconds": 919.28,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23058,
+      "label": "OUT",
+      "confidence": 0.3810882568,
+      "time_seconds": 922.32,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23082,
+      "label": "OUT",
+      "confidence": 0.4151916504,
+      "time_seconds": 923.28,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23116,
+      "label": "DRIVE",
+      "confidence": 0.3872070312,
+      "time_seconds": 924.64,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23146,
+      "label": "PASS",
+      "confidence": 0.8289794922,
+      "time_seconds": 925.84,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23196,
+      "label": "DRIVE",
+      "confidence": 0.4240112305,
+      "time_seconds": 927.84,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23232,
+      "label": "PASS",
+      "confidence": 0.6845703125,
+      "time_seconds": 929.28,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23304,
+      "label": "OUT",
+      "confidence": 0.352774726,
+      "time_seconds": 932.16,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23324,
+      "label": "OUT",
+      "confidence": 0.8858642578,
+      "time_seconds": 932.96,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23538,
+      "label": "THROW IN",
+      "confidence": 0.4314880371,
+      "time_seconds": 941.52,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23568,
+      "label": "DRIVE",
+      "confidence": 0.4056396484,
+      "time_seconds": 942.72,
+      "chunk_id": 21
+    },
+    {
+      "frame": 23642,
+      "label": "PASS",
+      "confidence": 0.759765625,
+      "time_seconds": 945.68,
+      "chunk_id": 22
+    },
+    {
+      "frame": 23674,
+      "label": "DRIVE",
+      "confidence": 0.4229125977,
+      "time_seconds": 946.96,
+      "chunk_id": 22
+    },
+    {
+      "frame": 23706,
+      "label": "PASS",
+      "confidence": 0.6145019531,
+      "time_seconds": 948.24,
+      "chunk_id": 22
+    },
+    {
+      "frame": 23752,
+      "label": "DRIVE",
+      "confidence": 0.3949584961,
+      "time_seconds": 950.08,
+      "chunk_id": 22
+    },
+    {
+      "frame": 23918,
+      "label": "PASS",
+      "confidence": 0.72265625,
+      "time_seconds": 956.72,
+      "chunk_id": 22
+    },
+    {
+      "frame": 23952,
+      "label": "DRIVE",
+      "confidence": 0.3104858398,
+      "time_seconds": 958.08,
+      "chunk_id": 22
+    },
+    {
+      "frame": 23978,
+      "label": "PASS",
+      "confidence": 0.7648112178,
+      "time_seconds": 959.12,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24096,
+      "label": "PASS",
+      "confidence": 0.828450501,
+      "time_seconds": 963.84,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24164,
+      "label": "PASS",
+      "confidence": 0.5247192383,
+      "time_seconds": 966.56,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24222,
+      "label": "DRIVE",
+      "confidence": 0.3254699707,
+      "time_seconds": 968.88,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24244,
+      "label": "PASS",
+      "confidence": 0.4229736328,
+      "time_seconds": 969.76,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24342,
+      "label": "SHOT",
+      "confidence": 0.8505859375,
+      "time_seconds": 973.68,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24364,
+      "label": "OUT",
+      "confidence": 0.3133544922,
+      "time_seconds": 974.56,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24388,
+      "label": "OUT",
+      "confidence": 0.5790405273,
+      "time_seconds": 975.52,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24410,
+      "label": "OUT",
+      "confidence": 0.3134373559,
+      "time_seconds": 976.4,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24498,
+      "label": "DRIVE",
+      "confidence": 0.5653076172,
+      "time_seconds": 979.92,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24526,
+      "label": "PASS",
+      "confidence": 0.5936279297,
+      "time_seconds": 981.04,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24606,
+      "label": "PASS",
+      "confidence": 0.5276489258,
+      "time_seconds": 984.24,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24650,
+      "label": "PASS",
+      "confidence": 0.5624389648,
+      "time_seconds": 986.0,
+      "chunk_id": 22
+    },
+    {
+      "frame": 24706,
+      "label": "HIGH PASS",
+      "confidence": 0.5572916865,
+      "time_seconds": 988.24,
+      "chunk_id": 22
+    },
+    {
+      "frame": 25240,
+      "label": "HIGH PASS",
+      "confidence": 0.6717529297,
+      "time_seconds": 1009.6,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25302,
+      "label": "PASS",
+      "confidence": 0.303527832,
+      "time_seconds": 1012.08,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25372,
+      "label": "DRIVE",
+      "confidence": 0.4586791992,
+      "time_seconds": 1014.88,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25422,
+      "label": "PASS",
+      "confidence": 0.7572021484,
+      "time_seconds": 1016.88,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25454,
+      "label": "DRIVE",
+      "confidence": 0.5883789062,
+      "time_seconds": 1018.16,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25494,
+      "label": "PASS",
+      "confidence": 0.5256958008,
+      "time_seconds": 1019.76,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25530,
+      "label": "DRIVE",
+      "confidence": 0.3386077881,
+      "time_seconds": 1021.2,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25666,
+      "label": "PASS",
+      "confidence": 0.316619873,
+      "time_seconds": 1026.64,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25714,
+      "label": "PASS",
+      "confidence": 0.8099365234,
+      "time_seconds": 1028.56,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25802,
+      "label": "DRIVE",
+      "confidence": 0.3388061523,
+      "time_seconds": 1032.08,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25844,
+      "label": "PASS",
+      "confidence": 0.8816731572,
+      "time_seconds": 1033.76,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25870,
+      "label": "DRIVE",
+      "confidence": 0.5063476562,
+      "time_seconds": 1034.8,
+      "chunk_id": 23
+    },
+    {
+      "frame": 25906,
+      "label": "PASS",
+      "confidence": 0.6220703125,
+      "time_seconds": 1036.24,
+      "chunk_id": 24
+    },
+    {
+      "frame": 25960,
+      "label": "DRIVE",
+      "confidence": 0.3952636719,
+      "time_seconds": 1038.4,
+      "chunk_id": 24
+    },
+    {
+      "frame": 25994,
+      "label": "PASS",
+      "confidence": 0.5109863281,
+      "time_seconds": 1039.76,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26014,
+      "label": "DRIVE",
+      "confidence": 0.3558959961,
+      "time_seconds": 1040.56,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26054,
+      "label": "PASS",
+      "confidence": 0.4028625488,
+      "time_seconds": 1042.16,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26072,
+      "label": "DRIVE",
+      "confidence": 0.4456787109,
+      "time_seconds": 1042.88,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26194,
+      "label": "PASS",
+      "confidence": 0.9246826172,
+      "time_seconds": 1047.76,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26250,
+      "label": "DRIVE",
+      "confidence": 0.7943115234,
+      "time_seconds": 1050.0,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26354,
+      "label": "PASS",
+      "confidence": 0.8215332031,
+      "time_seconds": 1054.16,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26378,
+      "label": "DRIVE",
+      "confidence": 0.5509033203,
+      "time_seconds": 1055.12,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26400,
+      "label": "PASS",
+      "confidence": 0.4797363281,
+      "time_seconds": 1056.0,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26522,
+      "label": "DRIVE",
+      "confidence": 0.3139648438,
+      "time_seconds": 1060.88,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26562,
+      "label": "PASS",
+      "confidence": 0.4328613281,
+      "time_seconds": 1062.48,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26582,
+      "label": "OUT",
+      "confidence": 0.395213657,
+      "time_seconds": 1063.28,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26604,
+      "label": "OUT",
+      "confidence": 0.7380371094,
+      "time_seconds": 1064.16,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26872,
+      "label": "THROW IN",
+      "confidence": 0.4422912598,
+      "time_seconds": 1074.88,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26896,
+      "label": "THROW IN",
+      "confidence": 0.9447021484,
+      "time_seconds": 1075.84,
+      "chunk_id": 24
+    },
+    {
+      "frame": 26986,
+      "label": "PASS",
+      "confidence": 0.4128417969,
+      "time_seconds": 1079.44,
+      "chunk_id": 24
+    },
+    {
+      "frame": 27016,
+      "label": "DRIVE",
+      "confidence": 0.59765625,
+      "time_seconds": 1080.64,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27056,
+      "label": "PASS",
+      "confidence": 0.7337239385,
+      "time_seconds": 1082.24,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27100,
+      "label": "DRIVE",
+      "confidence": 0.4850463867,
+      "time_seconds": 1084.0,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27162,
+      "label": "PASS",
+      "confidence": 0.7008056641,
+      "time_seconds": 1086.48,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27238,
+      "label": "PASS",
+      "confidence": 0.3227945864,
+      "time_seconds": 1089.52,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27244,
+      "label": "PLAYER SUCCESSFUL TACKLE",
+      "confidence": 0.3146972656,
+      "time_seconds": 1089.76,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27266,
+      "label": "OUT",
+      "confidence": 0.3326721191,
+      "time_seconds": 1090.64,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27290,
+      "label": "OUT",
+      "confidence": 0.5930175781,
+      "time_seconds": 1091.6,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27314,
+      "label": "OUT",
+      "confidence": 0.4644775391,
+      "time_seconds": 1092.56,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27688,
+      "label": "PASS",
+      "confidence": 0.3170166016,
+      "time_seconds": 1107.52,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27696,
+      "label": "OUT",
+      "confidence": 0.4089050293,
+      "time_seconds": 1107.84,
+      "chunk_id": 25
+    },
+    {
+      "frame": 27928,
+      "label": "THROW IN",
+      "confidence": 0.516784668,
+      "time_seconds": 1117.12,
+      "chunk_id": 25
+    },
+    {
+      "frame": 28042,
+      "label": "OUT",
+      "confidence": 0.3443603516,
+      "time_seconds": 1121.68,
+      "chunk_id": 25
+    },
+    {
+      "frame": 28066,
+      "label": "OUT",
+      "confidence": 0.301361084,
+      "time_seconds": 1122.64,
+      "chunk_id": 25
+    },
+    {
+      "frame": 28092,
+      "label": "OUT",
+      "confidence": 0.3394368589,
+      "time_seconds": 1123.68,
+      "chunk_id": 25
+    },
+    {
+      "frame": 28490,
+      "label": "CROSS",
+      "confidence": 0.9447021484,
+      "time_seconds": 1139.6,
+      "chunk_id": 26
+    },
+    {
+      "frame": 28528,
+      "label": "SHOT",
+      "confidence": 0.5832519531,
+      "time_seconds": 1141.12,
+      "chunk_id": 26
+    },
+    {
+      "frame": 28542,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.4636535645,
+      "time_seconds": 1141.68,
+      "chunk_id": 26
+    },
+    {
+      "frame": 28556,
+      "label": "OUT",
+      "confidence": 0.3974609375,
+      "time_seconds": 1142.24,
+      "chunk_id": 26
+    },
+    {
+      "frame": 28736,
+      "label": "HIGH PASS",
+      "confidence": 0.5804138184,
+      "time_seconds": 1149.44,
+      "chunk_id": 26
+    },
+    {
+      "frame": 28738,
+      "label": "CROSS",
+      "confidence": 0.329498291,
+      "time_seconds": 1149.52,
+      "chunk_id": 26
+    },
+    {
+      "frame": 29042,
+      "label": "PASS",
+      "confidence": 0.3246765137,
+      "time_seconds": 1161.68,
+      "chunk_id": 26
+    },
+    {
+      "frame": 29084,
+      "label": "PASS",
+      "confidence": 0.3566894531,
+      "time_seconds": 1163.36,
+      "chunk_id": 26
+    },
+    {
+      "frame": 29116,
+      "label": "DRIVE",
+      "confidence": 0.3323364258,
+      "time_seconds": 1164.64,
+      "chunk_id": 26
+    },
+    {
+      "frame": 29162,
+      "label": "PASS",
+      "confidence": 0.7618408203,
+      "time_seconds": 1166.48,
+      "chunk_id": 26
+    },
+    {
+      "frame": 29214,
+      "label": "DRIVE",
+      "confidence": 0.4233398438,
+      "time_seconds": 1168.56,
+      "chunk_id": 26
+    },
+    {
+      "frame": 29254,
+      "label": "PASS",
+      "confidence": 0.7761230469,
+      "time_seconds": 1170.16,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29294,
+      "label": "DRIVE",
+      "confidence": 0.5622558594,
+      "time_seconds": 1171.76,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29352,
+      "label": "PASS",
+      "confidence": 0.8187255859,
+      "time_seconds": 1174.08,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29386,
+      "label": "DRIVE",
+      "confidence": 0.5654296875,
+      "time_seconds": 1175.44,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29464,
+      "label": "DRIVE",
+      "confidence": 0.6320800781,
+      "time_seconds": 1178.56,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29516,
+      "label": "PASS",
+      "confidence": 0.8110351562,
+      "time_seconds": 1180.64,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29544,
+      "label": "PASS",
+      "confidence": 0.6682128906,
+      "time_seconds": 1181.76,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29568,
+      "label": "DRIVE",
+      "confidence": 0.3627929688,
+      "time_seconds": 1182.72,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29588,
+      "label": "PASS",
+      "confidence": 0.7553710938,
+      "time_seconds": 1183.52,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29652,
+      "label": "PASS",
+      "confidence": 0.7359619141,
+      "time_seconds": 1186.08,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29680,
+      "label": "DRIVE",
+      "confidence": 0.5255737305,
+      "time_seconds": 1187.2,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29716,
+      "label": "PASS",
+      "confidence": 0.853515625,
+      "time_seconds": 1188.64,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29790,
+      "label": "DRIVE",
+      "confidence": 0.3270263672,
+      "time_seconds": 1191.6,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29814,
+      "label": "PASS",
+      "confidence": 0.3385009766,
+      "time_seconds": 1192.56,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29862,
+      "label": "PASS",
+      "confidence": 0.7307128906,
+      "time_seconds": 1194.48,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29908,
+      "label": "OUT",
+      "confidence": 0.5692138672,
+      "time_seconds": 1196.32,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29938,
+      "label": "PASS",
+      "confidence": 0.7524414062,
+      "time_seconds": 1197.52,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29968,
+      "label": "DRIVE",
+      "confidence": 0.5902709961,
+      "time_seconds": 1198.72,
+      "chunk_id": 27
+    },
+    {
+      "frame": 29996,
+      "label": "PASS",
+      "confidence": 0.7457275391,
+      "time_seconds": 1199.84,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30024,
+      "label": "DRIVE",
+      "confidence": 0.4771728516,
+      "time_seconds": 1200.96,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30090,
+      "label": "PASS",
+      "confidence": 0.6904296875,
+      "time_seconds": 1203.6,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30132,
+      "label": "PASS",
+      "confidence": 0.6016845703,
+      "time_seconds": 1205.28,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30152,
+      "label": "DRIVE",
+      "confidence": 0.4075317383,
+      "time_seconds": 1206.08,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30206,
+      "label": "PASS",
+      "confidence": 0.9226074219,
+      "time_seconds": 1208.24,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30288,
+      "label": "PASS",
+      "confidence": 0.8117675781,
+      "time_seconds": 1211.52,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30320,
+      "label": "DRIVE",
+      "confidence": 0.4703979492,
+      "time_seconds": 1212.8,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30340,
+      "label": "PASS",
+      "confidence": 0.7436523438,
+      "time_seconds": 1213.6,
+      "chunk_id": 27
+    },
+    {
+      "frame": 30492,
+      "label": "DRIVE",
+      "confidence": 0.3913574219,
+      "time_seconds": 1219.68,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30534,
+      "label": "PASS",
+      "confidence": 0.654296875,
+      "time_seconds": 1221.36,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30580,
+      "label": "DRIVE",
+      "confidence": 0.3924560547,
+      "time_seconds": 1223.2,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30612,
+      "label": "PASS",
+      "confidence": 0.6441650391,
+      "time_seconds": 1224.48,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30662,
+      "label": "DRIVE",
+      "confidence": 0.6749267578,
+      "time_seconds": 1226.48,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30724,
+      "label": "PASS",
+      "confidence": 0.8519287109,
+      "time_seconds": 1228.96,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30754,
+      "label": "PASS",
+      "confidence": 0.6281738281,
+      "time_seconds": 1230.16,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30778,
+      "label": "DRIVE",
+      "confidence": 0.6707763672,
+      "time_seconds": 1231.12,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30794,
+      "label": "PASS",
+      "confidence": 0.8723144531,
+      "time_seconds": 1231.76,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30818,
+      "label": "DRIVE",
+      "confidence": 0.3190917969,
+      "time_seconds": 1232.72,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30852,
+      "label": "PASS",
+      "confidence": 0.8227539062,
+      "time_seconds": 1234.08,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30888,
+      "label": "DRIVE",
+      "confidence": 0.6951904297,
+      "time_seconds": 1235.52,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30916,
+      "label": "PASS",
+      "confidence": 0.4583740234,
+      "time_seconds": 1236.64,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30948,
+      "label": "DRIVE",
+      "confidence": 0.3026733398,
+      "time_seconds": 1237.92,
+      "chunk_id": 28
+    },
+    {
+      "frame": 30972,
+      "label": "PASS",
+      "confidence": 0.6936035156,
+      "time_seconds": 1238.88,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31044,
+      "label": "PASS",
+      "confidence": 0.4498901367,
+      "time_seconds": 1241.76,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31112,
+      "label": "PASS",
+      "confidence": 0.4023132324,
+      "time_seconds": 1244.48,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31180,
+      "label": "DRIVE",
+      "confidence": 0.4157104492,
+      "time_seconds": 1247.2,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31222,
+      "label": "PASS",
+      "confidence": 0.5817260742,
+      "time_seconds": 1248.88,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31292,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.362467438,
+      "time_seconds": 1251.68,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31314,
+      "label": "OUT",
+      "confidence": 0.5483398438,
+      "time_seconds": 1252.56,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31338,
+      "label": "OUT",
+      "confidence": 0.4606323242,
+      "time_seconds": 1253.52,
+      "chunk_id": 28
+    },
+    {
+      "frame": 31794,
+      "label": "PASS",
+      "confidence": 0.3203430176,
+      "time_seconds": 1271.76,
+      "chunk_id": 29
+    },
+    {
+      "frame": 33548,
+      "label": "SHOT",
+      "confidence": 0.6668294072,
+      "time_seconds": 1341.92,
+      "chunk_id": 30
+    },
+    {
+      "frame": 33552,
+      "label": "FREE KICK",
+      "confidence": 0.3150634766,
+      "time_seconds": 1342.08,
+      "chunk_id": 30
+    },
+    {
+      "frame": 34438,
+      "label": "HIGH PASS",
+      "confidence": 0.3448944092,
+      "time_seconds": 1377.52,
+      "chunk_id": 31
+    },
+    {
+      "frame": 34518,
+      "label": "PASS",
+      "confidence": 0.3167419434,
+      "time_seconds": 1380.72,
+      "chunk_id": 31
+    },
+    {
+      "frame": 34806,
+      "label": "THROW IN",
+      "confidence": 0.3124351501,
+      "time_seconds": 1392.24,
+      "chunk_id": 31
+    },
+    {
+      "frame": 34892,
+      "label": "THROW IN",
+      "confidence": 0.3606033325,
+      "time_seconds": 1395.68,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35554,
+      "label": "PASS",
+      "confidence": 0.6580810547,
+      "time_seconds": 1422.16,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35604,
+      "label": "PASS",
+      "confidence": 0.7761230469,
+      "time_seconds": 1424.16,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35670,
+      "label": "DRIVE",
+      "confidence": 0.3432312012,
+      "time_seconds": 1426.8,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35738,
+      "label": "DRIVE",
+      "confidence": 0.5610961914,
+      "time_seconds": 1429.52,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35772,
+      "label": "PASS",
+      "confidence": 0.7872721553,
+      "time_seconds": 1430.88,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35810,
+      "label": "DRIVE",
+      "confidence": 0.4905395508,
+      "time_seconds": 1432.4,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35838,
+      "label": "PASS",
+      "confidence": 0.6492919922,
+      "time_seconds": 1433.52,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35844,
+      "label": "HIGH PASS",
+      "confidence": 0.3332519531,
+      "time_seconds": 1433.76,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35928,
+      "label": "OUT",
+      "confidence": 0.3249511719,
+      "time_seconds": 1437.12,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35950,
+      "label": "OUT",
+      "confidence": 0.7866210938,
+      "time_seconds": 1438.0,
+      "chunk_id": 32
+    },
+    {
+      "frame": 35984,
+      "label": "OUT",
+      "confidence": 0.35546875,
+      "time_seconds": 1439.36,
+      "chunk_id": 32
+    },
+    {
+      "frame": 36036,
+      "label": "THROW IN",
+      "confidence": 0.9708251953,
+      "time_seconds": 1441.44,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36072,
+      "label": "DRIVE",
+      "confidence": 0.5115966797,
+      "time_seconds": 1442.88,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36148,
+      "label": "DRIVE",
+      "confidence": 0.3222961426,
+      "time_seconds": 1445.92,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36238,
+      "label": "PASS",
+      "confidence": 0.3492431641,
+      "time_seconds": 1449.52,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36262,
+      "label": "PASS",
+      "confidence": 0.4697265625,
+      "time_seconds": 1450.48,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36328,
+      "label": "DRIVE",
+      "confidence": 0.3159790039,
+      "time_seconds": 1453.12,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36362,
+      "label": "PASS",
+      "confidence": 0.4409179688,
+      "time_seconds": 1454.48,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36392,
+      "label": "PASS",
+      "confidence": 0.6120605469,
+      "time_seconds": 1455.68,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36416,
+      "label": "DRIVE",
+      "confidence": 0.8211669922,
+      "time_seconds": 1456.64,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36446,
+      "label": "PASS",
+      "confidence": 0.5118408203,
+      "time_seconds": 1457.84,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36532,
+      "label": "PASS",
+      "confidence": 0.5023193359,
+      "time_seconds": 1461.28,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36572,
+      "label": "OUT",
+      "confidence": 0.5630493164,
+      "time_seconds": 1462.88,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36604,
+      "label": "OUT",
+      "confidence": 0.7475585938,
+      "time_seconds": 1464.16,
+      "chunk_id": 33
+    },
+    {
+      "frame": 36626,
+      "label": "OUT",
+      "confidence": 0.4197798835,
+      "time_seconds": 1465.04,
+      "chunk_id": 33
+    },
+    {
+      "frame": 37010,
+      "label": "THROW IN",
+      "confidence": 0.9241943359,
+      "time_seconds": 1480.4,
+      "chunk_id": 33
+    },
+    {
+      "frame": 37264,
+      "label": "THROW IN",
+      "confidence": 0.9674072266,
+      "time_seconds": 1490.56,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37290,
+      "label": "PASS",
+      "confidence": 0.7019042969,
+      "time_seconds": 1491.6,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37316,
+      "label": "PASS",
+      "confidence": 0.52734375,
+      "time_seconds": 1492.64,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37328,
+      "label": "OUT",
+      "confidence": 0.3246154785,
+      "time_seconds": 1493.12,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37352,
+      "label": "OUT",
+      "confidence": 0.7331542969,
+      "time_seconds": 1494.08,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37374,
+      "label": "OUT",
+      "confidence": 0.3296695285,
+      "time_seconds": 1494.96,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37466,
+      "label": "THROW IN",
+      "confidence": 0.9747314453,
+      "time_seconds": 1498.64,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37626,
+      "label": "PASS",
+      "confidence": 0.5487670898,
+      "time_seconds": 1505.04,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37710,
+      "label": "PASS",
+      "confidence": 0.3552246094,
+      "time_seconds": 1508.4,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37734,
+      "label": "PASS",
+      "confidence": 0.5753173828,
+      "time_seconds": 1509.36,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37802,
+      "label": "PASS",
+      "confidence": 0.7374267578,
+      "time_seconds": 1512.08,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37830,
+      "label": "DRIVE",
+      "confidence": 0.4111328125,
+      "time_seconds": 1513.2,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37850,
+      "label": "PASS",
+      "confidence": 0.6364746094,
+      "time_seconds": 1514.0,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37868,
+      "label": "DRIVE",
+      "confidence": 0.440246582,
+      "time_seconds": 1514.72,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37878,
+      "label": "PASS",
+      "confidence": 0.344909668,
+      "time_seconds": 1515.12,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37920,
+      "label": "DRIVE",
+      "confidence": 0.4625854492,
+      "time_seconds": 1516.8,
+      "chunk_id": 34
+    },
+    {
+      "frame": 37970,
+      "label": "PASS",
+      "confidence": 0.5715942383,
+      "time_seconds": 1518.8,
+      "chunk_id": 34
+    },
+    {
+      "frame": 38072,
+      "label": "DRIVE",
+      "confidence": 0.5475463867,
+      "time_seconds": 1522.88,
+      "chunk_id": 34
+    },
+    {
+      "frame": 38138,
+      "label": "PASS",
+      "confidence": 0.3034973145,
+      "time_seconds": 1525.52,
+      "chunk_id": 34
+    },
+    {
+      "frame": 38186,
+      "label": "PASS",
+      "confidence": 0.7078857422,
+      "time_seconds": 1527.44,
+      "chunk_id": 34
+    },
+    {
+      "frame": 38218,
+      "label": "DRIVE",
+      "confidence": 0.3838704526,
+      "time_seconds": 1528.72,
+      "chunk_id": 34
+    },
+    {
+      "frame": 38266,
+      "label": "DRIVE",
+      "confidence": 0.3027648926,
+      "time_seconds": 1530.64,
+      "chunk_id": 35
+    },
+    {
+      "frame": 38326,
+      "label": "OUT",
+      "confidence": 0.3613891602,
+      "time_seconds": 1533.04,
+      "chunk_id": 35
+    },
+    {
+      "frame": 38736,
+      "label": "HIGH PASS",
+      "confidence": 0.3438110352,
+      "time_seconds": 1549.44,
+      "chunk_id": 35
+    },
+    {
+      "frame": 38760,
+      "label": "HIGH PASS",
+      "confidence": 0.78125,
+      "time_seconds": 1550.4,
+      "chunk_id": 35
+    },
+    {
+      "frame": 38864,
+      "label": "DRIVE",
+      "confidence": 0.3438720703,
+      "time_seconds": 1554.56,
+      "chunk_id": 35
+    },
+    {
+      "frame": 39264,
+      "label": "SHOT",
+      "confidence": 0.353515625,
+      "time_seconds": 1570.56,
+      "chunk_id": 35
+    },
+    {
+      "frame": 39268,
+      "label": "FREE KICK",
+      "confidence": 0.4148101807,
+      "time_seconds": 1570.72,
+      "chunk_id": 35
+    },
+    {
+      "frame": 39270,
+      "label": "PASS",
+      "confidence": 0.3276062012,
+      "time_seconds": 1570.8,
+      "chunk_id": 35
+    },
+    {
+      "frame": 39342,
+      "label": "OUT",
+      "confidence": 0.414876312,
+      "time_seconds": 1573.68,
+      "chunk_id": 35
+    },
+    {
+      "frame": 39366,
+      "label": "OUT",
+      "confidence": 0.564453125,
+      "time_seconds": 1574.64,
+      "chunk_id": 35
+    },
+    {
+      "frame": 39692,
+      "label": "DRIVE",
+      "confidence": 0.319152832,
+      "time_seconds": 1587.68,
+      "chunk_id": 36
+    },
+    {
+      "frame": 39708,
+      "label": "PASS",
+      "confidence": 0.3684997559,
+      "time_seconds": 1588.32,
+      "chunk_id": 36
+    },
+    {
+      "frame": 39740,
+      "label": "DRIVE",
+      "confidence": 0.3960571289,
+      "time_seconds": 1589.6,
+      "chunk_id": 36
+    },
+    {
+      "frame": 40162,
+      "label": "FREE KICK",
+      "confidence": 0.9475097656,
+      "time_seconds": 1606.48,
+      "chunk_id": 36
+    },
+    {
+      "frame": 40200,
+      "label": "HEADER",
+      "confidence": 0.5758056641,
+      "time_seconds": 1608.0,
+      "chunk_id": 36
+    },
+    {
+      "frame": 40254,
+      "label": "HEADER",
+      "confidence": 0.7227783203,
+      "time_seconds": 1610.16,
+      "chunk_id": 36
+    },
+    {
+      "frame": 40314,
+      "label": "DRIVE",
+      "confidence": 0.5963134766,
+      "time_seconds": 1612.56,
+      "chunk_id": 36
+    },
+    {
+      "frame": 40372,
+      "label": "OUT",
+      "confidence": 0.5118408203,
+      "time_seconds": 1614.88,
+      "chunk_id": 36
+    },
+    {
+      "frame": 40828,
+      "label": "HIGH PASS",
+      "confidence": 0.4000854492,
+      "time_seconds": 1633.12,
+      "chunk_id": 37
+    },
+    {
+      "frame": 40884,
+      "label": "PASS",
+      "confidence": 0.3513997495,
+      "time_seconds": 1635.36,
+      "chunk_id": 37
+    },
+    {
+      "frame": 40892,
+      "label": "DRIVE",
+      "confidence": 0.5368652344,
+      "time_seconds": 1635.68,
+      "chunk_id": 37
+    },
+    {
+      "frame": 42402,
+      "label": "PASS",
+      "confidence": 0.3999023438,
+      "time_seconds": 1696.08,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42414,
+      "label": "HIGH PASS",
+      "confidence": 0.787109375,
+      "time_seconds": 1696.56,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42494,
+      "label": "HEADER",
+      "confidence": 0.5016479492,
+      "time_seconds": 1699.76,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42560,
+      "label": "PASS",
+      "confidence": 0.3721313477,
+      "time_seconds": 1702.4,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42602,
+      "label": "DRIVE",
+      "confidence": 0.3183288574,
+      "time_seconds": 1704.08,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42700,
+      "label": "PASS",
+      "confidence": 0.3355712891,
+      "time_seconds": 1708.0,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42718,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.4276529849,
+      "time_seconds": 1708.72,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42734,
+      "label": "OUT",
+      "confidence": 0.7724609375,
+      "time_seconds": 1709.36,
+      "chunk_id": 38
+    },
+    {
+      "frame": 42764,
+      "label": "OUT",
+      "confidence": 0.346862793,
+      "time_seconds": 1710.56,
+      "chunk_id": 39
+    },
+    {
+      "frame": 43506,
+      "label": "CROSS",
+      "confidence": 0.9921875,
+      "time_seconds": 1740.24,
+      "chunk_id": 39
+    },
+    {
+      "frame": 43538,
+      "label": "HEADER",
+      "confidence": 0.6412353516,
+      "time_seconds": 1741.52,
+      "chunk_id": 39
+    },
+    {
+      "frame": 43624,
+      "label": "DRIVE",
+      "confidence": 0.4228515625,
+      "time_seconds": 1744.96,
+      "chunk_id": 39
+    },
+    {
+      "frame": 43676,
+      "label": "PASS",
+      "confidence": 0.4970092773,
+      "time_seconds": 1747.04,
+      "chunk_id": 39
+    },
+    {
+      "frame": 43704,
+      "label": "OUT",
+      "confidence": 0.3094177246,
+      "time_seconds": 1748.16,
+      "chunk_id": 39
+    },
+    {
+      "frame": 43738,
+      "label": "OUT",
+      "confidence": 0.4158325195,
+      "time_seconds": 1749.52,
+      "chunk_id": 39
+    },
+    {
+      "frame": 44414,
+      "label": "HIGH PASS",
+      "confidence": 0.9833984375,
+      "time_seconds": 1776.56,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44558,
+      "label": "DRIVE",
+      "confidence": 0.3032531738,
+      "time_seconds": 1782.32,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44584,
+      "label": "DRIVE",
+      "confidence": 0.4970703125,
+      "time_seconds": 1783.36,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44612,
+      "label": "PASS",
+      "confidence": 0.4183959961,
+      "time_seconds": 1784.48,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44614,
+      "label": "DRIVE",
+      "confidence": 0.3332519531,
+      "time_seconds": 1784.56,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44654,
+      "label": "PASS",
+      "confidence": 0.5762939453,
+      "time_seconds": 1786.16,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44702,
+      "label": "DRIVE",
+      "confidence": 0.5733032227,
+      "time_seconds": 1788.08,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44758,
+      "label": "PASS",
+      "confidence": 0.3171386719,
+      "time_seconds": 1790.32,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44782,
+      "label": "PASS",
+      "confidence": 0.4126586914,
+      "time_seconds": 1791.28,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44812,
+      "label": "PASS",
+      "confidence": 0.5922851562,
+      "time_seconds": 1792.48,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44972,
+      "label": "PASS",
+      "confidence": 0.4606119692,
+      "time_seconds": 1798.88,
+      "chunk_id": 40
+    },
+    {
+      "frame": 44996,
+      "label": "PASS",
+      "confidence": 0.7083333135,
+      "time_seconds": 1799.84,
+      "chunk_id": 40
+    },
+    {
+      "frame": 45038,
+      "label": "CROSS",
+      "confidence": 0.6069335938,
+      "time_seconds": 1801.52,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45050,
+      "label": "DRIVE",
+      "confidence": 0.3045959473,
+      "time_seconds": 1802.0,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45118,
+      "label": "OUT",
+      "confidence": 0.526184082,
+      "time_seconds": 1804.72,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45142,
+      "label": "OUT",
+      "confidence": 0.7885742188,
+      "time_seconds": 1805.68,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45164,
+      "label": "OUT",
+      "confidence": 0.4099841648,
+      "time_seconds": 1806.56,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45382,
+      "label": "THROW IN",
+      "confidence": 0.6211700439,
+      "time_seconds": 1815.28,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45584,
+      "label": "THROW IN",
+      "confidence": 0.9916992188,
+      "time_seconds": 1823.36,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45750,
+      "label": "DRIVE",
+      "confidence": 0.3547668457,
+      "time_seconds": 1830.0,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45794,
+      "label": "DRIVE",
+      "confidence": 0.5838012695,
+      "time_seconds": 1831.76,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45840,
+      "label": "DRIVE",
+      "confidence": 0.3005371094,
+      "time_seconds": 1833.6,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45884,
+      "label": "PASS",
+      "confidence": 0.7142333984,
+      "time_seconds": 1835.36,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45930,
+      "label": "DRIVE",
+      "confidence": 0.4625854492,
+      "time_seconds": 1837.2,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45950,
+      "label": "PASS",
+      "confidence": 0.3689575195,
+      "time_seconds": 1838.0,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45966,
+      "label": "DRIVE",
+      "confidence": 0.3397216797,
+      "time_seconds": 1838.64,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45990,
+      "label": "DRIVE",
+      "confidence": 0.4248046875,
+      "time_seconds": 1839.6,
+      "chunk_id": 41
+    },
+    {
+      "frame": 45998,
+      "label": "PASS",
+      "confidence": 0.3832702637,
+      "time_seconds": 1839.92,
+      "chunk_id": 41
+    },
+    {
+      "frame": 46030,
+      "label": "PASS",
+      "confidence": 0.3299255371,
+      "time_seconds": 1841.2,
+      "chunk_id": 41
+    },
+    {
+      "frame": 46054,
+      "label": "PASS",
+      "confidence": 0.7584228516,
+      "time_seconds": 1842.16,
+      "chunk_id": 41
+    },
+    {
+      "frame": 46094,
+      "label": "DRIVE",
+      "confidence": 0.4833984375,
+      "time_seconds": 1843.76,
+      "chunk_id": 41
+    },
+    {
+      "frame": 46146,
+      "label": "PASS",
+      "confidence": 0.5975341797,
+      "time_seconds": 1845.84,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46176,
+      "label": "DRIVE",
+      "confidence": 0.5628051758,
+      "time_seconds": 1847.04,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46230,
+      "label": "PASS",
+      "confidence": 0.6494140625,
+      "time_seconds": 1849.2,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46250,
+      "label": "DRIVE",
+      "confidence": 0.8001708984,
+      "time_seconds": 1850.0,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46362,
+      "label": "PASS",
+      "confidence": 0.5723876953,
+      "time_seconds": 1854.48,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46532,
+      "label": "PASS",
+      "confidence": 0.3651123047,
+      "time_seconds": 1861.28,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46566,
+      "label": "PASS",
+      "confidence": 0.4906005859,
+      "time_seconds": 1862.64,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46596,
+      "label": "DRIVE",
+      "confidence": 0.5441894531,
+      "time_seconds": 1863.84,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46628,
+      "label": "PASS",
+      "confidence": 0.533996582,
+      "time_seconds": 1865.12,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46664,
+      "label": "DRIVE",
+      "confidence": 0.362701416,
+      "time_seconds": 1866.56,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46688,
+      "label": "PASS",
+      "confidence": 0.5160522461,
+      "time_seconds": 1867.52,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46710,
+      "label": "DRIVE",
+      "confidence": 0.4592285156,
+      "time_seconds": 1868.4,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46752,
+      "label": "PASS",
+      "confidence": 0.4115600586,
+      "time_seconds": 1870.08,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46818,
+      "label": "PASS",
+      "confidence": 0.3763275146,
+      "time_seconds": 1872.72,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46882,
+      "label": "OUT",
+      "confidence": 0.3749389648,
+      "time_seconds": 1875.28,
+      "chunk_id": 42
+    },
+    {
+      "frame": 46908,
+      "label": "OUT",
+      "confidence": 0.5998535156,
+      "time_seconds": 1876.32,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47042,
+      "label": "PASS",
+      "confidence": 0.7971191406,
+      "time_seconds": 1881.68,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47080,
+      "label": "DRIVE",
+      "confidence": 0.8153076172,
+      "time_seconds": 1883.2,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47104,
+      "label": "PASS",
+      "confidence": 0.77734375,
+      "time_seconds": 1884.16,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47122,
+      "label": "DRIVE",
+      "confidence": 0.4237670898,
+      "time_seconds": 1884.88,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47162,
+      "label": "PASS",
+      "confidence": 0.6154174805,
+      "time_seconds": 1886.48,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47198,
+      "label": "DRIVE",
+      "confidence": 0.3760070801,
+      "time_seconds": 1887.92,
+      "chunk_id": 42
+    },
+    {
+      "frame": 47264,
+      "label": "PASS",
+      "confidence": 0.7958984375,
+      "time_seconds": 1890.56,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47292,
+      "label": "DRIVE",
+      "confidence": 0.4956054688,
+      "time_seconds": 1891.68,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47310,
+      "label": "PASS",
+      "confidence": 0.4942016602,
+      "time_seconds": 1892.4,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47326,
+      "label": "SHOT",
+      "confidence": 0.9055175781,
+      "time_seconds": 1893.04,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47374,
+      "label": "OUT",
+      "confidence": 0.3078918457,
+      "time_seconds": 1894.96,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47404,
+      "label": "OUT",
+      "confidence": 0.6691894531,
+      "time_seconds": 1896.16,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47428,
+      "label": "OUT",
+      "confidence": 0.544128418,
+      "time_seconds": 1897.12,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47558,
+      "label": "HIGH PASS",
+      "confidence": 0.6028442383,
+      "time_seconds": 1902.32,
+      "chunk_id": 43
+    },
+    {
+      "frame": 47764,
+      "label": "THROW IN",
+      "confidence": 0.535736084,
+      "time_seconds": 1910.56,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48062,
+      "label": "THROW IN",
+      "confidence": 0.9860839844,
+      "time_seconds": 1922.48,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48140,
+      "label": "DRIVE",
+      "confidence": 0.4365234375,
+      "time_seconds": 1925.6,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48204,
+      "label": "DRIVE",
+      "confidence": 0.4541625977,
+      "time_seconds": 1928.16,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48224,
+      "label": "PASS",
+      "confidence": 0.4178466797,
+      "time_seconds": 1928.96,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48296,
+      "label": "PASS",
+      "confidence": 0.7318115234,
+      "time_seconds": 1931.84,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48324,
+      "label": "DRIVE",
+      "confidence": 0.7071533203,
+      "time_seconds": 1932.96,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48352,
+      "label": "PASS",
+      "confidence": 0.7062174678,
+      "time_seconds": 1934.08,
+      "chunk_id": 43
+    },
+    {
+      "frame": 48400,
+      "label": "PASS",
+      "confidence": 0.6866455078,
+      "time_seconds": 1936.0,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48434,
+      "label": "PASS",
+      "confidence": 0.6311035156,
+      "time_seconds": 1937.36,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48458,
+      "label": "DRIVE",
+      "confidence": 0.4686279297,
+      "time_seconds": 1938.32,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48494,
+      "label": "CROSS",
+      "confidence": 0.5781860352,
+      "time_seconds": 1939.76,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48576,
+      "label": "PASS",
+      "confidence": 0.3533325195,
+      "time_seconds": 1943.04,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48632,
+      "label": "DRIVE",
+      "confidence": 0.560546875,
+      "time_seconds": 1945.28,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48654,
+      "label": "PASS",
+      "confidence": 0.5509033203,
+      "time_seconds": 1946.16,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48692,
+      "label": "DRIVE",
+      "confidence": 0.4619750977,
+      "time_seconds": 1947.68,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48742,
+      "label": "PASS",
+      "confidence": 0.6466064453,
+      "time_seconds": 1949.68,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48764,
+      "label": "PASS",
+      "confidence": 0.363416036,
+      "time_seconds": 1950.56,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48782,
+      "label": "DRIVE",
+      "confidence": 0.3916015625,
+      "time_seconds": 1951.28,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48816,
+      "label": "PASS",
+      "confidence": 0.78125,
+      "time_seconds": 1952.64,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48856,
+      "label": "PASS",
+      "confidence": 0.7927246094,
+      "time_seconds": 1954.24,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48892,
+      "label": "DRIVE",
+      "confidence": 0.4545898438,
+      "time_seconds": 1955.68,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48922,
+      "label": "PASS",
+      "confidence": 0.6918945312,
+      "time_seconds": 1956.88,
+      "chunk_id": 44
+    },
+    {
+      "frame": 48978,
+      "label": "DRIVE",
+      "confidence": 0.30859375,
+      "time_seconds": 1959.12,
+      "chunk_id": 44
+    },
+    {
+      "frame": 49036,
+      "label": "OUT",
+      "confidence": 0.5743408203,
+      "time_seconds": 1961.44,
+      "chunk_id": 44
+    },
+    {
+      "frame": 49454,
+      "label": "THROW IN",
+      "confidence": 0.8706054688,
+      "time_seconds": 1978.16,
+      "chunk_id": 44
+    },
+    {
+      "frame": 49498,
+      "label": "THROW IN",
+      "confidence": 0.739908874,
+      "time_seconds": 1979.92,
+      "chunk_id": 44
+    },
+    {
+      "frame": 49542,
+      "label": "THROW IN",
+      "confidence": 0.3092556,
+      "time_seconds": 1981.68,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49612,
+      "label": "PASS",
+      "confidence": 0.6298828125,
+      "time_seconds": 1984.48,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49638,
+      "label": "DRIVE",
+      "confidence": 0.4722900391,
+      "time_seconds": 1985.52,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49672,
+      "label": "PASS",
+      "confidence": 0.5501098633,
+      "time_seconds": 1986.88,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49696,
+      "label": "PASS",
+      "confidence": 0.3252258301,
+      "time_seconds": 1987.84,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49732,
+      "label": "PASS",
+      "confidence": 0.3805541992,
+      "time_seconds": 1989.28,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49736,
+      "label": "DRIVE",
+      "confidence": 0.4507649839,
+      "time_seconds": 1989.44,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49760,
+      "label": "PASS",
+      "confidence": 0.4028320312,
+      "time_seconds": 1990.4,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49868,
+      "label": "HEADER",
+      "confidence": 0.3840332031,
+      "time_seconds": 1994.72,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49916,
+      "label": "DRIVE",
+      "confidence": 0.3776855469,
+      "time_seconds": 1996.64,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49932,
+      "label": "PASS",
+      "confidence": 0.3063049316,
+      "time_seconds": 1997.28,
+      "chunk_id": 45
+    },
+    {
+      "frame": 49982,
+      "label": "DRIVE",
+      "confidence": 0.3600463867,
+      "time_seconds": 1999.28,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50006,
+      "label": "PASS",
+      "confidence": 0.4725341797,
+      "time_seconds": 2000.24,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50028,
+      "label": "DRIVE",
+      "confidence": 0.3276977539,
+      "time_seconds": 2001.12,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50056,
+      "label": "DRIVE",
+      "confidence": 0.3280334473,
+      "time_seconds": 2002.24,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50088,
+      "label": "PASS",
+      "confidence": 0.5813598633,
+      "time_seconds": 2003.52,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50116,
+      "label": "DRIVE",
+      "confidence": 0.6778564453,
+      "time_seconds": 2004.64,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50172,
+      "label": "PASS",
+      "confidence": 0.3919372559,
+      "time_seconds": 2006.88,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50270,
+      "label": "PASS",
+      "confidence": 0.6633300781,
+      "time_seconds": 2010.8,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50316,
+      "label": "DRIVE",
+      "confidence": 0.3274536133,
+      "time_seconds": 2012.64,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50388,
+      "label": "PASS",
+      "confidence": 0.830078125,
+      "time_seconds": 2015.52,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50430,
+      "label": "DRIVE",
+      "confidence": 0.3987426758,
+      "time_seconds": 2017.2,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50456,
+      "label": "PASS",
+      "confidence": 0.611328125,
+      "time_seconds": 2018.24,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50496,
+      "label": "DRIVE",
+      "confidence": 0.3602600098,
+      "time_seconds": 2019.84,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50518,
+      "label": "PASS",
+      "confidence": 0.6784667969,
+      "time_seconds": 2020.72,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50584,
+      "label": "DRIVE",
+      "confidence": 0.5072631836,
+      "time_seconds": 2023.36,
+      "chunk_id": 45
+    },
+    {
+      "frame": 50646,
+      "label": "PASS",
+      "confidence": 0.8764648438,
+      "time_seconds": 2025.84,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50672,
+      "label": "PASS",
+      "confidence": 0.6702880859,
+      "time_seconds": 2026.88,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50766,
+      "label": "PASS",
+      "confidence": 0.5201416016,
+      "time_seconds": 2030.64,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50802,
+      "label": "DRIVE",
+      "confidence": 0.4161376953,
+      "time_seconds": 2032.08,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50838,
+      "label": "PASS",
+      "confidence": 0.5986328125,
+      "time_seconds": 2033.52,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50880,
+      "label": "PASS",
+      "confidence": 0.8188476562,
+      "time_seconds": 2035.2,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50930,
+      "label": "DRIVE",
+      "confidence": 0.3554077148,
+      "time_seconds": 2037.2,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50960,
+      "label": "PASS",
+      "confidence": 0.342376709,
+      "time_seconds": 2038.4,
+      "chunk_id": 46
+    },
+    {
+      "frame": 50996,
+      "label": "PASS",
+      "confidence": 0.6602783203,
+      "time_seconds": 2039.84,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51018,
+      "label": "DRIVE",
+      "confidence": 0.3810424805,
+      "time_seconds": 2040.72,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51062,
+      "label": "PASS",
+      "confidence": 0.7856445312,
+      "time_seconds": 2042.48,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51126,
+      "label": "PASS",
+      "confidence": 0.7102050781,
+      "time_seconds": 2045.04,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51162,
+      "label": "DRIVE",
+      "confidence": 0.3340759277,
+      "time_seconds": 2046.48,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51256,
+      "label": "PASS",
+      "confidence": 0.6236572266,
+      "time_seconds": 2050.24,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51314,
+      "label": "DRIVE",
+      "confidence": 0.5368041992,
+      "time_seconds": 2052.56,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51358,
+      "label": "DRIVE",
+      "confidence": 0.430847168,
+      "time_seconds": 2054.32,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51388,
+      "label": "PASS",
+      "confidence": 0.73828125,
+      "time_seconds": 2055.52,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51406,
+      "label": "DRIVE",
+      "confidence": 0.7889404297,
+      "time_seconds": 2056.24,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51430,
+      "label": "PASS",
+      "confidence": 0.8182373047,
+      "time_seconds": 2057.2,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51476,
+      "label": "DRIVE",
+      "confidence": 0.4035644531,
+      "time_seconds": 2059.04,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51510,
+      "label": "PASS",
+      "confidence": 0.5523071289,
+      "time_seconds": 2060.4,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51542,
+      "label": "DRIVE",
+      "confidence": 0.5239562988,
+      "time_seconds": 2061.68,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51592,
+      "label": "PASS",
+      "confidence": 0.9008789062,
+      "time_seconds": 2063.68,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51624,
+      "label": "DRIVE",
+      "confidence": 0.571105957,
+      "time_seconds": 2064.96,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51668,
+      "label": "PASS",
+      "confidence": 0.7779541016,
+      "time_seconds": 2066.72,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51696,
+      "label": "DRIVE",
+      "confidence": 0.3006591797,
+      "time_seconds": 2067.84,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51712,
+      "label": "PASS",
+      "confidence": 0.4292297363,
+      "time_seconds": 2068.48,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51744,
+      "label": "DRIVE",
+      "confidence": 0.3422037661,
+      "time_seconds": 2069.76,
+      "chunk_id": 46
+    },
+    {
+      "frame": 51810,
+      "label": "PASS",
+      "confidence": 0.3063964844,
+      "time_seconds": 2072.4,
+      "chunk_id": 47
+    },
+    {
+      "frame": 51816,
+      "label": "OUT",
+      "confidence": 0.3350524902,
+      "time_seconds": 2072.64,
+      "chunk_id": 47
+    },
+    {
+      "frame": 51858,
+      "label": "THROW IN",
+      "confidence": 0.3731079102,
+      "time_seconds": 2074.32,
+      "chunk_id": 47
+    },
+    {
+      "frame": 51862,
+      "label": "PASS",
+      "confidence": 0.5236206055,
+      "time_seconds": 2074.48,
+      "chunk_id": 47
+    },
+    {
+      "frame": 51890,
+      "label": "DRIVE",
+      "confidence": 0.3048706055,
+      "time_seconds": 2075.6,
+      "chunk_id": 47
+    },
+    {
+      "frame": 51940,
+      "label": "DRIVE",
+      "confidence": 0.3343505859,
+      "time_seconds": 2077.6,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52024,
+      "label": "PASS",
+      "confidence": 0.6954345703,
+      "time_seconds": 2080.96,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52088,
+      "label": "PASS",
+      "confidence": 0.5196533203,
+      "time_seconds": 2083.52,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52140,
+      "label": "DRIVE",
+      "confidence": 0.5405273438,
+      "time_seconds": 2085.6,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52182,
+      "label": "PASS",
+      "confidence": 0.8515625,
+      "time_seconds": 2087.28,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52226,
+      "label": "DRIVE",
+      "confidence": 0.662109375,
+      "time_seconds": 2089.04,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52252,
+      "label": "PASS",
+      "confidence": 0.4801635742,
+      "time_seconds": 2090.08,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52280,
+      "label": "DRIVE",
+      "confidence": 0.4171142578,
+      "time_seconds": 2091.2,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52334,
+      "label": "PASS",
+      "confidence": 0.6231689453,
+      "time_seconds": 2093.36,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52374,
+      "label": "OUT",
+      "confidence": 0.3344726562,
+      "time_seconds": 2094.96,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52378,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.4682617188,
+      "time_seconds": 2095.12,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52398,
+      "label": "OUT",
+      "confidence": 0.7635498047,
+      "time_seconds": 2095.92,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52498,
+      "label": "THROW IN",
+      "confidence": 0.9915771484,
+      "time_seconds": 2099.92,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52586,
+      "label": "PASS",
+      "confidence": 0.6212158203,
+      "time_seconds": 2103.44,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52726,
+      "label": "OUT",
+      "confidence": 0.3212076724,
+      "time_seconds": 2109.04,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52734,
+      "label": "PASS",
+      "confidence": 0.3978271484,
+      "time_seconds": 2109.36,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52778,
+      "label": "PASS",
+      "confidence": 0.3435668945,
+      "time_seconds": 2111.12,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52852,
+      "label": "PASS",
+      "confidence": 0.3070475161,
+      "time_seconds": 2114.08,
+      "chunk_id": 47
+    },
+    {
+      "frame": 52886,
+      "label": "PASS",
+      "confidence": 0.7362060547,
+      "time_seconds": 2115.44,
+      "chunk_id": 48
+    },
+    {
+      "frame": 52980,
+      "label": "PASS",
+      "confidence": 0.7249755859,
+      "time_seconds": 2119.2,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53014,
+      "label": "SHOT",
+      "confidence": 0.9298502803,
+      "time_seconds": 2120.56,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53032,
+      "label": "GOAL",
+      "confidence": 0.6856689453,
+      "time_seconds": 2121.28,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53060,
+      "label": "OUT",
+      "confidence": 0.4348754883,
+      "time_seconds": 2122.4,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53560,
+      "label": "HIGH PASS",
+      "confidence": 0.3430633545,
+      "time_seconds": 2142.4,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53842,
+      "label": "HIGH PASS",
+      "confidence": 0.5817463994,
+      "time_seconds": 2153.68,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53852,
+      "label": "PASS",
+      "confidence": 0.3647460938,
+      "time_seconds": 2154.08,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53878,
+      "label": "HIGH PASS",
+      "confidence": 0.4244689941,
+      "time_seconds": 2155.12,
+      "chunk_id": 48
+    },
+    {
+      "frame": 53954,
+      "label": "PASS",
+      "confidence": 0.3521118164,
+      "time_seconds": 2158.16,
+      "chunk_id": 48
+    },
+    {
+      "frame": 54088,
+      "label": "PASS",
+      "confidence": 0.3441467285,
+      "time_seconds": 2163.52,
+      "chunk_id": 49
+    },
+    {
+      "frame": 54148,
+      "label": "DRIVE",
+      "confidence": 0.315246582,
+      "time_seconds": 2165.92,
+      "chunk_id": 49
+    },
+    {
+      "frame": 54420,
+      "label": "PASS",
+      "confidence": 0.3630981445,
+      "time_seconds": 2176.8,
+      "chunk_id": 49
+    },
+    {
+      "frame": 54456,
+      "label": "HIGH PASS",
+      "confidence": 0.3218460083,
+      "time_seconds": 2178.24,
+      "chunk_id": 49
+    },
+    {
+      "frame": 54622,
+      "label": "PASS",
+      "confidence": 0.3356628418,
+      "time_seconds": 2184.88,
+      "chunk_id": 49
+    },
+    {
+      "frame": 54918,
+      "label": "HIGH PASS",
+      "confidence": 0.3941650391,
+      "time_seconds": 2196.72,
+      "chunk_id": 49
+    },
+    {
+      "frame": 55332,
+      "label": "PASS",
+      "confidence": 0.6213378906,
+      "time_seconds": 2213.28,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55434,
+      "label": "OUT",
+      "confidence": 0.3743286133,
+      "time_seconds": 2217.36,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55468,
+      "label": "PASS",
+      "confidence": 0.7137451172,
+      "time_seconds": 2218.72,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55510,
+      "label": "DRIVE",
+      "confidence": 0.3223266602,
+      "time_seconds": 2220.4,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55544,
+      "label": "PASS",
+      "confidence": 0.8172607422,
+      "time_seconds": 2221.76,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55578,
+      "label": "DRIVE",
+      "confidence": 0.3953857422,
+      "time_seconds": 2223.12,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55666,
+      "label": "DRIVE",
+      "confidence": 0.4924926758,
+      "time_seconds": 2226.64,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55732,
+      "label": "OUT",
+      "confidence": 0.4568786621,
+      "time_seconds": 2229.28,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55756,
+      "label": "OUT",
+      "confidence": 0.3455810547,
+      "time_seconds": 2230.24,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55816,
+      "label": "THROW IN",
+      "confidence": 0.3762054443,
+      "time_seconds": 2232.64,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55872,
+      "label": "OUT",
+      "confidence": 0.3620605469,
+      "time_seconds": 2234.88,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55954,
+      "label": "THROW IN",
+      "confidence": 0.7355957031,
+      "time_seconds": 2238.16,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55976,
+      "label": "DRIVE",
+      "confidence": 0.3213500977,
+      "time_seconds": 2239.04,
+      "chunk_id": 50
+    },
+    {
+      "frame": 55980,
+      "label": "PASS",
+      "confidence": 0.3642578125,
+      "time_seconds": 2239.2,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56010,
+      "label": "DRIVE",
+      "confidence": 0.5097045898,
+      "time_seconds": 2240.4,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56024,
+      "label": "PASS",
+      "confidence": 0.307800293,
+      "time_seconds": 2240.96,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56036,
+      "label": "DRIVE",
+      "confidence": 0.4802246094,
+      "time_seconds": 2241.44,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56064,
+      "label": "PASS",
+      "confidence": 0.8067626953,
+      "time_seconds": 2242.56,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56080,
+      "label": "DRIVE",
+      "confidence": 0.451171875,
+      "time_seconds": 2243.2,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56096,
+      "label": "PASS",
+      "confidence": 0.4851074219,
+      "time_seconds": 2243.84,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56124,
+      "label": "PASS",
+      "confidence": 0.6471354365,
+      "time_seconds": 2244.96,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56162,
+      "label": "PASS",
+      "confidence": 0.3040466309,
+      "time_seconds": 2246.48,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56220,
+      "label": "PASS",
+      "confidence": 0.8522135615,
+      "time_seconds": 2248.8,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56248,
+      "label": "DRIVE",
+      "confidence": 0.5096028447,
+      "time_seconds": 2249.92,
+      "chunk_id": 50
+    },
+    {
+      "frame": 56276,
+      "label": "PASS",
+      "confidence": 0.7366943359,
+      "time_seconds": 2251.04,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56340,
+      "label": "DRIVE",
+      "confidence": 0.3050231934,
+      "time_seconds": 2253.6,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56412,
+      "label": "PASS",
+      "confidence": 0.6290283203,
+      "time_seconds": 2256.48,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56450,
+      "label": "DRIVE",
+      "confidence": 0.5882568359,
+      "time_seconds": 2258.0,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56470,
+      "label": "PASS",
+      "confidence": 0.8466796875,
+      "time_seconds": 2258.8,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56508,
+      "label": "DRIVE",
+      "confidence": 0.4788208008,
+      "time_seconds": 2260.32,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56544,
+      "label": "PASS",
+      "confidence": 0.8225097656,
+      "time_seconds": 2261.76,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56576,
+      "label": "DRIVE",
+      "confidence": 0.580078125,
+      "time_seconds": 2263.04,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56600,
+      "label": "DRIVE",
+      "confidence": 0.3998413086,
+      "time_seconds": 2264.0,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56648,
+      "label": "PASS",
+      "confidence": 0.6089477539,
+      "time_seconds": 2265.92,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56672,
+      "label": "DRIVE",
+      "confidence": 0.3413085938,
+      "time_seconds": 2266.88,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56688,
+      "label": "PASS",
+      "confidence": 0.360748291,
+      "time_seconds": 2267.52,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56712,
+      "label": "DRIVE",
+      "confidence": 0.4089355469,
+      "time_seconds": 2268.48,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56732,
+      "label": "PASS",
+      "confidence": 0.3264160156,
+      "time_seconds": 2269.28,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56744,
+      "label": "PLAYER SUCCESSFUL TACKLE",
+      "confidence": 0.5471801758,
+      "time_seconds": 2269.76,
+      "chunk_id": 51
+    },
+    {
+      "frame": 56788,
+      "label": "OUT",
+      "confidence": 0.6751708984,
+      "time_seconds": 2271.52,
+      "chunk_id": 51
+    },
+    {
+      "frame": 57250,
+      "label": "HIGH PASS",
+      "confidence": 0.3405456543,
+      "time_seconds": 2290.0,
+      "chunk_id": 51
+    },
+    {
+      "frame": 57298,
+      "label": "THROW IN",
+      "confidence": 0.9615478516,
+      "time_seconds": 2291.92,
+      "chunk_id": 51
+    },
+    {
+      "frame": 57390,
+      "label": "PASS",
+      "confidence": 0.6722412109,
+      "time_seconds": 2295.6,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57418,
+      "label": "DRIVE",
+      "confidence": 0.5406494141,
+      "time_seconds": 2296.72,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57454,
+      "label": "PASS",
+      "confidence": 0.8125,
+      "time_seconds": 2298.16,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57506,
+      "label": "PASS",
+      "confidence": 0.7481689453,
+      "time_seconds": 2300.24,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57602,
+      "label": "PASS",
+      "confidence": 0.3549804688,
+      "time_seconds": 2304.08,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57626,
+      "label": "DRIVE",
+      "confidence": 0.7041015625,
+      "time_seconds": 2305.04,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57650,
+      "label": "DRIVE",
+      "confidence": 0.443359375,
+      "time_seconds": 2306.0,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57704,
+      "label": "PASS",
+      "confidence": 0.4235839844,
+      "time_seconds": 2308.16,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57832,
+      "label": "PASS",
+      "confidence": 0.6215820312,
+      "time_seconds": 2313.28,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57942,
+      "label": "HIGH PASS",
+      "confidence": 0.6160888672,
+      "time_seconds": 2317.68,
+      "chunk_id": 52
+    },
+    {
+      "frame": 57950,
+      "label": "PASS",
+      "confidence": 0.53125,
+      "time_seconds": 2318.0,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58026,
+      "label": "DRIVE",
+      "confidence": 0.4114532471,
+      "time_seconds": 2321.04,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58134,
+      "label": "PASS",
+      "confidence": 0.7263183594,
+      "time_seconds": 2325.36,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58158,
+      "label": "PASS",
+      "confidence": 0.8322753906,
+      "time_seconds": 2326.32,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58224,
+      "label": "PASS",
+      "confidence": 0.5920410156,
+      "time_seconds": 2328.96,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58276,
+      "label": "PASS",
+      "confidence": 0.6877441406,
+      "time_seconds": 2331.04,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58342,
+      "label": "PASS",
+      "confidence": 0.3229675293,
+      "time_seconds": 2333.68,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58370,
+      "label": "PASS",
+      "confidence": 0.6072998047,
+      "time_seconds": 2334.8,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58400,
+      "label": "DRIVE",
+      "confidence": 0.4562988281,
+      "time_seconds": 2336.0,
+      "chunk_id": 52
+    },
+    {
+      "frame": 58516,
+      "label": "PASS",
+      "confidence": 0.6306152344,
+      "time_seconds": 2340.64,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58554,
+      "label": "PASS",
+      "confidence": 0.5151367188,
+      "time_seconds": 2342.16,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58584,
+      "label": "PASS",
+      "confidence": 0.3945007324,
+      "time_seconds": 2343.36,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58588,
+      "label": "DRIVE",
+      "confidence": 0.3048400879,
+      "time_seconds": 2343.52,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58620,
+      "label": "DRIVE",
+      "confidence": 0.397277832,
+      "time_seconds": 2344.8,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58636,
+      "label": "PASS",
+      "confidence": 0.4368286133,
+      "time_seconds": 2345.44,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58652,
+      "label": "DRIVE",
+      "confidence": 0.3053588867,
+      "time_seconds": 2346.08,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58688,
+      "label": "DRIVE",
+      "confidence": 0.4571533203,
+      "time_seconds": 2347.52,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58710,
+      "label": "PASS",
+      "confidence": 0.5052490234,
+      "time_seconds": 2348.4,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58732,
+      "label": "DRIVE",
+      "confidence": 0.3495483398,
+      "time_seconds": 2349.28,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58756,
+      "label": "DRIVE",
+      "confidence": 0.3311360776,
+      "time_seconds": 2350.24,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58792,
+      "label": "DRIVE",
+      "confidence": 0.4254150391,
+      "time_seconds": 2351.68,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58822,
+      "label": "PASS",
+      "confidence": 0.6584472656,
+      "time_seconds": 2352.88,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58852,
+      "label": "DRIVE",
+      "confidence": 0.3651123047,
+      "time_seconds": 2354.08,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58868,
+      "label": "PASS",
+      "confidence": 0.7777099609,
+      "time_seconds": 2354.72,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58898,
+      "label": "DRIVE",
+      "confidence": 0.3338623047,
+      "time_seconds": 2355.92,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58916,
+      "label": "PASS",
+      "confidence": 0.6437988281,
+      "time_seconds": 2356.64,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58966,
+      "label": "DRIVE",
+      "confidence": 0.4590454102,
+      "time_seconds": 2358.64,
+      "chunk_id": 53
+    },
+    {
+      "frame": 58996,
+      "label": "PASS",
+      "confidence": 0.4614868164,
+      "time_seconds": 2359.84,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59042,
+      "label": "DRIVE",
+      "confidence": 0.5314025879,
+      "time_seconds": 2361.68,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59106,
+      "label": "PASS",
+      "confidence": 0.69921875,
+      "time_seconds": 2364.24,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59148,
+      "label": "PASS",
+      "confidence": 0.7740885615,
+      "time_seconds": 2365.92,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59176,
+      "label": "DRIVE",
+      "confidence": 0.3236999512,
+      "time_seconds": 2367.04,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59194,
+      "label": "PASS",
+      "confidence": 0.6376342773,
+      "time_seconds": 2367.76,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59300,
+      "label": "PASS",
+      "confidence": 0.744140625,
+      "time_seconds": 2372.0,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59354,
+      "label": "PASS",
+      "confidence": 0.4155883789,
+      "time_seconds": 2374.16,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59444,
+      "label": "DRIVE",
+      "confidence": 0.333984375,
+      "time_seconds": 2377.76,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59470,
+      "label": "HIGH PASS",
+      "confidence": 0.66796875,
+      "time_seconds": 2378.8,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59478,
+      "label": "PASS",
+      "confidence": 0.3062133789,
+      "time_seconds": 2379.12,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59536,
+      "label": "HEADER",
+      "confidence": 0.6126098633,
+      "time_seconds": 2381.44,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59546,
+      "label": "DRIVE",
+      "confidence": 0.3065592349,
+      "time_seconds": 2381.84,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59590,
+      "label": "DRIVE",
+      "confidence": 0.3095703125,
+      "time_seconds": 2383.6,
+      "chunk_id": 53
+    },
+    {
+      "frame": 59704,
+      "label": "PASS",
+      "confidence": 0.595703125,
+      "time_seconds": 2388.16,
+      "chunk_id": 54
+    },
+    {
+      "frame": 59738,
+      "label": "PASS",
+      "confidence": 0.3625488281,
+      "time_seconds": 2389.52,
+      "chunk_id": 54
+    },
+    {
+      "frame": 59780,
+      "label": "PASS",
+      "confidence": 0.4688720703,
+      "time_seconds": 2391.2,
+      "chunk_id": 54
+    },
+    {
+      "frame": 59788,
+      "label": "OUT",
+      "confidence": 0.3912658691,
+      "time_seconds": 2391.52,
+      "chunk_id": 54
+    },
+    {
+      "frame": 60004,
+      "label": "PASS",
+      "confidence": 0.4138793945,
+      "time_seconds": 2400.16,
+      "chunk_id": 54
+    },
+    {
+      "frame": 60038,
+      "label": "PASS",
+      "confidence": 0.7071533203,
+      "time_seconds": 2401.52,
+      "chunk_id": 54
+    },
+    {
+      "frame": 60110,
+      "label": "DRIVE",
+      "confidence": 0.3228759766,
+      "time_seconds": 2404.4,
+      "chunk_id": 54
+    },
+    {
+      "frame": 60136,
+      "label": "PASS",
+      "confidence": 0.3458251953,
+      "time_seconds": 2405.44,
+      "chunk_id": 54
+    },
+    {
+      "frame": 60302,
+      "label": "OUT",
+      "confidence": 0.4014892578,
+      "time_seconds": 2412.08,
+      "chunk_id": 54
+    },
+    {
+      "frame": 61690,
+      "label": "THROW IN",
+      "confidence": 0.6184082031,
+      "time_seconds": 2467.6,
+      "chunk_id": 55
+    },
+    {
+      "frame": 61706,
+      "label": "DRIVE",
+      "confidence": 0.3067626953,
+      "time_seconds": 2468.24,
+      "chunk_id": 55
+    },
+    {
+      "frame": 61756,
+      "label": "PASS",
+      "confidence": 0.6953125,
+      "time_seconds": 2470.24,
+      "chunk_id": 55
+    },
+    {
+      "frame": 61816,
+      "label": "DRIVE",
+      "confidence": 0.5856933594,
+      "time_seconds": 2472.64,
+      "chunk_id": 55
+    },
+    {
+      "frame": 61924,
+      "label": "PASS",
+      "confidence": 0.4743652344,
+      "time_seconds": 2476.96,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62040,
+      "label": "DRIVE",
+      "confidence": 0.3741912842,
+      "time_seconds": 2481.6,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62138,
+      "label": "HIGH PASS",
+      "confidence": 0.9331054688,
+      "time_seconds": 2485.52,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62146,
+      "label": "PASS",
+      "confidence": 0.6484375,
+      "time_seconds": 2485.84,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62308,
+      "label": "PASS",
+      "confidence": 0.8153076172,
+      "time_seconds": 2492.32,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62346,
+      "label": "DRIVE",
+      "confidence": 0.6712646484,
+      "time_seconds": 2493.84,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62384,
+      "label": "PASS",
+      "confidence": 0.72265625,
+      "time_seconds": 2495.36,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62412,
+      "label": "PASS",
+      "confidence": 0.3352661133,
+      "time_seconds": 2496.48,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62420,
+      "label": "DRIVE",
+      "confidence": 0.3110046387,
+      "time_seconds": 2496.8,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62438,
+      "label": "PASS",
+      "confidence": 0.5003662109,
+      "time_seconds": 2497.52,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62448,
+      "label": "PLAYER SUCCESSFUL TACKLE",
+      "confidence": 0.3073730469,
+      "time_seconds": 2497.92,
+      "chunk_id": 56
+    },
+    {
+      "frame": 62480,
+      "label": "OUT",
+      "confidence": 0.3496398926,
+      "time_seconds": 2499.2,
+      "chunk_id": 56
+    },
+    {
+      "frame": 63258,
+      "label": "THROW IN",
+      "confidence": 0.9782714844,
+      "time_seconds": 2530.32,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63338,
+      "label": "PASS",
+      "confidence": 0.5936889648,
+      "time_seconds": 2533.52,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63440,
+      "label": "HIGH PASS",
+      "confidence": 0.5266926885,
+      "time_seconds": 2537.6,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63452,
+      "label": "PASS",
+      "confidence": 0.7255859375,
+      "time_seconds": 2538.08,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63522,
+      "label": "PASS",
+      "confidence": 0.3041992188,
+      "time_seconds": 2540.88,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63616,
+      "label": "DRIVE",
+      "confidence": 0.3045654297,
+      "time_seconds": 2544.64,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63904,
+      "label": "OUT",
+      "confidence": 0.483215332,
+      "time_seconds": 2556.16,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63928,
+      "label": "OUT",
+      "confidence": 0.6781005859,
+      "time_seconds": 2557.12,
+      "chunk_id": 57
+    },
+    {
+      "frame": 63952,
+      "label": "OUT",
+      "confidence": 0.3397216797,
+      "time_seconds": 2558.08,
+      "chunk_id": 57
+    },
+    {
+      "frame": 64538,
+      "label": "HIGH PASS",
+      "confidence": 0.4696044922,
+      "time_seconds": 2581.52,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64564,
+      "label": "HIGH PASS",
+      "confidence": 0.8922119141,
+      "time_seconds": 2582.56,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64678,
+      "label": "DRIVE",
+      "confidence": 0.3192138672,
+      "time_seconds": 2587.12,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64680,
+      "label": "HEADER",
+      "confidence": 0.3028564453,
+      "time_seconds": 2587.2,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64724,
+      "label": "DRIVE",
+      "confidence": 0.3500976562,
+      "time_seconds": 2588.96,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64774,
+      "label": "PASS",
+      "confidence": 0.4708251953,
+      "time_seconds": 2590.96,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64800,
+      "label": "PASS",
+      "confidence": 0.302734375,
+      "time_seconds": 2592.0,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64814,
+      "label": "DRIVE",
+      "confidence": 0.3462524414,
+      "time_seconds": 2592.56,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64830,
+      "label": "PASS",
+      "confidence": 0.4365844727,
+      "time_seconds": 2593.2,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64870,
+      "label": "PASS",
+      "confidence": 0.7399902344,
+      "time_seconds": 2594.8,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64884,
+      "label": "DRIVE",
+      "confidence": 0.7344970703,
+      "time_seconds": 2595.36,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64918,
+      "label": "DRIVE",
+      "confidence": 0.3215637207,
+      "time_seconds": 2596.72,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64934,
+      "label": "PASS",
+      "confidence": 0.3829345703,
+      "time_seconds": 2597.36,
+      "chunk_id": 58
+    },
+    {
+      "frame": 64960,
+      "label": "PASS",
+      "confidence": 0.5385742188,
+      "time_seconds": 2598.4,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65054,
+      "label": "PASS",
+      "confidence": 0.3176269531,
+      "time_seconds": 2602.16,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65054,
+      "label": "PLAYER SUCCESSFUL TACKLE",
+      "confidence": 0.419921875,
+      "time_seconds": 2602.16,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65062,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.4936218262,
+      "time_seconds": 2602.48,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65076,
+      "label": "OUT",
+      "confidence": 0.7399902344,
+      "time_seconds": 2603.04,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65214,
+      "label": "HIGH PASS",
+      "confidence": 0.3314412534,
+      "time_seconds": 2608.56,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65242,
+      "label": "HIGH PASS",
+      "confidence": 0.5026448369,
+      "time_seconds": 2609.68,
+      "chunk_id": 58
+    },
+    {
+      "frame": 65312,
+      "label": "PASS",
+      "confidence": 0.4367675781,
+      "time_seconds": 2612.48,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65368,
+      "label": "DRIVE",
+      "confidence": 0.3333129883,
+      "time_seconds": 2614.72,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65458,
+      "label": "PASS",
+      "confidence": 0.3367004395,
+      "time_seconds": 2618.32,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65482,
+      "label": "PASS",
+      "confidence": 0.3239135742,
+      "time_seconds": 2619.28,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65508,
+      "label": "PASS",
+      "confidence": 0.7557373047,
+      "time_seconds": 2620.32,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65552,
+      "label": "DRIVE",
+      "confidence": 0.3914794922,
+      "time_seconds": 2622.08,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65576,
+      "label": "DRIVE",
+      "confidence": 0.3771362305,
+      "time_seconds": 2623.04,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65632,
+      "label": "PASS",
+      "confidence": 0.7973632812,
+      "time_seconds": 2625.28,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65716,
+      "label": "PASS",
+      "confidence": 0.8399658203,
+      "time_seconds": 2628.64,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65768,
+      "label": "DRIVE",
+      "confidence": 0.6441040039,
+      "time_seconds": 2630.72,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65938,
+      "label": "PASS",
+      "confidence": 0.8690185547,
+      "time_seconds": 2637.52,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65968,
+      "label": "DRIVE",
+      "confidence": 0.3635864258,
+      "time_seconds": 2638.72,
+      "chunk_id": 59
+    },
+    {
+      "frame": 65984,
+      "label": "PASS",
+      "confidence": 0.8944091797,
+      "time_seconds": 2639.36,
+      "chunk_id": 59
+    },
+    {
+      "frame": 66032,
+      "label": "DRIVE",
+      "confidence": 0.5900878906,
+      "time_seconds": 2641.28,
+      "chunk_id": 59
+    },
+    {
+      "frame": 66072,
+      "label": "PASS",
+      "confidence": 0.7954101562,
+      "time_seconds": 2642.88,
+      "chunk_id": 59
+    },
+    {
+      "frame": 66100,
+      "label": "DRIVE",
+      "confidence": 0.4874267578,
+      "time_seconds": 2644.0,
+      "chunk_id": 59
+    },
+    {
+      "frame": 66138,
+      "label": "PASS",
+      "confidence": 0.418762207,
+      "time_seconds": 2645.52,
+      "chunk_id": 59
+    },
+    {
+      "frame": 66162,
+      "label": "PASS",
+      "confidence": 0.4672241211,
+      "time_seconds": 2646.48,
+      "chunk_id": 59
+    },
+    {
+      "frame": 66522,
+      "label": "PASS",
+      "confidence": 0.6912841797,
+      "time_seconds": 2660.88,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66564,
+      "label": "DRIVE",
+      "confidence": 0.3084716797,
+      "time_seconds": 2662.56,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66604,
+      "label": "PASS",
+      "confidence": 0.7663574219,
+      "time_seconds": 2664.16,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66668,
+      "label": "PASS",
+      "confidence": 0.5272521973,
+      "time_seconds": 2666.72,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66728,
+      "label": "PASS",
+      "confidence": 0.8039550781,
+      "time_seconds": 2669.12,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66780,
+      "label": "DRIVE",
+      "confidence": 0.4709472656,
+      "time_seconds": 2671.2,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66848,
+      "label": "PASS",
+      "confidence": 0.4319458008,
+      "time_seconds": 2673.92,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66966,
+      "label": "PASS",
+      "confidence": 0.3897094727,
+      "time_seconds": 2678.64,
+      "chunk_id": 60
+    },
+    {
+      "frame": 66984,
+      "label": "DRIVE",
+      "confidence": 0.321472168,
+      "time_seconds": 2679.36,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67056,
+      "label": "DRIVE",
+      "confidence": 0.4627685547,
+      "time_seconds": 2682.24,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67070,
+      "label": "PASS",
+      "confidence": 0.513346374,
+      "time_seconds": 2682.8,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67102,
+      "label": "PASS",
+      "confidence": 0.567199707,
+      "time_seconds": 2684.08,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67164,
+      "label": "DRIVE",
+      "confidence": 0.4526977539,
+      "time_seconds": 2686.56,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67194,
+      "label": "PASS",
+      "confidence": 0.6234130859,
+      "time_seconds": 2687.76,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67274,
+      "label": "DRIVE",
+      "confidence": 0.317565918,
+      "time_seconds": 2690.96,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67310,
+      "label": "DRIVE",
+      "confidence": 0.4644368589,
+      "time_seconds": 2692.4,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67324,
+      "label": "PASS",
+      "confidence": 0.5310872197,
+      "time_seconds": 2692.96,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67350,
+      "label": "DRIVE",
+      "confidence": 0.4449462891,
+      "time_seconds": 2694.0,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67382,
+      "label": "PASS",
+      "confidence": 0.358001709,
+      "time_seconds": 2695.28,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67474,
+      "label": "DRIVE",
+      "confidence": 0.3260091245,
+      "time_seconds": 2698.96,
+      "chunk_id": 60
+    },
+    {
+      "frame": 67540,
+      "label": "OUT",
+      "confidence": 0.3379720151,
+      "time_seconds": 2701.6,
+      "chunk_id": 61
+    },
+    {
+      "frame": 67556,
+      "label": "PASS",
+      "confidence": 0.3247680664,
+      "time_seconds": 2702.24,
+      "chunk_id": 61
+    },
+    {
+      "frame": 67582,
+      "label": "PASS",
+      "confidence": 0.689453125,
+      "time_seconds": 2703.28,
+      "chunk_id": 61
+    },
+    {
+      "frame": 67594,
+      "label": "OUT",
+      "confidence": 0.6632080078,
+      "time_seconds": 2703.76,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68042,
+      "label": "THROW IN",
+      "confidence": 0.9739990234,
+      "time_seconds": 2721.68,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68076,
+      "label": "DRIVE",
+      "confidence": 0.3004455566,
+      "time_seconds": 2723.04,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68100,
+      "label": "PASS",
+      "confidence": 0.4325561523,
+      "time_seconds": 2724.0,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68192,
+      "label": "PASS",
+      "confidence": 0.7244873047,
+      "time_seconds": 2727.68,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68284,
+      "label": "PASS",
+      "confidence": 0.7288818359,
+      "time_seconds": 2731.36,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68326,
+      "label": "DRIVE",
+      "confidence": 0.4266967773,
+      "time_seconds": 2733.04,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68342,
+      "label": "HIGH PASS",
+      "confidence": 0.5913085938,
+      "time_seconds": 2733.68,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68352,
+      "label": "PASS",
+      "confidence": 0.4353841245,
+      "time_seconds": 2734.08,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68424,
+      "label": "OUT",
+      "confidence": 0.3787841797,
+      "time_seconds": 2736.96,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68448,
+      "label": "OUT",
+      "confidence": 0.4819641113,
+      "time_seconds": 2737.92,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68516,
+      "label": "PASS",
+      "confidence": 0.3055877686,
+      "time_seconds": 2740.64,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68540,
+      "label": "DRIVE",
+      "confidence": 0.3552856445,
+      "time_seconds": 2741.6,
+      "chunk_id": 61
+    },
+    {
+      "frame": 68674,
+      "label": "PASS",
+      "confidence": 0.7249755859,
+      "time_seconds": 2746.96,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68762,
+      "label": "PASS",
+      "confidence": 0.4077758789,
+      "time_seconds": 2750.48,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68786,
+      "label": "DRIVE",
+      "confidence": 0.3569946289,
+      "time_seconds": 2751.44,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68790,
+      "label": "PASS",
+      "confidence": 0.3192138672,
+      "time_seconds": 2751.6,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68814,
+      "label": "PASS",
+      "confidence": 0.7169189453,
+      "time_seconds": 2752.56,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68870,
+      "label": "DRIVE",
+      "confidence": 0.3096313477,
+      "time_seconds": 2754.8,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68944,
+      "label": "PASS",
+      "confidence": 0.8053385615,
+      "time_seconds": 2757.76,
+      "chunk_id": 62
+    },
+    {
+      "frame": 68996,
+      "label": "DRIVE",
+      "confidence": 0.329284668,
+      "time_seconds": 2759.84,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69026,
+      "label": "PASS",
+      "confidence": 0.318572998,
+      "time_seconds": 2761.04,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69062,
+      "label": "PASS",
+      "confidence": 0.3423461914,
+      "time_seconds": 2762.48,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69090,
+      "label": "PASS",
+      "confidence": 0.3104248047,
+      "time_seconds": 2763.6,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69154,
+      "label": "PASS",
+      "confidence": 0.3012568156,
+      "time_seconds": 2766.16,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69176,
+      "label": "PASS",
+      "confidence": 0.5428466797,
+      "time_seconds": 2767.04,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69210,
+      "label": "DRIVE",
+      "confidence": 0.5352783203,
+      "time_seconds": 2768.4,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69226,
+      "label": "PASS",
+      "confidence": 0.8081054688,
+      "time_seconds": 2769.04,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69264,
+      "label": "DRIVE",
+      "confidence": 0.520690918,
+      "time_seconds": 2770.56,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69324,
+      "label": "PASS",
+      "confidence": 0.83984375,
+      "time_seconds": 2772.96,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69370,
+      "label": "DRIVE",
+      "confidence": 0.4741210938,
+      "time_seconds": 2774.8,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69412,
+      "label": "PASS",
+      "confidence": 0.7713623047,
+      "time_seconds": 2776.48,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69466,
+      "label": "PASS",
+      "confidence": 0.6856079102,
+      "time_seconds": 2778.64,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69490,
+      "label": "DRIVE",
+      "confidence": 0.3289794922,
+      "time_seconds": 2779.6,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69516,
+      "label": "PASS",
+      "confidence": 0.6654052734,
+      "time_seconds": 2780.64,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69572,
+      "label": "DRIVE",
+      "confidence": 0.3536682129,
+      "time_seconds": 2782.88,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69630,
+      "label": "PASS",
+      "confidence": 0.3232421875,
+      "time_seconds": 2785.2,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69650,
+      "label": "DRIVE",
+      "confidence": 0.3549194336,
+      "time_seconds": 2786.0,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69706,
+      "label": "PASS",
+      "confidence": 0.462097168,
+      "time_seconds": 2788.24,
+      "chunk_id": 62
+    },
+    {
+      "frame": 69758,
+      "label": "PASS",
+      "confidence": 0.3373413086,
+      "time_seconds": 2790.32,
+      "chunk_id": 63
+    },
+    {
+      "frame": 69874,
+      "label": "OUT",
+      "confidence": 0.3662109375,
+      "time_seconds": 2794.96,
+      "chunk_id": 63
+    },
+    {
+      "frame": 69898,
+      "label": "OUT",
+      "confidence": 0.602355957,
+      "time_seconds": 2795.92,
+      "chunk_id": 63
+    },
+    {
+      "frame": 69922,
+      "label": "OUT",
+      "confidence": 0.3920593262,
+      "time_seconds": 2796.88,
+      "chunk_id": 63
+    },
+    {
+      "frame": 70968,
+      "label": "HIGH PASS",
+      "confidence": 0.3686523438,
+      "time_seconds": 2838.72,
+      "chunk_id": 64
+    },
+    {
+      "frame": 71526,
+      "label": "HIGH PASS",
+      "confidence": 0.9497070312,
+      "time_seconds": 2861.04,
+      "chunk_id": 64
+    },
+    {
+      "frame": 71690,
+      "label": "PASS",
+      "confidence": 0.7100830078,
+      "time_seconds": 2867.6,
+      "chunk_id": 64
+    },
+    {
+      "frame": 71730,
+      "label": "PASS",
+      "confidence": 0.3741455078,
+      "time_seconds": 2869.2,
+      "chunk_id": 64
+    },
+    {
+      "frame": 71810,
+      "label": "OUT",
+      "confidence": 0.4138183594,
+      "time_seconds": 2872.4,
+      "chunk_id": 64
+    },
+    {
+      "frame": 71834,
+      "label": "OUT",
+      "confidence": 0.7470703125,
+      "time_seconds": 2873.36,
+      "chunk_id": 64
+    },
+    {
+      "frame": 72414,
+      "label": "THROW IN",
+      "confidence": 0.9909667969,
+      "time_seconds": 2896.56,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72460,
+      "label": "PASS",
+      "confidence": 0.4865722656,
+      "time_seconds": 2898.4,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72608,
+      "label": "PASS",
+      "confidence": 0.5517578125,
+      "time_seconds": 2904.32,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72754,
+      "label": "PASS",
+      "confidence": 0.4407552183,
+      "time_seconds": 2910.16,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72798,
+      "label": "DRIVE",
+      "confidence": 0.4406738281,
+      "time_seconds": 2911.92,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72838,
+      "label": "PASS",
+      "confidence": 0.3786010742,
+      "time_seconds": 2913.52,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72848,
+      "label": "DRIVE",
+      "confidence": 0.3605957031,
+      "time_seconds": 2913.92,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72912,
+      "label": "PASS",
+      "confidence": 0.7164306641,
+      "time_seconds": 2916.48,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72956,
+      "label": "OUT",
+      "confidence": 0.3079833984,
+      "time_seconds": 2918.24,
+      "chunk_id": 65
+    },
+    {
+      "frame": 72994,
+      "label": "DRIVE",
+      "confidence": 0.3635864258,
+      "time_seconds": 2919.76,
+      "chunk_id": 65
+    },
+    {
+      "frame": 73028,
+      "label": "PASS",
+      "confidence": 0.5431213379,
+      "time_seconds": 2921.12,
+      "chunk_id": 65
+    },
+    {
+      "frame": 73060,
+      "label": "DRIVE",
+      "confidence": 0.3990478516,
+      "time_seconds": 2922.4,
+      "chunk_id": 65
+    },
+    {
+      "frame": 73132,
+      "label": "PASS",
+      "confidence": 0.405670166,
+      "time_seconds": 2925.28,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73164,
+      "label": "PASS",
+      "confidence": 0.362701416,
+      "time_seconds": 2926.56,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73198,
+      "label": "PASS",
+      "confidence": 0.7585449219,
+      "time_seconds": 2927.92,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73248,
+      "label": "PASS",
+      "confidence": 0.8575439453,
+      "time_seconds": 2929.92,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73272,
+      "label": "PASS",
+      "confidence": 0.4598388672,
+      "time_seconds": 2930.88,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73298,
+      "label": "DRIVE",
+      "confidence": 0.6663818359,
+      "time_seconds": 2931.92,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73364,
+      "label": "DRIVE",
+      "confidence": 0.3518676758,
+      "time_seconds": 2934.56,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73384,
+      "label": "PASS",
+      "confidence": 0.7347412109,
+      "time_seconds": 2935.36,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73424,
+      "label": "DRIVE",
+      "confidence": 0.4727783203,
+      "time_seconds": 2936.96,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73472,
+      "label": "PASS",
+      "confidence": 0.8106689453,
+      "time_seconds": 2938.88,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73524,
+      "label": "PASS",
+      "confidence": 0.9476318359,
+      "time_seconds": 2940.96,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73564,
+      "label": "DRIVE",
+      "confidence": 0.5690917969,
+      "time_seconds": 2942.56,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73614,
+      "label": "PASS",
+      "confidence": 0.5628662109,
+      "time_seconds": 2944.56,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73646,
+      "label": "DRIVE",
+      "confidence": 0.3510131836,
+      "time_seconds": 2945.84,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73690,
+      "label": "DRIVE",
+      "confidence": 0.3116455078,
+      "time_seconds": 2947.6,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73812,
+      "label": "OUT",
+      "confidence": 0.619140625,
+      "time_seconds": 2952.48,
+      "chunk_id": 66
+    },
+    {
+      "frame": 73968,
+      "label": "THROW IN",
+      "confidence": 0.9381103516,
+      "time_seconds": 2958.72,
+      "chunk_id": 66
+    },
+    {
+      "frame": 74078,
+      "label": "DRIVE",
+      "confidence": 0.4211425781,
+      "time_seconds": 2963.12,
+      "chunk_id": 66
+    },
+    {
+      "frame": 74108,
+      "label": "PASS",
+      "confidence": 0.7756347656,
+      "time_seconds": 2964.32,
+      "chunk_id": 66
+    },
+    {
+      "frame": 74154,
+      "label": "DRIVE",
+      "confidence": 0.5087280273,
+      "time_seconds": 2966.16,
+      "chunk_id": 66
+    },
+    {
+      "frame": 74188,
+      "label": "PASS",
+      "confidence": 0.9237060547,
+      "time_seconds": 2967.52,
+      "chunk_id": 66
+    },
+    {
+      "frame": 74226,
+      "label": "DRIVE",
+      "confidence": 0.4357096255,
+      "time_seconds": 2969.04,
+      "chunk_id": 66
+    },
+    {
+      "frame": 74274,
+      "label": "PASS",
+      "confidence": 0.7712402344,
+      "time_seconds": 2970.96,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74308,
+      "label": "DRIVE",
+      "confidence": 0.6420898438,
+      "time_seconds": 2972.32,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74338,
+      "label": "PASS",
+      "confidence": 0.305267334,
+      "time_seconds": 2973.52,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74356,
+      "label": "DRIVE",
+      "confidence": 0.3142089844,
+      "time_seconds": 2974.24,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74388,
+      "label": "PASS",
+      "confidence": 0.4971923828,
+      "time_seconds": 2975.52,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74390,
+      "label": "HIGH PASS",
+      "confidence": 0.3577880859,
+      "time_seconds": 2975.6,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74530,
+      "label": "PASS",
+      "confidence": 0.5876464844,
+      "time_seconds": 2981.2,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74554,
+      "label": "DRIVE",
+      "confidence": 0.3176879883,
+      "time_seconds": 2982.16,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74580,
+      "label": "PASS",
+      "confidence": 0.6276855469,
+      "time_seconds": 2983.2,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74640,
+      "label": "OUT",
+      "confidence": 0.4346923828,
+      "time_seconds": 2985.6,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74670,
+      "label": "OUT",
+      "confidence": 0.5251159668,
+      "time_seconds": 2986.8,
+      "chunk_id": 67
+    },
+    {
+      "frame": 74994,
+      "label": "OUT",
+      "confidence": 0.3737945557,
+      "time_seconds": 2999.76,
+      "chunk_id": 67
+    },
+    {
+      "frame": 75018,
+      "label": "OUT",
+      "confidence": 0.327922821,
+      "time_seconds": 3000.72,
+      "chunk_id": 67
+    },
+    {
+      "frame": 75226,
+      "label": "THROW IN",
+      "confidence": 0.8873291016,
+      "time_seconds": 3009.04,
+      "chunk_id": 67
+    },
+    {
+      "frame": 75266,
+      "label": "OUT",
+      "confidence": 0.4804077148,
+      "time_seconds": 3010.64,
+      "chunk_id": 67
+    },
+    {
+      "frame": 75290,
+      "label": "OUT",
+      "confidence": 0.5319824219,
+      "time_seconds": 3011.6,
+      "chunk_id": 67
+    },
+    {
+      "frame": 75714,
+      "label": "THROW IN",
+      "confidence": 0.9625244141,
+      "time_seconds": 3028.56,
+      "chunk_id": 68
+    },
+    {
+      "frame": 75738,
+      "label": "DRIVE",
+      "confidence": 0.4133300781,
+      "time_seconds": 3029.52,
+      "chunk_id": 68
+    },
+    {
+      "frame": 75856,
+      "label": "OUT",
+      "confidence": 0.3686218262,
+      "time_seconds": 3034.24,
+      "chunk_id": 68
+    },
+    {
+      "frame": 75882,
+      "label": "OUT",
+      "confidence": 0.4093856812,
+      "time_seconds": 3035.28,
+      "chunk_id": 68
+    },
+    {
+      "frame": 75912,
+      "label": "THROW IN",
+      "confidence": 0.6842346191,
+      "time_seconds": 3036.48,
+      "chunk_id": 68
+    },
+    {
+      "frame": 75942,
+      "label": "DRIVE",
+      "confidence": 0.3746032715,
+      "time_seconds": 3037.68,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76002,
+      "label": "DRIVE",
+      "confidence": 0.4873657227,
+      "time_seconds": 3040.08,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76038,
+      "label": "PASS",
+      "confidence": 0.4069213867,
+      "time_seconds": 3041.52,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76046,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.3480834961,
+      "time_seconds": 3041.84,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76084,
+      "label": "OUT",
+      "confidence": 0.6680908203,
+      "time_seconds": 3043.36,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76108,
+      "label": "OUT",
+      "confidence": 0.4876098633,
+      "time_seconds": 3044.32,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76352,
+      "label": "THROW IN",
+      "confidence": 0.9836425781,
+      "time_seconds": 3054.08,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76416,
+      "label": "THROW IN",
+      "confidence": 0.408996582,
+      "time_seconds": 3056.64,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76484,
+      "label": "DRIVE",
+      "confidence": 0.6199544072,
+      "time_seconds": 3059.36,
+      "chunk_id": 68
+    },
+    {
+      "frame": 76530,
+      "label": "PASS",
+      "confidence": 0.7492675781,
+      "time_seconds": 3061.2,
+      "chunk_id": 69
+    },
+    {
+      "frame": 76568,
+      "label": "DRIVE",
+      "confidence": 0.6320800781,
+      "time_seconds": 3062.72,
+      "chunk_id": 69
+    },
+    {
+      "frame": 76638,
+      "label": "PASS",
+      "confidence": 0.3114929199,
+      "time_seconds": 3065.52,
+      "chunk_id": 69
+    },
+    {
+      "frame": 76686,
+      "label": "PASS",
+      "confidence": 0.5692749023,
+      "time_seconds": 3067.44,
+      "chunk_id": 69
+    },
+    {
+      "frame": 76840,
+      "label": "THROW IN",
+      "confidence": 0.8723144531,
+      "time_seconds": 3073.6,
+      "chunk_id": 69
+    },
+    {
+      "frame": 76874,
+      "label": "PASS",
+      "confidence": 0.4744873047,
+      "time_seconds": 3074.96,
+      "chunk_id": 69
+    },
+    {
+      "frame": 76904,
+      "label": "DRIVE",
+      "confidence": 0.4650878906,
+      "time_seconds": 3076.16,
+      "chunk_id": 69
+    },
+    {
+      "frame": 77064,
+      "label": "OUT",
+      "confidence": 0.4408569336,
+      "time_seconds": 3082.56,
+      "chunk_id": 69
+    },
+    {
+      "frame": 77090,
+      "label": "OUT",
+      "confidence": 0.6691894531,
+      "time_seconds": 3083.6,
+      "chunk_id": 69
+    },
+    {
+      "frame": 77114,
+      "label": "OUT",
+      "confidence": 0.3291015625,
+      "time_seconds": 3084.56,
+      "chunk_id": 69
+    },
+    {
+      "frame": 78546,
+      "label": "FREE KICK",
+      "confidence": 0.8319091797,
+      "time_seconds": 3141.84,
+      "chunk_id": 70
+    },
+    {
+      "frame": 78612,
+      "label": "BALL PLAYER BLOCK",
+      "confidence": 0.4950866699,
+      "time_seconds": 3144.48,
+      "chunk_id": 70
+    },
+    {
+      "frame": 78636,
+      "label": "OUT",
+      "confidence": 0.8345947266,
+      "time_seconds": 3145.44,
+      "chunk_id": 70
+    },
+    {
+      "frame": 78814,
+      "label": "HIGH PASS",
+      "confidence": 0.4468994141,
+      "time_seconds": 3152.56,
+      "chunk_id": 71
+    }
+  ]
+}
