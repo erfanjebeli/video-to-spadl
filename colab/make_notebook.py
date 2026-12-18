@@ -9,7 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ("build_table.py", "colab/half_report.py", "colab/github_results.py", "colab/model_worker.py",
-           "colab/reference.py", "colab/setup_models.py", "colab/checkpoint_monitor.py")
+           "colab/reference.py", "colab/setup_models.py", "colab/checkpoint_monitor.py", "colab/prefetch.py",
+           "colab/pipelined_report.py")
 
 
 def cell(id_, kind, text, **metadata):
@@ -62,6 +63,7 @@ CHUNK_SECONDS = 45
 CONTEXT_SECONDS = 6
 DETECTION_THRESHOLD = 0.30
 TDEED_BATCH_SIZE = 1
+PREFETCH_CHUNKS = 2            # Prepare upcoming clips while the GPU processes the current clip
 MATCH_TOLERANCE_SECONDS = 1.0
 REFERENCE_CLOCK_OFFSET = 0.0  # StatsBomb period clock at KICKOFF_VIDEO_TIME
 SPOT_ONLY = False             # True runs only T-DEED without Eagle tracking
@@ -112,6 +114,7 @@ from zipfile import ZipFile
 report_dir = OUTPUT / 'smoke-test' if RUN_SMOKE_TEST else OUTPUT
 report_dir.mkdir(parents=True, exist_ok=True)
 report_log = report_dir / 'run.log'
+scratch_root = Path('/content/video-to-spadl-work')
 
 def restore_public_checkpoints():
     if not GITHUB_REPOSITORY or github_token:
@@ -139,9 +142,9 @@ def restore_public_checkpoints():
 
 def run_report(output, end):
     video_input = ['--video-url', VIDEO_URL] if VIDEO_URL else ['--video', str(VIDEO_FILE)]
-    command = [sys.executable, '-u', '-m', 'colab.half_report', *video_input,
+    command = [sys.executable, '-u', '-m', 'colab.pipelined_report', *video_input,
                '--start', str(KICKOFF_VIDEO_TIME), '--end', str(end), '--output', str(output),
-               '--scratch', '/content/video-to-spadl-work', '--tdeed', str(MODEL_ROOT / 'T-DEED'),
+               '--scratch', str(scratch_root), '--tdeed', str(MODEL_ROOT / 'T-DEED'),
                '--eagle', str(MODEL_ROOT / 'Eagle'), '--period', str(PERIOD), '--game-id', GAME_ID,
                '--chunk-seconds', str(CHUNK_SECONDS), '--context-seconds', str(CONTEXT_SECONDS),
                '--batch-size', str(TDEED_BATCH_SIZE), '--threshold', str(DETECTION_THRESHOLD),
@@ -155,6 +158,7 @@ def run_report(output, end):
     if RETRY_FAILED_TRACKING:
         command.append('--retry-tracking')
     environment = os.environ.copy()
+    environment['SPADL_PREFETCH_CHUNKS'] = str(PREFETCH_CHUNKS)
     if GITHUB_REPOSITORY and github_token:
         command += ['--github-repository', GITHUB_REPOSITORY]
         environment['SPADL_GITHUB_TOKEN'] = github_token
@@ -168,6 +172,7 @@ else:
     restore_public_checkpoints()
     report_process = run_report(report_dir, min(end_time, KICKOFF_VIDEO_TIME + 30) if RUN_SMOKE_TEST else end_time)
     print(f'Report started (PID {report_process.pid}). Use the progress and backup cells below.')
+
         """),
         cell("status", "code", """
 #@title Check progress
