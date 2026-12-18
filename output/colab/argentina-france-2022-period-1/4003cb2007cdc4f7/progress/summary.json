@@ -1,20 +1,20 @@
 {
   "report_stage": "checkpoint_progress",
-  "analyzed_seconds": 765.0,
+  "analyzed_seconds": 810.0,
   "target_seconds": 3154.56,
-  "chunks": 17,
-  "detections": 243,
+  "chunks": 18,
+  "detections": 264,
   "seam_duplicates_removed": 1,
   "detections_with_pitch_location": 0,
   "tracking_status_counts": {
-    "pending": 16,
+    "pending": 17,
     "no_detections": 1
   },
   "evaluation_tolerance_seconds": 1.0,
-  "comparable_predictions": 142,
-  "comparable_statsbomb_events": 128,
-  "matched": 45,
-  "precision": 0.31690140845070425,
-  "recall": 0.3515625,
-  "f1": 0.3333333333333333
+  "comparable_predictions": 158,
+  "comparable_statsbomb_events": 137,
+  "matched": 49,
+  "precision": 0.310126582278481,
+  "recall": 0.35766423357664234,
+  "f1": 0.33220338983050846
 }
