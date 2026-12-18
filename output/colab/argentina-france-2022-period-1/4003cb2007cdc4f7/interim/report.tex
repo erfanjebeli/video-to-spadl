@@ -1,0 +1,144 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=22mm]{geometry}
+\usepackage{booktabs,array,xcolor}
+\usepackage{hyperref}
+\definecolor{navy}{HTML}{193B53}
+\definecolor{teal}{HTML}{176D70}
+\definecolor{muted}{HTML}{526575}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal,citecolor=navy}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\repo}{\href{https://github.com/erfanjebeli/video-to-spadl}{video-to-spadl}}
+\newcommand{\results}{\href{https://github.com/erfanjebeli/video-to-spadl/tree/colab-results/output/colab/argentina-france-2022-period-1/4003cb2007cdc4f7/interim}{interim results and source files}}
+\newcommand{\notavail}{\textemdash}
+
+\begin{document}
+\thispagestyle{plain}
+{\small\color{teal}\textbf{COMPUTER VISION IN FOOTBALL \hfill INTERIM TECHNICAL REPORT}}\par
+\vspace{5pt}\hrule height 1pt\vspace{8pt}
+{\LARGE\bfseries\color{navy} Video-to-SPADL: Football Event Extraction from the 2022 World Cup Final\par}
+\vspace{5pt}
+{\large Argentina--France, first-half benchmark on Google Colab\par}
+{\small\color{muted} 18 December 2026 \quad | \quad Run \texttt{4003cb2007cdc4f7}}\par
+\vspace{7pt}
+\begin{center}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} llll @{} }
+\toprule
+\textbf{Video coverage} & \textbf{Detected events} & \textbf{Primary F1} & \textbf{Tracking progress} \\
+\textcolor{navy}{\Large\bfseries 52:34.56} & \textcolor{navy}{\Large\bfseries 1,045} & \textcolor{navy}{\Large\bfseries 33.3\%} & \textcolor{navy}{\Large\bfseries 8/70} \\
+Entire first half & All detector labels & $\pm1$ s tolerance & Event-containing chunks \\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\section{Objective and current status}
+The goal is to transform football broadcast video into a timestamped, SPADL-style event table containing event types, estimated locations, and player and team associations, with the ability to benchmark predictions against manually annotated football data. We adapted the existing \repo\ pipeline for a memory-constrained Colab runtime and ran it over the entire first half of the 2022 FIFA World Cup final. The event-spotting pass is complete. Player and ball tracking was paused after eight completed chunks, and all completed checkpoints and reports were published to GitHub before disconnecting the GPU.
+
+\section{Data and processing method}
+The video source was the BBC full-coverage recording available through the Internet Archive~\cite{video}. We selected the interval beginning at video time 4,212.0 seconds and ending approximately 3,154.57 seconds later, covering kickoff through first-half stoppage time. The alternative recording was used because the requested \texttt{M64-1.mp4} source required access approval. The reference is StatsBomb Open Data match 3869685, period 1~\cite{statsbomb}, containing 1,751 annotations across all event types.
+
+\begin{enumerate}
+\item \textbf{Chunking.} Decode the video into 45-second core intervals at 25 frames per second and 960$\times$540 pixels. Include six seconds of context on each side of an interior chunk. The 71 chunks cover one continuous half-relative clock.
+\item \textbf{Event spotting.} Run the SoccerNet-ball T-DEED model~\cite{tdeed} at a confidence threshold of 0.30. Merge overlapping predictions, translate local frame numbers into absolute half time, and remove seam duplicates.
+\item \textbf{Spatial enrichment.} Run Eagle~\cite{eagle} on detected-event chunks to estimate ball coordinates, pitch projection, team color clusters, and local player tracks. Preserve uncertain detections and missing fields rather than fabricating estimates.
+\item \textbf{Evaluation and persistence.} Compare shared video and StatsBomb event classes using one-to-one time matching. Save an Excel workbook, CSV actions, JSON detections, comparison tables, and one resumable checkpoint per chunk.
+\end{enumerate}
+
+\clearpage
+\section{Event detection results}
+Of the 1,045 retained model detections, 587 map to the six comparable evaluation labels. The remaining 458 detections use labels outside this comparison. The 523 reference instances include ordinary and high passes, crosses, throw-ins, free-kick passes, shots, and goals. A goal is counted separately from its shot for class evaluation. Corners, goal kicks and kickoffs are excluded from the reference's ordinary pass category. Consequently, the benchmark evaluates the shared event taxonomy rather than all 1,751 StatsBomb annotations.
+
+\subsection{Primary benchmark: unadjusted half clock, $\pm1$ second}
+Events are matched one-to-one within each class, maximizing the number of eligible matches and then minimizing absolute timing error. Precision is the proportion of evaluated predictions that matched a reference event, recall is the proportion of evaluated reference instances recovered, and $F_1$ is their harmonic mean. Table~\ref{tab:main} reports the actual full-half results.
+
+\begin{table}[h!]
+\centering\small
+\caption{Detection accuracy against StatsBomb with a one-second tolerance.}
+\label{tab:main}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lrrrrrr @{} }
+\toprule
+Class & Predictions & Reference & Matched & Precision & Recall & F1 \\
+\midrule
+Pass (incl. high pass) & 517 & 465 & 183 & 35.4\% & 39.4\% & 37.3\% \\
+Cross & 7 & 7 & 0 & 0.0\% & 0.0\% & 0.0\% \\
+Throw-in & 43 & 20 & 2 & 4.7\% & 10.0\% & 6.3\% \\
+Free kick & 4 & 23 & 0 & 0.0\% & 0.0\% & 0.0\% \\
+Shot & 12 & 6 & 0 & 0.0\% & 0.0\% & 0.0\% \\
+Goal & 4 & 2 & 0 & 0.0\% & 0.0\% & 0.0\% \\
+\midrule
+\textbf{Micro aggregate} & \textbf{587} & \textbf{523} & \textbf{185} & \textbf{31.5\%} & \textbf{35.4\%} & \textbf{33.3\%} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+There were 402 unmatched comparable predictions and 338 missed reference instances. Mean absolute timing error for the 185 matched instances was 0.484 seconds. The primary result indicates that raw event marks require substantial improvement before the output can reliably replace human event annotation. Passes account for most matches, and neither goal was correctly matched at the one-second threshold on the original clock.
+
+\subsection{Sensitivity to the matching tolerance}
+We repeated the comparison with wider time windows, keeping the original timestamps and shared labels unchanged. The improvement at two and three seconds suggests that many detections occur near the correct events but have temporal misalignment.
+
+\begin{table}[h!]
+\centering\small
+\caption{Full-half timing sensitivity. Bars show the micro-averaged F1 score.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} rrccc l @{} }
+\toprule
+Tolerance & Matched & Precision & Recall & F1 & \\
+\midrule
+$\pm0.5$ s & 105 & 17.9\% & 20.1\% & 18.9\% & \textcolor{teal}{\rule{0.57cm}{2.5mm}} \\
+$\pm1$ s & 185 & 31.5\% & 35.4\% & 33.3\% & \textcolor{teal}{\rule{1.00cm}{2.5mm}} \\
+$\pm2$ s & 362 & 61.7\% & 69.2\% & 65.2\% & \textcolor{teal}{\rule{1.96cm}{2.5mm}} \\
+$\pm3$ s & 417 & 71.0\% & 79.7\% & 75.1\% & \textcolor{teal}{\rule{2.25cm}{2.5mm}} \\
+$\pm5$ s & 434 & 73.9\% & 83.0\% & 78.2\% & \textcolor{teal}{\rule{2.35cm}{2.5mm}} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\clearpage
+\section{Exploratory clock calibration}
+We tested a fixed clock adjustment using only detections and reference events from the first ten minutes. Candidate offsets between $-3$ and $+3$ seconds were considered in 0.25-second steps, selecting the offset with the highest micro F1 at a one-second tolerance. The selected adjustment was $+1.5$ seconds added to predicted event times. The remainder of the half, starting at 10:05, was held out to assess that adjustment, with the five-second buffer reducing boundary contamination.
+
+\begin{table}[h!]
+\centering\small
+\caption{Same-match temporal holdout, evaluated at $\pm1$ second. Both rows contain 466 predictions and 421 reference instances.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lrrrrr @{} }
+\toprule
+Clock adjustment & Matched & Precision & Recall & F1 & MAE (s) \\
+\midrule
+Original, 0 s & 152 & 32.6\% & 36.1\% & 34.3\% & 0.476 \\
++1.5 s & 309 & 66.3\% & 73.4\% & 69.7\% & 0.369 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The adjustment recovered 284 of 378 reference passes, 16 of 17 throw-ins, four of four shots, and one of two goals in the held-out interval. This points to a systematic timing discrepancy as an important source of the original evaluation errors. The adjusted result is exploratory, uses a calibration segment from the same match, and needs validation on independent broadcasts. The full-half primary score remains 33.3\% F1. The underlying detector outputs were preserved, and the calibration is available as a separate analysis in the workbook.
+
+\section{Computational achievements and tracking status}
+The pipeline ran on a Colab Tesla T4 with approximately 15 GB of GPU memory, 12.7 GB of system RAM, and two CPU cores. We implemented interval-based decoding and a bounded producer queue that prepares the next clips while inference runs. A 45-second utilization sample before prefetching recorded 12.1\% average GPU utilization and 90\% peak utilization. The low average was associated with video fetching, CPU decoding and model startup. A live prefetch worker successfully prepared upcoming chunks, and the subsequent notebook version integrates that queue directly.
+
+Batch-size experiments were carried out without modifying the primary benchmark. A batch-two trial reached 8,165 MiB of observed GPU usage and exceeded its time limit under concurrent load. A batch-four trial reached 13,389 MiB and was stopped by a memory guard. The current report therefore retains batch one. A separate benchmark is needed to determine the best standalone batch size without interference from the main job.
+
+At the pause, Eagle had completed eight tracking chunks (the opening six minutes). One additional chunk contained no detections, and 62 tracking chunks remained pending. Of 132 actions in the completed tracking intervals, 49 had estimated pitch locations, 39 had a player track key and 38 had a team track key. These fields are model estimates with local track identities. The full-half timeline remains available for all 1,045 detections. Continuing tracking at the observed pace of roughly five minutes per chunk would take around five additional hours, potentially across several Colab sessions. All 71 checkpoints were verified on GitHub and the GPU was disconnected.
+
+\clearpage
+\section{Limitations and next work}
+\begin{itemize}
+\item \textbf{Temporal alignment.} The raw performance changes substantially with tolerance or clock adjustment. Broadcast clocks, actual kickoff, model localization and StatsBomb annotation times must be synchronized using independent visual or metadata evidence. The same-match calibration is promising but does not establish a universal offset.
+\item \textbf{Event completeness and classification.} The model can miss actions, confuse event categories, or detect actions during broadcast replays. The six-label evaluation captures a subset of football events. It does not measure recognition accuracy for every raw label or coverage of every StatsBomb annotation.
+\item \textbf{Camera geometry and player identity.} Broadcast cuts, occlusion, close-ups and uncertain pitch homographies limit spatial estimates. Team and player track keys are local to each chunk and do not establish named player identities. Location and identity accuracy have not been benchmarked against independent spatial ground truth.
+\item \textbf{Partial spatial enrichment.} Only eight of the 70 event-containing chunks were tracked. Missing fields and confidence flags remain visible in the event table. The report should be resumed from the stored checkpoints for complete spatial processing.
+\item \textbf{Generalization.} This is one half of one match using one recording and pretrained models. Test on multiple matches with independent clock calibration and held-out evaluation before drawing conclusions about general football-video performance.
+\end{itemize}
+
+The next priorities are independent clock synchronization, replay/camera-cut filtering, event-specific confidence calibration, and tracking only the neighborhoods required for event locations. Evaluate each improvement on a separate match or temporal holdout and retain the original baseline for comparison.
+
+\section{Reproducibility and deliverables}
+The \href{https://github.com/erfanjebeli/video-to-spadl/blob/colab-benchmark/video_to_spadl_colab.ipynb}{Colab notebook} contains setup, bounded chunk processing, prefetching, checkpoint recovery, event comparison and automatic GitHub backup. The current analysis configuration and all 71 raw checkpoints are in the \href{https://github.com/erfanjebeli/video-to-spadl/tree/colab-results/output/colab/argentina-france-2022-period-1/4003cb2007cdc4f7/checkpoints}{checkpoint directory}. The \results\ contain the consolidated Excel report (including evaluation, tolerance and calibration sheets), CSV actions, event JSON, summary and underlying diagnostic tables. The \href{https://github.com/erfanjebeli/video-to-spadl/blob/colab-benchmark/output/world-cup-2022-colab-performance.md}{performance observations} document the measured GPU and prefetch results. Resume with the same source, kickoff, model weights, normalization, threshold and batch size to reuse the stored work.
+
+\begin{thebibliography}{9}\small
+\bibitem{video} Internet Archive. \emph{Argentina vs France FIFA World Cup 2022 Final, BBC full coverage}. \href{https://archive.org/details/argentina-vs-france-fifa-world-cup-2022-final}{Recording collection}.
+\bibitem{statsbomb} StatsBomb Open Data. \emph{Match 3869685, Argentina vs France, period 1}. \href{https://github.com/hudl/open-data/blob/0bb2d94a146808c2297936b99b6da8e9b2a05138/data/events/3869685.json}{Pinned event annotations}.
+\bibitem{tdeed} T-DEED. \emph{Temporal event spotting model and SoccerNet-ball checkpoint}. \href{https://github.com/arturxe2/T-DEED}{Official code repository}.
+\bibitem{eagle} Eagle. \emph{Football broadcast player tracking and pitch projection}. \href{https://github.com/nreHieW/Eagle}{Model code repository}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,38 @@
+{
+  "game_id": "argentina-france-2022",
+  "period_id": 1,
+  "source_start_seconds": 4212.0,
+  "analyzed_seconds": 3154.56,
+  "normalized_fps": 25,
+  "chunks": 71,
+  "detections": 1045,
+  "seam_duplicates_removed": 10,
+  "detections_with_pitch_location": 49,
+  "chunks_with_tracking_failure": 0,
+  "chunks_with_tracking_pending": 62,
+  "report_stage": "spotting_complete",
+  "coordinate_system": "Eagle native pitch projection in meters, with camera-dependent orientation",
+  "identity": "Team color clusters and player tracks are scoped to each chunk",
+  "endpoint": "Next retained event in the same chunk within four seconds, when a ball location is available",
+  "reference": "StatsBomb Open Data",
+  "reference_url": "https://raw.githubusercontent.com/hudl/open-data/0bb2d94a146808c2297936b99b6da8e9b2a05138/data/events/3869685.json",
+  "reference_clock_offset_seconds": 0.0,
+  "evaluation_tolerance_seconds": 1.0,
+  "snapshot_status": "paused_after_complete_timing",
+  "tracking_status_counts": {
+    "pending": 62,
+    "ok": 8,
+    "no_detections": 1
+  },
+  "primary_evaluation": {
+    "predictions": 587,
+    "reference_events": 523,
+    "matched": 185,
+    "precision": 0.3151618398637138,
+    "recall": 0.35372848948374763,
+    "f1": 0.3333333333333333,
+    "mean_absolute_time_error_seconds": 0.48377837837837834
+  },
+  "clock_calibration_offset_seconds": 1.5,
+  "clock_calibration_holdout_start_seconds": 605.0
+}
