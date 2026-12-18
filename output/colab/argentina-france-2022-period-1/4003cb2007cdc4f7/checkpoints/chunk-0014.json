@@ -1,0 +1,12 @@
+{
+  "chunk": {
+    "id": 14,
+    "core_start": 14625,
+    "core_stop": 15750,
+    "start": 14474,
+    "stop": 15900
+  },
+  "tracking_status": "no_detections",
+  "tracking_error": null,
+  "rows": []
+}
