@@ -1,0 +1,29 @@
+{
+  "video_url": "https://archive.org/download/argentina-vs-france-fifa-world-cup-2022-final/1%20Argentina%20v%20France%20-%20BBC%20UHD%20-%20Full%20Coverage.mp4",
+  "video_length": "1811467965",
+  "video_etag": "\"63a80737-6bf8cebd\"",
+  "video_modified": "Sun, 25 Dec 2022 08:17:59 GMT",
+  "start": 4212.0,
+  "end": 7366.5689999999995,
+  "period": 1,
+  "chunk_seconds": 45.0,
+  "context_seconds": 6.0,
+  "fps": 25,
+  "width": 960,
+  "height": 540,
+  "threshold": 0.3,
+  "batch_size": 1,
+  "actor_distance": 3.0,
+  "spot_only": false,
+  "game_id": "argentina-france-2022",
+  "code": {
+    "half_report.py": "5fe044f9cab9f7914b6acbaf66af2d144671a95baf3a9aab07ccc818068235c3",
+    "model_worker.py": "32405b2481a1019ba87ffd55e014257db21bc1d2a92cce5550dd0d222927f21e",
+    "build_table.py": "4925f1ecd402bae932b28425db680a8e97338f2c2647072bf925bcba76a15316"
+  },
+  "weights": {
+    "tdeed": "f7b5cee134a2cfffc5b76922bbf528fe24cb6cc35c550dba23b9eb1bd4ff3d35",
+    "detector_large_hd.pt": "f4e8eff1d10abcc19019f9ac0c57b84d9fea3630224e068a36779d906b972e7c",
+    "keypoints_main.pth": "78de47ee87e2537732cb54710dd61cea6a935abfece5013d1c279a282515dba1"
+  }
+}
