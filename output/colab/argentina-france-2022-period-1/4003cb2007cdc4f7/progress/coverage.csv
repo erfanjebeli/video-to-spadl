@@ -1,6 +1,6 @@
 chunk_id,start_seconds,stop_seconds,owned_detections,tracking_status,tracking_error
 1,0.0,45.0,13,ok,
-2,45.0,90.0,14,pending,
+2,45.0,90.0,14,ok,
 3,90.0,135.0,13,pending,
 4,135.0,180.0,17,pending,
 5,180.0,225.0,12,pending,
