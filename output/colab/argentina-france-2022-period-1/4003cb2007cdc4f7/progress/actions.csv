@@ -876,3 +876,21 @@ argentina-france-2022,873,1,2602.48,,,,,,,,,,,873,,BALL PLAYER BLOCK,,,,,65062,,
 argentina-france-2022,874,1,2603.04,,,,,,,,,,,874,,OUT,,,,,65076,,0.7399902344,,False,,False,pending,,model,58,1102,6815.04,,,pending,ball location unavailable; player unassigned
 argentina-france-2022,875,1,2608.56,,,,,,,,,,,875,,HIGH PASS,,,,,65214,,0.3314412534,,False,,False,pending,,model,58,1240,6820.56,,,pending,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,876,1,2609.68,,,,,,,,,,,876,,HIGH PASS,,,,,65242,,0.5026448369,,False,,False,pending,,model,58,1268,6821.68,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,877,1,2612.48,,,,,,,,,,,877,0.0,PASS,,,,,65312,,0.4367675781,,False,,False,pending,,model,59,212,6824.48,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,878,1,2614.72,,,,,,,,,,,878,21.0,DRIVE,,,,,65368,,0.3333129883,,False,,False,pending,,model,59,268,6826.72,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,879,1,2618.32,,,,,,,,,,,879,0.0,PASS,,,,,65458,,0.3367004395,,False,,False,pending,,model,59,358,6830.32,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,880,1,2619.28,,,,,,,,,,,880,0.0,PASS,,,,,65482,,0.3239135742,,False,,False,pending,,model,59,382,6831.28,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,881,1,2620.32,,,,,,,,,,,881,0.0,PASS,,,,,65508,,0.7557373047,,False,,False,pending,,model,59,408,6832.32,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,882,1,2622.08,,,,,,,,,,,882,21.0,DRIVE,,,,,65552,,0.3914794922,,False,,False,pending,,model,59,452,6834.08,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,883,1,2623.04,,,,,,,,,,,883,21.0,DRIVE,,,,,65576,,0.3771362305,,False,,False,pending,,model,59,476,6835.04,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,884,1,2625.28,,,,,,,,,,,884,0.0,PASS,,,,,65632,,0.7973632812,,False,,False,pending,,model,59,532,6837.28,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,885,1,2628.64,,,,,,,,,,,885,0.0,PASS,,,,,65716,,0.8399658203,,False,,False,pending,,model,59,616,6840.64,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,886,1,2630.72,,,,,,,,,,,886,21.0,DRIVE,,,,,65768,,0.6441040039,,False,,False,pending,,model,59,668,6842.72,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,887,1,2637.52,,,,,,,,,,,887,0.0,PASS,,,,,65938,,0.8690185547,,False,,False,pending,,model,59,838,6849.52,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,888,1,2638.72,,,,,,,,,,,888,21.0,DRIVE,,,,,65968,,0.3635864258,,False,,False,pending,,model,59,868,6850.72,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,889,1,2639.36,,,,,,,,,,,889,0.0,PASS,,,,,65984,,0.8944091797,,False,,False,pending,,model,59,884,6851.36,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,890,1,2641.28,,,,,,,,,,,890,21.0,DRIVE,,,,,66032,,0.5900878906,,False,,False,pending,,model,59,932,6853.28,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,891,1,2642.88,,,,,,,,,,,891,0.0,PASS,,,,,66072,,0.7954101562,,False,,False,pending,,model,59,972,6854.88,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,892,1,2644.0,,,,,,,,,,,892,21.0,DRIVE,,,,,66100,,0.4874267578,,False,,False,pending,,model,59,1000,6856.0,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,893,1,2645.52,,,,,,,,,,,893,0.0,PASS,,,,,66138,,0.418762207,,False,,False,pending,,model,59,1038,6857.52,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,894,1,2646.48,,,,,,,,,,,894,0.0,PASS,,,,,66162,,0.4672241211,,False,,False,pending,,model,59,1062,6858.48,,,pending,low model confidence; ball location unavailable; player unassigned
