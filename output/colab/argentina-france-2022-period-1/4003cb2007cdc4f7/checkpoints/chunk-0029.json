@@ -1,0 +1,46 @@
+{
+  "chunk": {
+    "id": 29,
+    "core_start": 31500,
+    "core_stop": 32625,
+    "start": 31350,
+    "stop": 32775
+  },
+  "tracking_status": "pending",
+  "tracking_error": null,
+  "rows": [
+    {
+      "game_id": "argentina-france-2022",
+      "original_event_id": 0,
+      "period_id": 1,
+      "time_seconds": 17.76,
+      "team_id": null,
+      "team_name": null,
+      "team_side": null,
+      "player_id": null,
+      "jersey_number": null,
+      "player_name": null,
+      "start_x": null,
+      "start_y": null,
+      "end_x": null,
+      "end_y": null,
+      "action_id": 0,
+      "type_id": 0,
+      "type_name": "PASS",
+      "result_id": null,
+      "result_name": null,
+      "bodypart_id": null,
+      "bodypart_name": null,
+      "tdeed_frame": 444,
+      "end_frame": null,
+      "tdeed_confidence": 0.3203430176,
+      "player_distance_m": null,
+      "ball_observed_start": false,
+      "ball_observed_end": null,
+      "on_pitch": false,
+      "review_status": "pending",
+      "operator_note": null,
+      "event_source": "model"
+    }
+  ]
+}
