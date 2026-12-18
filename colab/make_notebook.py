@@ -29,7 +29,7 @@ Run T-DEED for event marks and Eagle for estimated pitch locations and track IDs
 
 1. Choose a GPU in **Runtime → Change runtime type**. The notebook is configured for the BBC coverage MP4 from the [Internet Archive match collection](https://archive.org/details/argentina-vs-france-fifa-world-cup-2022-final). For a different recording, set `VIDEO_FILE`, `VIDEO_URL`, and `KICKOFF_VIDEO_TIME` to match that file.
 2. Run setup and **Start or resume the first-half report**. Video chunks are read directly into Colab's temporary `/content/` filesystem. `RUN_SMOKE_TEST` limits the run to 30 seconds. The event timing report is exported before adding pitch coordinates with Eagle.
-3. **Monitor and back up the report** exports changed checkpoints while the report runs. **Download report and checkpoints** also makes a snapshot on demand. The next run restores saved chunks from the public `colab-results` branch when the source and settings match. A Colab Secret named `SPADL_GITHUB_TOKEN` can enable direct writes to the branch.
+3. With a Colab Secret named `SPADL_GITHUB_TOKEN`, **Monitor and back up the report** verifies automatic writes to the results branch and disconnects the GPU after completion. Without that secret, run **Download report and checkpoints** periodically as a standalone cell. The next run restores saved chunks from the public `colab-results` branch when the source and settings match.
 
 Event annotations are supplied by [StatsBomb Open Data](https://github.com/hudl/open-data/blob/master/data/events/3869685.json). The evaluation compares shared labels on the selected timeline. The workbook identifies the source of each event table.
         """),
@@ -179,7 +179,7 @@ if report_log.exists():
         cell("backup", "code", """
 #@title Download report and checkpoints
 from datetime import datetime, timezone
-from IPython.display import Javascript, display
+from google.colab import files
 from zipfile import ZIP_DEFLATED, ZipFile
 
 def backup_results():
@@ -201,21 +201,7 @@ def backup_results():
             for path in report_files:
                 archive.write(path, f'{prefix}/{path.name}')
     print(f'Checkpoint bundle ready: {bundle.name}')
-    # The long-running monitor cell cannot service Colab's normal file-download
-    # comm requests until it ends. Deliver the small ZIP through its output.
-    encoded = base64.b64encode(bundle.read_bytes()).decode('ascii')
-    display(Javascript(f'''
-        (() => {{
-            const bytes = Uint8Array.from(atob({json.dumps(encoded)}), c => c.charCodeAt(0));
-            const link = document.createElement('a');
-            link.href = URL.createObjectURL(new Blob([bytes], {{type:'application/zip'}}));
-            link.download = {json.dumps(bundle.name)};
-            document.body.appendChild(link);
-            link.click();
-            link.remove();
-            setTimeout(() => URL.revokeObjectURL(link.href), 10000);
-        }})()
-    '''))
+    files.download(str(bundle))
 
 backup_results()
         """),
@@ -225,21 +211,21 @@ import hashlib
 import time
 from IPython.display import clear_output
 
-last_state = None
-while True:
+exit_code = report_process.poll()
+while github_token and exit_code is None:
     active_state = tuple((p.name, p.stat().st_mtime_ns) for p in sorted(report_dir.glob('checkpoints/*/chunk-*.json')))
     exit_code = report_process.poll()
     clear_output(wait=True)
     print(f'{len(active_state)} checkpoints; report process: {exit_code}', flush=True)
     if report_log.exists():
         print(chr(10).join(report_log.read_text(encoding='utf-8', errors='replace').splitlines()[-12:]), flush=True)
-    if active_state != last_state or exit_code is not None:
-        if not github_token:
-            backup_results()
-        last_state = active_state
     if exit_code is not None:
         break
-    time.sleep(90)
+    time.sleep(30)
+
+if not github_token and exit_code is None:
+    print('Run Download report and checkpoints periodically as a standalone cell. Once the report '
+          'finishes and the final backup is published, rerun this cell to verify and disconnect.')
 
 if exit_code == 0 and GITHUB_REPOSITORY:
     from google.colab import runtime
