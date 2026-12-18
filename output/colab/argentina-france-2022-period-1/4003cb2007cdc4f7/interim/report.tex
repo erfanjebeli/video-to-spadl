@@ -121,6 +121,38 @@ Batch-size experiments were carried out without modifying the primary benchmark.
 At the pause, Eagle had completed eight tracking chunks (the opening six minutes). One additional chunk contained no detections, and 62 tracking chunks remained pending. Of 132 actions in the completed tracking intervals, 49 had estimated pitch locations, 39 had a player track key and 38 had a team track key. These fields are model estimates with local track identities. The full-half timeline remains available for all 1,045 detections. Continuing tracking at the observed pace of roughly five minutes per chunk would take around five additional hours, potentially across several Colab sessions. All 71 checkpoints were verified on GitHub and the GPU was disconnected.
 
 \clearpage
+\section{Practical interpretation and remaining work}
+\subsection{What did the system successfully recognize?}
+The completed video pass produced an event candidate for each of 1,045 retained detections, with a type label, confidence score and timestamp. Across the entire half, 465 ordinary passes and 52 high passes were predicted. Other frequently predicted labels included drive (315), out (118) and throw-in (43). These are model output counts. The raw timestamp benchmark confirmed 185 one-to-one matches among the 587 comparable predictions, while 402 predictions had no matching reference instance within one second and 338 reference instances were missed. No ground-truth correctness claim can be made for the 458 predictions in labels outside the shared evaluation taxonomy.
+
+The clock calibration gives a more informative view of recognition performance. On the held-out interval (10:05 to halftime), the fixed $+1.5$-second adjustment matched 309 of 466 comparable predictions and recovered 309 of 421 reference instances. The remaining errors comprised 157 unmatched predictions and 112 missed reference instances. Table~\ref{tab:calibratedclasses} shows the class-by-class results.
+
+\begin{table}[h!]
+\centering\small
+\caption{Held-out detection performance after clock calibration, using a one-second matching tolerance.}
+\label{tab:calibratedclasses}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lrrrrrr @{} }
+\toprule
+Class & Predictions & Reference & Matched & Precision & Recall & F1 \\
+\midrule
+Pass (incl. high pass) & 411 & 378 & 284 & 69.1\% & 75.1\% & 72.0\% \\
+Cross & 5 & 4 & 2 & 40.0\% & 50.0\% & 44.4\% \\
+Throw-in & 36 & 17 & 16 & 44.4\% & 94.1\% & 60.4\% \\
+Free kick & 4 & 16 & 2 & 50.0\% & 12.5\% & 20.0\% \\
+Shot & 8 & 4 & 4 & 50.0\% & 100.0\% & 66.7\% \\
+Goal & 2 & 2 & 1 & 50.0\% & 50.0\% & 50.0\% \\
+\midrule
+\textbf{Micro aggregate} & \textbf{466} & \textbf{421} & \textbf{309} & \textbf{66.3\%} & \textbf{73.4\%} & \textbf{69.7\%} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For example, the predicted Di Mar\'ia goal timestamp was 35:21.28. Applying the learned offset moved it to 35:22.78, within 0.133 seconds of the StatsBomb reference at 35:22.647. The Messi goal at 22:24.114 remained unmatched. This makes the current output useful for retrieving candidate events for review, with temporal alignment and classification errors still limiting completeness and precision.
+
+\subsection{What would take approximately five more hours?}
+All 71 chunks already have event-spotting checkpoints. The pending stage is Eagle spatial enrichment, which estimates ball coordinates, tracks players across frames, projects locations onto the pitch and associates events with local player/team track identifiers. Eight event-containing chunks are complete, one chunk has no detections, and 62 chunks remain. At roughly five minutes per chunk, the estimated remaining GPU processing is $62 \times 5 = 310$ minutes (approximately 5 hours and 10 minutes), excluding session setup and interruptions. The event-detection benchmark is already complete and does not require this remaining tracking pass.
+
+\clearpage
 \section{Limitations and next work}
 \begin{itemize}
 \item \textbf{Temporal alignment.} The raw performance changes substantially with tolerance or clock adjustment. Broadcast clocks, actual kickoff, model localization and StatsBomb annotation times must be synchronized using independent visual or metadata evidence. The same-match calibration is promising but does not establish a universal offset.
