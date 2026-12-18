@@ -159,7 +159,8 @@ def run_report(output, end):
         command += ['--github-repository', GITHUB_REPOSITORY]
         environment['SPADL_GITHUB_TOKEN'] = github_token
     with report_log.open('w', encoding='utf-8') as log:
-        return subprocess.Popen(command, cwd=PROJECT, env=environment, stdout=log, stderr=subprocess.STDOUT)
+        return subprocess.Popen(command, cwd=PROJECT, env=environment, stdout=log, stderr=subprocess.STDOUT,
+                                start_new_session=True)
 
 if 'report_process' in globals() and report_process.poll() is None:
     print(f'Report already running (PID {report_process.pid}).')
@@ -178,7 +179,7 @@ if report_log.exists():
         cell("backup", "code", """
 #@title Download report and checkpoints
 from datetime import datetime, timezone
-from google.colab import files
+from IPython.display import Javascript, display
 from zipfile import ZIP_DEFLATED, ZipFile
 
 def backup_results():
@@ -200,7 +201,21 @@ def backup_results():
             for path in report_files:
                 archive.write(path, f'{prefix}/{path.name}')
     print(f'Checkpoint bundle ready: {bundle.name}')
-    files.download(str(bundle))
+    # The long-running monitor cell cannot service Colab's normal file-download
+    # comm requests until it ends. Deliver the small ZIP through its output.
+    encoded = base64.b64encode(bundle.read_bytes()).decode('ascii')
+    display(Javascript(f'''
+        (() => {{
+            const bytes = Uint8Array.from(atob({json.dumps(encoded)}), c => c.charCodeAt(0));
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(new Blob([bytes], {{type:'application/zip'}}));
+            link.download = {json.dumps(bundle.name)};
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+        }})()
+    '''))
 
 backup_results()
         """),
