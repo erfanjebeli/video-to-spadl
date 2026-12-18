@@ -10,6 +10,7 @@ import sys
 import tempfile
 from dataclasses import asdict, dataclass
 from pathlib import Path
+from urllib.request import Request, urlopen
 
 import pandas as pd
 
@@ -54,8 +55,10 @@ def probe_frames(video):
 
 
 def encode(video, path, start, num_frames, video_filter):
-    command = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-ss", f"{start:.6f}",
-               "-i", str(video), "-map", "0:v:0", "-an"]
+    command = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin", "-y"]
+    if str(video).startswith(("https://", "http://")):
+        command += ["-rw_timeout", "45000000", "-reconnect", "1", "-reconnect_delay_max", "5"]
+    command += ["-ss", f"{start:.6f}", "-i", str(video), "-map", "0:v:0", "-an"]
     if video_filter:
         command += ["-vf", video_filter]
     command += ["-frames:v", str(num_frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
@@ -92,12 +95,15 @@ def empty_tracking(path, frames):
     atomic_json(path / "metadata.json", {"fps": FPS, "team_mapping": {}})
 
 
-def process_chunk(args, chunk, normalized, scratch, checkpoints, total_frames, github=None):
+def process_chunk(args, chunk, video, scratch, checkpoints, total_frames, github=None, spotting_only=False):
     name = f"chunk-{chunk.id:04}"
     checkpoint = checkpoints / f"{name}.json"
+    saved = None
     if checkpoint.exists():
         saved = json.loads(checkpoint.read_text(encoding="utf-8"))
-        if not (args.retry_tracking and saved["tracking_status"] == "failed"):
+        needs_tracking = not spotting_only and not args.spot_only and (
+            saved["tracking_status"] == "pending" or (args.retry_tracking and saved["tracking_status"] == "failed"))
+        if not needs_tracking:
             if github and checkpoint.name not in github.checkpoints:
                 github.save_checkpoint(checkpoint)
             print(f"{name} | resumed | {len(saved['rows'])} detections", flush=True)
@@ -105,27 +111,40 @@ def process_chunk(args, chunk, normalized, scratch, checkpoints, total_frames, g
 
     with tempfile.TemporaryDirectory(prefix=f"{name}-", dir=scratch) as temp:
         folder = Path(temp)
-        clip = folder / "clip.mp4"
+        cache_clips = getattr(args, "spot_first", False) and not args.spot_only
+        clip = scratch / f"{name}.mp4" if cache_clips else folder / "clip.mp4"
         real_frames = chunk.stop - chunk.start
         # Upstream T-DEED only submits complete windows. Synthetic frames at the end
         # give it a final window for the whistle and are filtered out before export.
         padding = max(2 * FPS + 4, 200 - real_frames) if chunk.stop == total_frames else 0
-        decoded = encode(normalized, clip, chunk.start / FPS, real_frames + padding,
-                         f"tpad=stop={padding}:stop_mode=add" if padding else None)
+        # Normalize just the requested interval and preserve the original half clock.
+        video_filter = (f"fps={FPS},scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
+                        f"pad={WIDTH}:{HEIGHT}:(ow-iw)/2:(oh-ih)/2,setsar=1,trim=end_frame={real_frames}")
+        if padding:
+            video_filter += f",tpad=stop={padding}:stop_mode=add"
+        if clip.is_file():
+            decoded = probe_frames(clip)
+        else:
+            print(f"{name} | reading {chunk.start / FPS:.2f}–{chunk.stop / FPS:.2f}s", flush=True)
+            decoded = encode(video, clip, args.start + chunk.start / FPS, real_frames + padding, video_filter)
         if decoded != real_frames + padding:
             raise RuntimeError(f"{name} has {decoded} frames; expected {real_frames + padding}")
 
         spots = folder / "events.json"
-        worker("spot", args.tdeed, clip, spots, checkpoints / f"{name}-spot.log",
-               "--threshold", args.threshold, "--batch-size", args.batch_size)
-        predictions = json.loads(spots.read_text(encoding="utf-8"))["predictions"]
-        predictions = [event for event in predictions if 0 <= event["frame"] < real_frames]
+        if saved is None:
+            worker("spot", args.tdeed, clip, spots, checkpoints / f"{name}-spot.log",
+                   "--threshold", args.threshold, "--batch-size", args.batch_size)
+            predictions = json.loads(spots.read_text(encoding="utf-8"))["predictions"]
+            predictions = [event for event in predictions if 0 <= event["frame"] < real_frames]
+        else:
+            predictions = [{"frame": row["tdeed_frame"], "label": row["type_name"],
+                            "confidence": row["tdeed_confidence"]} for row in saved["rows"]]
         atomic_json(spots, {"predictions": predictions})
 
         track_dir = folder / "tracking"
         tracking_status, message = "ok", None
-        if args.spot_only or not predictions:
-            tracking_status = "disabled" if args.spot_only else "no_detections"
+        if args.spot_only or spotting_only or not predictions:
+            tracking_status = ("no_detections" if not predictions else "disabled" if args.spot_only else "pending")
             empty_tracking(track_dir, real_frames)
         else:
             try:
@@ -143,6 +162,8 @@ def process_chunk(args, chunk, normalized, scratch, checkpoints, total_frames, g
         atomic_json(checkpoint, saved)
         if github:
             github.save_checkpoint(checkpoint)
+        if cache_clips and not spotting_only:
+            clip.unlink(missing_ok=True)
     print(f"{name} | {chunk.core_start / FPS:.2f}–{chunk.core_stop / FPS:.2f}s | "
           f"{len(saved['rows'])} detections with overlap | tracking {tracking_status}", flush=True)
     return saved
@@ -234,6 +255,8 @@ def export(args, actions, coverage, duration, removed):
         "detections": len(actions), "seam_duplicates_removed": removed,
         "detections_with_pitch_location": int(actions.start_x.notna().sum()),
         "chunks_with_tracking_failure": int((coverage.tracking_status == "failed").sum()),
+        "chunks_with_tracking_pending": int((coverage.tracking_status == "pending").sum()),
+        "report_stage": "spotting_complete" if (coverage.tracking_status == "pending").any() else "complete",
         "coordinate_system": "Eagle native pitch projection in meters, with camera-dependent orientation",
         "identity": "Team color clusters and player tracks are scoped to each chunk",
         "endpoint": "Next retained event in the same chunk within four seconds, when a ball location is available",
@@ -272,8 +295,15 @@ def export(args, actions, coverage, duration, removed):
 
 def run(args):
     requested = round((args.end - args.start) * FPS)
-    source_sha = file_digest(args.video)
-    signature = {"video_sha256": source_sha, "start": args.start, "end": args.end, "period": args.period,
+    video_url = getattr(args, "video_url", None)
+    video = video_url or args.video
+    if video_url:
+        with urlopen(Request(video_url, method="HEAD"), timeout=60) as response:
+            source = {"video_url": video_url, "video_length": response.headers.get("Content-Length"),
+                      "video_etag": response.headers.get("ETag"), "video_modified": response.headers.get("Last-Modified")}
+    else:
+        source = {"video_sha256": file_digest(args.video)}
+    signature = {**source, "start": args.start, "end": args.end, "period": args.period,
                  "chunk_seconds": args.chunk_seconds, "context_seconds": args.context_seconds, "fps": FPS,
                  "width": WIDTH, "height": HEIGHT, "threshold": args.threshold, "batch_size": args.batch_size,
                  "actor_distance": args.actor_distance, "spot_only": args.spot_only, "game_id": args.game_id,
@@ -295,17 +325,20 @@ def run(args):
     args.scratch.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="video-to-spadl-", dir=args.scratch) as temp:
         scratch = Path(temp)
-        normalized = scratch / "half.mp4"
-        print(f"Normalizing {requested / FPS:.2f}s at {FPS} fps. Checkpoints: {checkpoints}", flush=True)
-        video_filter = (f"fps={FPS},scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
-                        f"pad={WIDTH}:{HEIGHT}:(ow-iw)/2:(oh-ih)/2,setsar=1")
-        frames = encode(args.video, normalized, args.start, requested, video_filter)
-        if abs(frames - requested) > 1:
-            raise ValueError(f"The source covered only {frames / FPS:.2f}s of the requested {requested / FPS:.2f}s")
-        chunks = list(plan_chunks(frames, args.chunk_seconds, args.context_seconds))
-        results = [process_chunk(args, c, normalized, scratch, checkpoints, frames, github) for c in chunks]
-    actions, coverage, removed = merge_chunks(results, args.start)
-    export(args, actions, coverage, frames / FPS, removed)
+        print(f"Processing {requested / FPS:.2f}s at {FPS} fps in independent chunks. Checkpoints: {checkpoints}", flush=True)
+        chunks = list(plan_chunks(requested, args.chunk_seconds, args.context_seconds))
+        if getattr(args, "spot_first", False) and not args.spot_only:
+            results = [process_chunk(args, c, video, scratch, checkpoints, requested, github, spotting_only=True)
+                       for c in chunks]
+            actions, coverage, removed = merge_chunks(results, args.start)
+            export(args, actions, coverage, requested / FPS, removed)
+            if github:
+                for name in ("spadl.xlsx", "actions.csv", "events.json", "spadl.notes.json"):
+                    github.save(args.output / name)
+            print("All event timings are available. Enriching with Eagle tracking.", flush=True)
+        results = [process_chunk(args, c, video, scratch, checkpoints, requested, github) for c in chunks]
+        actions, coverage, removed = merge_chunks(results, args.start)
+        export(args, actions, coverage, requested / FPS, removed)
     if github:
         for name in ("spadl.xlsx", "actions.csv", "events.json", "spadl.notes.json"):
             github.save(args.output / name)
@@ -314,7 +347,9 @@ def run(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--video", required=True, type=Path)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--video", type=Path)
+    source.add_argument("--video-url", help="A downloadable HTTP(S) video file with byte-range support")
     parser.add_argument("--start", default=0.0, type=float, help="Kickoff timestamp in the video, in seconds")
     parser.add_argument("--end", required=True, type=float, help="End timestamp in the video, including stoppage time")
     parser.add_argument("--game-id", default="world-cup-2022-final")
@@ -329,6 +364,7 @@ def main():
     parser.add_argument("--batch-size", default=1, type=int)
     parser.add_argument("--actor-distance", default=3.0, type=float)
     parser.add_argument("--spot-only", action="store_true")
+    parser.add_argument("--spot-first", action="store_true", help="Export event timing accuracy before Eagle tracking")
     parser.add_argument("--retry-tracking", action="store_true")
     parser.add_argument("--match-id", type=int)
     parser.add_argument("--tolerance", default=1.0, type=float)
@@ -344,7 +380,7 @@ def main():
         parser.error("Use chunks of at least 8 seconds and at least 2 seconds of context per side")
     if not 0 < args.threshold < 1 or min(args.actor_distance, args.batch_size, args.tolerance) <= 0:
         parser.error("Threshold must be in (0,1), and distance, batch size, and tolerance must be positive")
-    if not args.video.is_file() or not (args.tdeed / CHECKPOINT).is_file():
+    if (args.video is not None and not args.video.is_file()) or not (args.tdeed / CHECKPOINT).is_file():
         parser.error("The video and T-DEED checkpoint must exist")
     if not args.spot_only and (not args.eagle or not (args.eagle / "main.py").is_file()):
         parser.error("Specify the Eagle installation or select --spot-only")

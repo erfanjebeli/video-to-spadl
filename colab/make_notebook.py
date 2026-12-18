@@ -28,8 +28,8 @@ def make_notebook():
 Run T-DEED for event marks and Eagle for estimated pitch locations and track IDs. The default benchmark is Argentina–France on 18 December 2022, StatsBomb match `3869685`. The annotated first half runs from kickoff to **52:34.569**, including stoppage time.
 
 1. Choose a GPU in **Runtime → Change runtime type**. The notebook is configured for the BBC coverage MP4 from the [Internet Archive match collection](https://archive.org/details/argentina-vs-france-fifa-world-cup-2022-final). For a different recording, set `VIDEO_FILE`, `VIDEO_URL`, and `KICKOFF_VIDEO_TIME` to match that file.
-2. Run setup and **Start or resume the first-half report**. The report uses Colab's temporary `/content/` filesystem. `RUN_SMOKE_TEST` limits the run to 30 seconds.
-3. **Check progress** shows completed chunks. **Download report and checkpoints** exports the current results for GitHub backup. The next run restores saved chunks from the public `colab-results` branch if the source and settings match. A Colab Secret named `SPADL_GITHUB_TOKEN` can also enable direct writes to the branch.
+2. Run setup and **Start or resume the first-half report**. Video chunks are read directly into Colab's temporary `/content/` filesystem. `RUN_SMOKE_TEST` limits the run to 30 seconds. The event timing report is exported before adding pitch coordinates with Eagle.
+3. **Monitor and back up the report** exports changed checkpoints while the report runs. **Download report and checkpoints** also makes a snapshot on demand. The next run restores saved chunks from the public `colab-results` branch when the source and settings match. A Colab Secret named `SPADL_GITHUB_TOKEN` can enable direct writes to the branch.
 
 Event annotations are supplied by [StatsBomb Open Data](https://github.com/hudl/open-data/blob/master/data/events/3869685.json). The evaluation compares shared labels on the selected timeline. The workbook identifies the source of each event table.
         """),
@@ -58,27 +58,19 @@ MATCH_ID = 3869685
 PERIOD = 1
 GAME_ID = 'argentina-france-2022'
 
-CHUNK_SECONDS = 30
+CHUNK_SECONDS = 45
 CONTEXT_SECONDS = 6
 DETECTION_THRESHOLD = 0.30
 TDEED_BATCH_SIZE = 1
 MATCH_TOLERANCE_SECONDS = 1.0
 REFERENCE_CLOCK_OFFSET = 0.0  # StatsBomb period clock at KICKOFF_VIDEO_TIME
 SPOT_ONLY = False             # True runs only T-DEED without Eagle tracking
+SPOT_FIRST = True
 RETRY_FAILED_TRACKING = False
 RUN_SMOKE_TEST = False
 
 end_time = HALF_END_VIDEO_TIME if HALF_END_VIDEO_TIME is not None else KICKOFF_VIDEO_TIME + REFERENCE_HALF_SECONDS
-if VIDEO_URL and not VIDEO_FILE.is_file():
-    VIDEO_FILE.parent.mkdir(parents=True, exist_ok=True)
-    partial = VIDEO_FILE.with_suffix(VIDEO_FILE.suffix + '.download')
-    print(f'Downloading {VIDEO_FILE.name} into Colab temporary storage.', flush=True)
-    subprocess.run(['curl', '--fail', '--location', '--retry', '5', '--continue-at', '-',
-                    '--output', str(partial), VIDEO_URL], check=True)
-    subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
-                    '-show_entries', 'stream=width,height,r_frame_rate', str(partial)], check=True)
-    partial.replace(VIDEO_FILE)
-if not VIDEO_FILE.is_file():
+if not VIDEO_URL and not VIDEO_FILE.is_file():
     raise FileNotFoundError(f'Upload your match file to {VIDEO_FILE} or provide its direct download URL.')
 
 github_token = None
@@ -106,7 +98,10 @@ for name, source in json.loads(zlib.decompress(base64.b64decode(payload))).items
 setup = [sys.executable, '-m', 'colab.setup_models', '--root', str(MODEL_ROOT), '--cache', str(MODEL_CACHE)]
 if SPOT_ONLY:
     setup.append('--spot-only')
-subprocess.run(setup, cwd=PROJECT, check=True)
+with Path('/content/spadl-setup.log').open('w', encoding='utf-8') as setup_log:
+    installation = subprocess.run(setup, cwd=PROJECT, stdout=setup_log, stderr=subprocess.STDOUT)
+print(Path('/content/spadl-setup.log').read_text(encoding='utf-8', errors='replace')[-12000:])
+installation.check_returncode()
         """, cellView="form"),
         cell("run", "code", """
 #@title Start or resume the first-half report
@@ -143,7 +138,8 @@ def restore_public_checkpoints():
                 path.write_bytes(archive.read(name))
 
 def run_report(output, end):
-    command = [sys.executable, '-u', '-m', 'colab.half_report', '--video', str(VIDEO_FILE),
+    video_input = ['--video-url', VIDEO_URL] if VIDEO_URL else ['--video', str(VIDEO_FILE)]
+    command = [sys.executable, '-u', '-m', 'colab.half_report', *video_input,
                '--start', str(KICKOFF_VIDEO_TIME), '--end', str(end), '--output', str(output),
                '--scratch', '/content/video-to-spadl-work', '--tdeed', str(MODEL_ROOT / 'T-DEED'),
                '--eagle', str(MODEL_ROOT / 'Eagle'), '--period', str(PERIOD), '--game-id', GAME_ID,
@@ -154,6 +150,8 @@ def run_report(output, end):
         command += ['--match-id', str(MATCH_ID)]
     if SPOT_ONLY:
         command.append('--spot-only')
+    if SPOT_FIRST:
+        command.append('--spot-first')
     if RETRY_FAILED_TRACKING:
         command.append('--retry-tracking')
     environment = os.environ.copy()
@@ -183,23 +181,77 @@ from datetime import datetime, timezone
 from google.colab import files
 from zipfile import ZIP_DEFLATED, ZipFile
 
-run_configs = sorted(report_dir.glob('checkpoints/*/run_config.json'), key=lambda p: p.stat().st_mtime)
-if run_configs:
+def backup_results():
+    run_configs = sorted(report_dir.glob('checkpoints/*/run_config.json'), key=lambda p: p.stat().st_mtime)
+    if not run_configs:
+        print('No chunk state to back up yet.')
+        return
     current = run_configs[-1].parent
     prefix = f'output/colab/{GAME_ID}-period-{PERIOD}/{current.name}'
-    stamp = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
+    stamp = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S-%f')
     bundle = Path('/content') / f'spadl-backup-{stamp}.zip'
     with ZipFile(bundle, 'w', compression=ZIP_DEFLATED) as archive:
         archive.write(run_configs[-1], f'{prefix}/checkpoints/run_config.json')
         for checkpoint in sorted(current.glob('chunk-*.json')):
             archive.write(checkpoint, f'{prefix}/checkpoints/{checkpoint.name}')
-        if report_process.poll() == 0:
-            for name in ('spadl.xlsx', 'actions.csv', 'events.json', 'spadl.notes.json'):
-                archive.write(report_dir / name, f'{prefix}/{name}')
+        report_files = [report_dir / name for name in ('spadl.xlsx', 'actions.csv', 'events.json', 'spadl.notes.json')]
+        if all(path.is_file() for path in report_files) and all(
+                path.stat().st_mtime_ns <= report_files[-1].stat().st_mtime_ns for path in report_files):
+            for path in report_files:
+                archive.write(path, f'{prefix}/{path.name}')
     print(f'Checkpoint bundle ready: {bundle.name}')
     files.download(str(bundle))
-else:
-    print('No chunk state to back up yet.')
+
+backup_results()
+        """),
+        cell("monitor", "code", """
+#@title Monitor and back up the report
+import hashlib
+import time
+from IPython.display import clear_output
+
+last_state = None
+while True:
+    active_state = tuple((p.name, p.stat().st_mtime_ns) for p in sorted(report_dir.glob('checkpoints/*/chunk-*.json')))
+    exit_code = report_process.poll()
+    clear_output(wait=True)
+    print(f'{len(active_state)} checkpoints; report process: {exit_code}', flush=True)
+    if report_log.exists():
+        print(chr(10).join(report_log.read_text(encoding='utf-8', errors='replace').splitlines()[-12:]), flush=True)
+    if active_state != last_state or exit_code is not None:
+        if not github_token:
+            backup_results()
+        last_state = active_state
+    if exit_code is not None:
+        break
+    time.sleep(90)
+
+if exit_code == 0 and GITHUB_REPOSITORY:
+    from google.colab import runtime
+    latest = max(report_dir.glob('checkpoints/*/run_config.json'), key=lambda p: p.stat().st_mtime)
+    remote = (f'https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/colab-results/'
+              f'output/colab/{GAME_ID}-period-{PERIOD}/{latest.parent.name}/')
+    artifacts = ('spadl.xlsx', 'actions.csv', 'events.json', 'spadl.notes.json')
+    def report_is_on_github():
+        for name in artifacts:
+            try:
+                with urlopen(remote + name + f'?verify={int(time.time())}', timeout=20) as response:
+                    received = hashlib.sha256(response.read()).digest()
+                if received != hashlib.sha256((report_dir / name).read_bytes()).digest():
+                    return False
+            except OSError:
+                return False
+        return True
+
+    print('Checking that all four report files reached GitHub.', flush=True)
+    for attempt in range(12):
+        if report_is_on_github():
+            print('Verified the report on GitHub. Releasing the GPU.', flush=True)
+            runtime.unassign()
+            break
+        time.sleep(10)
+    else:
+        print('GitHub confirmation is pending. Preserve this runtime until the backup is published.', flush=True)
         """),
         cell("output", "code", """
 #@title Show the report and StatsBomb comparison
@@ -208,7 +260,7 @@ import pandas as pd
 from IPython.display import display
 
 workbook_path = report_dir / 'spadl.xlsx'
-if report_process.poll() != 0 or not workbook_path.is_file():
+if not workbook_path.is_file() or not (report_dir / 'spadl.notes.json').is_file():
     print('The full report is pending. Run Check progress to see the latest status.')
 else:
     summary = json.loads((report_dir / 'spadl.notes.json').read_text())
