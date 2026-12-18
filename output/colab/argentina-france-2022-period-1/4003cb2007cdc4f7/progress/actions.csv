@@ -541,3 +541,10 @@ argentina-france-2022,538,1,1704.08,,,,,,,,,,,538,21.0,DRIVE,,,,,42602,,0.318328
 argentina-france-2022,539,1,1708.0,,,,,,,,,,,539,0.0,PASS,,,,,42700,,0.3355712891,,False,,False,pending,,model,38,1226,5920.0,,,pending,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,540,1,1708.72,,,,,,,,,,,540,,BALL PLAYER BLOCK,,,,,42718,,0.4276529849,,False,,False,pending,,model,38,1244,5920.72,,,pending,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,541,1,1709.36,,,,,,,,,,,541,,OUT,,,,,42734,,0.7724609375,,False,,False,pending,,model,38,1260,5921.36,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,542,1,1710.56,,,,,,,,,,,542,,OUT,,,,,42764,,0.346862793,,False,,False,pending,,model,39,164,5922.56,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,543,1,1740.24,,,,,,,,,,,543,1.0,CROSS,,,,,43506,,0.9921875,,False,,False,pending,,model,39,906,5952.24,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,544,1,1741.52,,,,,,,,,,,544,,HEADER,,,,,43538,,0.6412353516,,False,,False,pending,,model,39,938,5953.52,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,545,1,1744.96,,,,,,,,,,,545,21.0,DRIVE,,,,,43624,,0.4228515625,,False,,False,pending,,model,39,1024,5956.96,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,546,1,1747.04,,,,,,,,,,,546,0.0,PASS,,,,,43676,,0.4970092773,,False,,False,pending,,model,39,1076,5959.04,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,547,1,1748.16,,,,,,,,,,,547,,OUT,,,,,43704,,0.3094177246,,False,,False,pending,,model,39,1104,5960.16,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,548,1,1749.52,,,,,,,,,,,548,,OUT,,,,,43738,,0.4158325195,,False,,False,pending,,model,39,1138,5961.52,,,pending,low model confidence; ball location unavailable; player unassigned
