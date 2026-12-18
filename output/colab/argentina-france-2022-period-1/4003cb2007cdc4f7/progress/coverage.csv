@@ -30,3 +30,4 @@ chunk_id,start_seconds,stop_seconds,owned_detections,tracking_status,tracking_er
 29,1260.0,1305.0,1,pending,
 30,1305.0,1350.0,2,pending,
 31,1350.0,1395.0,3,pending,
+32,1395.0,1440.0,12,pending,
