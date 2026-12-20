@@ -181,13 +181,24 @@ Class & Pred. & Ref. & Matches & Precision & Recall & F1 \\\midrule
                   f"The resumed session on {session['date']} processed {session['new_tracking_chunks']} additional chunks, "
                   f"bringing tracking completion from {session['previous_tracking_chunks']} to {session['completed_tracking_chunks']} of 70. "
                   f"The worker elapsed time was {elapsed:.1f} minutes, averaging {rate:.2f} minutes per newly completed chunk "
-                  "including decoding, model startup, tracking, team naming and checkpoint generation. "
-                  f"The first optimized chunk's frame-processing stage took {session['first_optimized_frame_processing_seconds']} seconds. "
-                  f"A live GPU sample measured {session['gpu_utilization_sample_percent']}\\% utilization and "
-                  f"{session['gpu_memory_sample_mib']:,} MiB of memory use. These observations are individual samples rather than a controlled performance ablation. "
-                  f"At the observed end-to-end rate, the {session['remaining_tracking_chunks']} remaining chunks would require approximately "
-                  f"{rate * session['remaining_tracking_chunks']:.0f} further minutes, plus setup. The runtime was stopped at the user's request "
-                  "and released after the checkpoint bundle was verified on GitHub. The next Google account can resume the same run.\n\n")
+                  "including decoding, model startup, tracking, team naming and checkpoint generation. ")
+        if session.get("first_optimized_frame_processing_seconds") is not None:
+            latex += f"The first optimized chunk's frame-processing stage took {session['first_optimized_frame_processing_seconds']} seconds. "
+        if session.get("gpu_utilization_sample_percent") is not None:
+            latex += f"A live GPU sample measured {session['gpu_utilization_sample_percent']}\\% utilization. "
+        if session.get("gpu_memory_sample_mib") is not None:
+            latex += f"A live GPU memory sample measured {session['gpu_memory_sample_mib']:,} MiB. "
+        elif session.get("gpu_memory_sample_gib") is not None:
+            latex += f"A live GPU memory sample measured {session['gpu_memory_sample_gib']:.1f} GiB. "
+        latex += "These observations are individual samples. A controlled performance ablation remains to be done. "
+        if session["remaining_tracking_chunks"]:
+            latex += (f"At the observed end-to-end rate, the {session['remaining_tracking_chunks']} remaining chunks would require approximately "
+                      f"{rate * session['remaining_tracking_chunks']:.0f} further minutes, plus setup. The runtime was stopped at the user's request. ")
+        else:
+            latex += "The remaining tracking chunks were completed and the full combined evaluation was generated. "
+        if session.get("gpu_released"):
+            latex += "The GPU was released after the checkpoint bundle was verified on GitHub. "
+        latex += "\n\n"
         latex += r"""The new implementation is in \texttt{colab/optimize\_eagle.py} (lazy keypoint caching and bounded detector batching), \texttt{colab/team\_identity.py} (shirt-color evidence), \texttt{colab/pipelined\_report.py} (prefetch and team annotation), \texttt{colab/checkpoint\_monitor.py} (verified transfer and GPU release), \texttt{colab/combined\_eval.py} (joint metrics), and \texttt{colab/finish\_combined.py} (automated evaluation and publication). The original T-DEED timings and earlier tracking checkpoints were retained.\par
 """
     token_path = folder / "token_usage_snapshot.json"
