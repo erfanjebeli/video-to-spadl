@@ -65,7 +65,7 @@ chunk_id,start_seconds,stop_seconds,owned_detections,tracking_status,tracking_er
 64,2835.0,2880.0,6,ok,
 65,2880.0,2925.0,12,ok,
 66,2925.0,2970.0,22,ok,
-67,2970.0,3015.0,16,pending,
+67,2970.0,3015.0,16,ok,
 68,3015.0,3060.0,14,pending,
 69,3060.0,3105.0,10,pending,
 70,3105.0,3150.0,3,pending,
