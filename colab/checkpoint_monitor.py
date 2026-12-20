@@ -67,8 +67,12 @@ def monitor_relay(report_process, report_dir, report_log, game_id, period, repos
             try:
                 if snapshot_is_on_github(repository, payload):
                     print("All available files verified on GitHub. Releasing GPU.", flush=True)
-                    send(b"", "/finish")
-                    runtime.unassign()
+                    try:
+                        send(b"", "/finish")
+                    except OSError:
+                        print("Relay shutdown acknowledgement unavailable; GitHub backup is verified.", flush=True)
+                    finally:
+                        runtime.unassign()
                     return
                 print("Waiting for the GitHub commit to appear.", flush=True)
             except (OSError, ValueError, BadZipFile) as error:

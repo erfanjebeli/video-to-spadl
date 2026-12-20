@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from colab import half_report
 from colab.prefetch import prepare_clip
+from colab.team_identity import name_teams
 
 
 def needs_clip(chunk, scratch, checkpoints, args, spotting_only):
@@ -41,7 +42,33 @@ def process_with_prefetch(original, executor, pending, lookahead, args, chunk, v
         if upcoming.id not in pending and needs_clip(upcoming, scratch, checkpoints, args, spotting_only):
             pending[upcoming.id] = executor.submit(prepare_clip, video, args.start, upcoming, total_frames, scratch)
 
-    return original(args, chunk, video, scratch, checkpoints, total_frames, github, spotting_only)
+    if spotting_only or os.environ.get("SPADL_EAGLE_OPTIMIZE") != "1":
+        return original(args, chunk, video, scratch, checkpoints, total_frames, github, spotting_only)
+
+    checkpoint = checkpoints / f"chunk-{chunk.id:04}.json"
+    before = json.loads(checkpoint.read_text(encoding="utf-8")) if checkpoint.exists() else None
+    if before and before["tracking_status"] not in {"pending", "failed"}:
+        return original(args, chunk, video, scratch, checkpoints, total_frames, github, spotting_only)
+
+    evidence = {}
+    build_actions = half_report.build_actions
+
+    def build_with_names(*parameters, **options):
+        actions, notes = build_actions(*parameters, **options)
+        tracking_dir = parameters[2]
+        clip = scratch / f"chunk-{chunk.id:04}.mp4"
+        try:
+            evidence.update(name_teams(actions, tracking_dir, clip, half_report.FPS))
+        except Exception as error:
+            print(f"chunk-{chunk.id:04} | team naming unavailable: {error}", flush=True)
+        return actions, notes
+
+    with patch.object(half_report, "build_actions", build_with_names):
+        result = original(args, chunk, video, scratch, checkpoints, total_frames, github, spotting_only)
+    result["tracking_profile"] = "full-frame Eagle, lazy keypoint cache, adaptive batched object detection"
+    result["team_identification"] = evidence
+    half_report.atomic_json(checkpoint, result)
+    return result
 
 
 def main():

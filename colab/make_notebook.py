@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ("build_table.py", "colab/half_report.py", "colab/github_results.py", "colab/model_worker.py",
            "colab/reference.py", "colab/setup_models.py", "colab/checkpoint_monitor.py", "colab/prefetch.py",
-           "colab/pipelined_report.py")
+           "colab/pipelined_report.py", "colab/optimize_eagle.py", "colab/team_identity.py")
 
 
 def cell(id_, kind, text, **metadata):
@@ -64,11 +64,12 @@ CONTEXT_SECONDS = 6
 DETECTION_THRESHOLD = 0.30
 TDEED_BATCH_SIZE = 1
 PREFETCH_CHUNKS = 2            # Prepare upcoming clips while the GPU processes the current clip
+EAGLE_OPTIMIZE = True         # Preserve all frames while batching detector inference and naming teams by kit color
 MATCH_TOLERANCE_SECONDS = 1.0
 REFERENCE_CLOCK_OFFSET = 0.0  # StatsBomb period clock at KICKOFF_VIDEO_TIME
 SPOT_ONLY = False             # True runs only T-DEED without Eagle tracking
 SPOT_FIRST = True
-RETRY_FAILED_TRACKING = False
+RETRY_FAILED_TRACKING = True
 RUN_SMOKE_TEST = False
 
 end_time = HALF_END_VIDEO_TIME if HALF_END_VIDEO_TIME is not None else KICKOFF_VIDEO_TIME + REFERENCE_HALF_SECONDS
@@ -104,6 +105,8 @@ with Path('/content/spadl-setup.log').open('w', encoding='utf-8') as setup_log:
     installation = subprocess.run(setup, cwd=PROJECT, stdout=setup_log, stderr=subprocess.STDOUT)
 print(Path('/content/spadl-setup.log').read_text(encoding='utf-8', errors='replace')[-12000:])
 installation.check_returncode()
+if EAGLE_OPTIMIZE and not SPOT_ONLY:
+    subprocess.run([sys.executable, '-m', 'colab.optimize_eagle', str(MODEL_ROOT / 'Eagle')], cwd=PROJECT, check=True)
         """, cellView="form"),
         cell("run", "code", """
 #@title Start or resume the first-half report
@@ -159,6 +162,7 @@ def run_report(output, end):
         command.append('--retry-tracking')
     environment = os.environ.copy()
     environment['SPADL_PREFETCH_CHUNKS'] = str(PREFETCH_CHUNKS)
+    environment['SPADL_EAGLE_OPTIMIZE'] = '1' if EAGLE_OPTIMIZE else '0'
     if GITHUB_REPOSITORY and github_token:
         command += ['--github-repository', GITHUB_REPOSITORY]
         environment['SPADL_GITHUB_TOKEN'] = github_token
