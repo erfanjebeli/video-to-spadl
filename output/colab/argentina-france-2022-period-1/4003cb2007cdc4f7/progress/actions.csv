@@ -206,34 +206,34 @@ argentina-france-2022,203,1,661.76,,,,,,,,,,,203,,HIGH PASS,,,,,16544,,0.3027648
 argentina-france-2022,204,1,662.72,,,,,,,,,,,204,,HIGH PASS,,,,,16568,,0.916015625,,False,,False,pending,,model,15,968,4874.72,,,ok,ball location unavailable; player unassigned
 argentina-france-2022,205,1,671.6,,,,,,,,,,,205,,HEADER,,,,,16790,,0.5850982666,,False,,False,pending,,model,15,1190,4883.6,,,ok,ball location unavailable; player unassigned
 argentina-france-2022,206,1,673.68,,,,,,,,,,,206,21.0,DRIVE,,,,,16842,,0.4371744692,,False,,False,pending,,model,15,1242,4885.68,,,ok,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,207,1,675.12,,,,,,,,,,,207,0.0,PASS,,,,,16878,,0.6807861328,,False,,False,pending,,model,16,154,4887.12,,,pending,ball location unavailable; player unassigned; duplicate near chunk boundary
-argentina-france-2022,208,1,675.76,,,,,,,,,,,208,21.0,DRIVE,,,,,16894,,0.3565063477,,False,,False,pending,,model,16,170,4887.76,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,209,1,676.72,,,,,,,,,,,209,0.0,PASS,,,,,16918,,0.4985351562,,False,,False,pending,,model,16,194,4888.72,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,210,1,677.76,,,,,,,,,,,210,21.0,DRIVE,,,,,16944,,0.504699707,,False,,False,pending,,model,16,220,4889.76,,,pending,ball location unavailable; player unassigned
-argentina-france-2022,211,1,678.24,,,,,,,,,,,211,0.0,PASS,,,,,16956,,0.4848632812,,False,,False,pending,,model,16,232,4890.24,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,212,1,679.44,,,,,,,,,,,212,0.0,PASS,,,,,16986,,0.5548095703,,False,,False,pending,,model,16,262,4891.44,,,pending,ball location unavailable; player unassigned
-argentina-france-2022,213,1,680.72,,,,,,,,,,,213,21.0,DRIVE,,,,,17018,,0.4340209961,,False,,False,pending,,model,16,294,4892.72,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,214,1,681.44,,,,,,,,,,,214,0.0,PASS,,,,,17036,,0.4254150391,,False,,False,pending,,model,16,312,4893.44,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,215,1,683.52,,,,,,,,,,,215,0.0,PASS,,,,,17088,,0.4300537109,,False,,False,pending,,model,16,364,4895.52,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,216,1,684.56,,,,,,,,,,,216,,OUT,,,,,17114,,0.3026733398,,False,,False,pending,,model,16,390,4896.56,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,217,1,685.52,,,,,,,,,,,217,,OUT,,,,,17138,,0.394317627,,False,,False,pending,,model,16,414,4897.52,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,218,1,686.56,,,,,,,,,,,218,,OUT,,,,,17164,,0.4624633789,,False,,False,pending,,model,16,440,4898.56,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,219,1,690.48,,,,,,,,,,,219,21.0,DRIVE,,,,,17262,,0.5349121094,,False,,False,pending,,model,16,538,4902.48,,,pending,ball location unavailable; player unassigned
-argentina-france-2022,220,1,691.36,,,,,,,,,,,220,,HIGH PASS,,,,,17284,,0.4857788086,,False,,False,pending,,model,16,560,4903.36,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,221,1,691.6,,,,,,,,,,,221,0.0,PASS,,,,,17290,,0.453125,,False,,False,pending,,model,16,566,4903.6,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,222,1,692.88,,,,,,,,,,,222,21.0,DRIVE,,,,,17322,,0.3246459961,,False,,False,pending,,model,16,598,4904.88,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,223,1,694.48,,,,,,,,,,,223,0.0,PASS,,,,,17362,,0.4302978516,,False,,False,pending,,model,16,638,4906.48,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,224,1,698.8,,,,,,,,,,,224,21.0,DRIVE,,,,,17470,,0.4392089844,,False,,False,pending,,model,16,746,4910.8,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,225,1,702.16,,,,,,,,,,,225,,HIGH PASS,,,,,17554,,0.3775901794,,False,,False,pending,,model,16,830,4914.16,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,226,1,705.28,,,,,,,,,,,226,0.0,PASS,,,,,17632,,0.4982910156,,False,,False,pending,,model,16,908,4917.28,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,227,1,706.96,,,,,,,,,,,227,0.0,PASS,,,,,17674,,0.7259521484,,False,,False,pending,,model,16,950,4918.96,,,pending,ball location unavailable; player unassigned
-argentina-france-2022,228,1,708.48,,,,,,,,,,,228,21.0,DRIVE,,,,,17712,,0.3140258789,,False,,False,pending,,model,16,988,4920.48,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,229,1,710.08,,,,,,,,,,,229,21.0,DRIVE,,,,,17752,,0.3154907227,,False,,False,pending,,model,16,1028,4922.08,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,230,1,711.36,,,,,,,,,,,230,0.0,PASS,,,,,17784,,0.3256835938,,False,,False,pending,,model,16,1060,4923.36,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,231,1,713.2,,,,,,,,,,,231,21.0,DRIVE,,,,,17830,,0.3379821777,,False,,False,pending,,model,16,1106,4925.2,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,232,1,715.36,,,,,,,,,,,232,0.0,PASS,,,,,17884,,0.3516235352,,False,,False,pending,,model,16,1160,4927.36,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,233,1,717.76,,,,,,,,,,,233,21.0,DRIVE,,,,,17944,,0.3519287109,,False,,False,pending,,model,16,1220,4929.76,,,pending,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,234,1,719.44,,,,,,,,,,,234,0.0,PASS,,,,,17986,,0.621419251,,False,,False,pending,,model,16,1262,4931.44,,,pending,ball location unavailable; player unassigned
+argentina-france-2022,207,1,675.12,0.0,Argentina,left,11.0,,,32.0,42.0,30.0,43.0,207,0.0,PASS,,,,,16878,16894.0,0.6807861328,1.0,True,True,True,pending,,model,16,154,4887.12,16:0,16:11,ok,duplicate near chunk boundary
+argentina-france-2022,208,1,675.76,0.0,Argentina,left,11.0,,,30.0,43.0,,,208,21.0,DRIVE,,,,,16894,,0.3565063477,2.24,True,,True,pending,,model,16,170,4887.76,16:0,16:11,ok,low model confidence
+argentina-france-2022,209,1,676.72,,,,,,,,,,,209,0.0,PASS,,,,,16918,,0.4985351562,,False,,False,pending,,model,16,194,4888.72,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,210,1,677.76,,,,,,,,,,,210,21.0,DRIVE,,,,,16944,,0.504699707,,False,,False,pending,,model,16,220,4889.76,,,ok,ball location unavailable; player unassigned
+argentina-france-2022,211,1,678.24,,,,,,,,,,,211,0.0,PASS,,,,,16956,,0.4848632812,,False,,False,pending,,model,16,232,4890.24,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,212,1,679.44,0.0,Argentina,left,20.0,,,39.0,63.0,,,212,0.0,PASS,,,,,16986,,0.5548095703,1.0,True,,True,pending,,model,16,262,4891.44,16:0,16:20,ok,
+argentina-france-2022,213,1,680.72,,,,,,,,,,,213,21.0,DRIVE,,,,,17018,,0.4340209961,,False,,False,pending,,model,16,294,4892.72,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,214,1,681.44,0.0,Argentina,left,12.0,,,40.0,32.0,13.0,54.33,214,0.0,PASS,,,,,17036,17088.0,0.4254150391,1.0,False,False,True,pending,,model,16,312,4893.44,16:0,16:12,ok,low model confidence; ball interpolated
+argentina-france-2022,215,1,683.52,,,,,,,13.0,54.33,6.0,40.67,215,0.0,PASS,,,,,17088,17114.0,0.4300537109,3.0,False,False,True,pending,,model,16,364,4895.52,,,ok,low model confidence; ball interpolated; player unassigned
+argentina-france-2022,216,1,684.56,,,,34.0,,,6.0,40.67,,,216,,OUT,,,,,17114,,0.3026733398,1.94,False,,True,pending,,model,16,390,4896.56,,16:34,ok,low model confidence; ball interpolated; team unassigned
+argentina-france-2022,217,1,685.52,,,,,,,,,,,217,,OUT,,,,,17138,,0.394317627,,False,,False,pending,,model,16,414,4897.52,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,218,1,686.56,,,,,,,,,,,218,,OUT,,,,,17164,,0.4624633789,,False,,False,pending,,model,16,440,4898.56,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,219,1,690.48,,,,,,,,,,,219,21.0,DRIVE,,,,,17262,,0.5349121094,,False,,False,pending,,model,16,538,4902.48,,,ok,ball location unavailable; player unassigned
+argentina-france-2022,220,1,691.36,,,,,,,,,,,220,,HIGH PASS,,,,,17284,,0.4857788086,,False,,False,pending,,model,16,560,4903.36,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,221,1,691.6,,,,,,,,,,,221,0.0,PASS,,,,,17290,,0.453125,,False,,False,pending,,model,16,566,4903.6,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,222,1,692.88,,,,,,,,,,,222,21.0,DRIVE,,,,,17322,,0.3246459961,,False,,False,pending,,model,16,598,4904.88,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,223,1,694.48,0.0,Argentina,left,59.0,,,29.0,22.0,,,223,0.0,PASS,,,,,17362,,0.4302978516,0.0,True,,True,pending,,model,16,638,4906.48,16:0,16:59,ok,low model confidence
+argentina-france-2022,224,1,698.8,,,,,,,,,,,224,21.0,DRIVE,,,,,17470,,0.4392089844,,False,,False,pending,,model,16,746,4910.8,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,225,1,702.16,,,,,,,,,,,225,,HIGH PASS,,,,,17554,,0.3775901794,,False,,False,pending,,model,16,830,4914.16,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,226,1,705.28,,,,,,,,,,,226,0.0,PASS,,,,,17632,,0.4982910156,,False,,False,pending,,model,16,908,4917.28,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,227,1,706.96,0.0,Argentina,left,142.0,,,59.0,20.5,66.0,10.0,227,0.0,PASS,,,,,17674,17712.0,0.7259521484,1.8,False,True,True,pending,,model,16,950,4918.96,16:0,16:142,ok,ball interpolated
+argentina-france-2022,228,1,708.48,0.0,Argentina,left,134.0,,,66.0,10.0,70.0,23.0,228,21.0,DRIVE,,,,,17712,17752.0,0.3140258789,1.41,True,True,True,pending,,model,16,988,4920.48,16:0,16:134,ok,low model confidence
+argentina-france-2022,229,1,710.08,0.0,Argentina,left,130.0,,,70.0,23.0,,,229,21.0,DRIVE,,,,,17752,,0.3154907227,1.0,True,,True,pending,,model,16,1028,4922.08,16:0,16:130,ok,low model confidence
+argentina-france-2022,230,1,711.36,,,,,,,,,,,230,0.0,PASS,,,,,17784,,0.3256835938,,False,,False,pending,,model,16,1060,4923.36,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,231,1,713.2,,,,,,,,,,,231,21.0,DRIVE,,,,,17830,,0.3379821777,,False,,False,pending,,model,16,1106,4925.2,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,232,1,715.36,,,,,,,,,,,232,0.0,PASS,,,,,17884,,0.3516235352,,False,,False,pending,,model,16,1160,4927.36,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,233,1,717.76,,,,,,,,,,,233,21.0,DRIVE,,,,,17944,,0.3519287109,,False,,False,pending,,model,16,1220,4929.76,,,ok,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,234,1,719.44,0.0,Argentina,left,164.0,,,86.0,54.0,,,234,0.0,PASS,,,,,17986,,0.621419251,0.0,True,,True,pending,,model,16,1262,4931.44,16:0,16:164,ok,
 argentina-france-2022,235,1,720.08,,,,,,,,,,,235,21.0,DRIVE,,,,,18002,,0.3542480469,,False,,False,pending,,model,17,152,4932.08,,,pending,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,236,1,720.72,,,,,,,,,,,236,0.0,PASS,,,,,18018,,0.3185916477,,False,,False,pending,,model,17,168,4932.72,,,pending,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,237,1,721.6,,,,,,,,,,,237,0.0,PASS,,,,,18040,,0.6589355469,,False,,False,pending,,model,17,190,4933.6,,,pending,ball location unavailable; player unassigned
