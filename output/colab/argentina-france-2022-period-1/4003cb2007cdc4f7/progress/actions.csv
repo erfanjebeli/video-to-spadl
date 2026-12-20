@@ -458,7 +458,7 @@ argentina-france-2022,455,1,1248.88,,,,,,,,,,,455,0.0,PASS,,,,,31222,,0.58172607
 argentina-france-2022,456,1,1251.68,,,,,,,,,,,456,,BALL PLAYER BLOCK,,,,,31292,,0.362467438,,False,,False,pending,,model,28,1068,5463.68,,,ok,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,457,1,1252.56,,,,,,,,,,,457,,OUT,,,,,31314,,0.5483398438,,False,,False,pending,,model,28,1090,5464.56,,,ok,ball location unavailable; player unassigned
 argentina-france-2022,458,1,1253.52,,,,,,,,,,,458,,OUT,,,,,31338,,0.4606323242,,False,,False,pending,,model,28,1114,5465.52,,,ok,low model confidence; ball location unavailable; player unassigned
-argentina-france-2022,459,1,1271.76,,,,,,,,,,,459,0.0,PASS,,,,,31794,,0.3203430176,,False,,False,pending,,model,29,444,5483.76,,,pending,low model confidence; ball location unavailable; player unassigned
+argentina-france-2022,459,1,1271.76,0.0,Argentina,left,39.0,,,99.0,43.0,,,459,0.0,PASS,,,,,31794,,0.3203430176,0.0,True,,True,pending,,model,29,444,5483.76,29:0,29:39,ok,low model confidence
 argentina-france-2022,460,1,1341.92,,,,,,,,,,,460,11.0,SHOT,,,,,33548,,0.6668294072,,False,,False,pending,,model,30,1074,5553.92,,,pending,ball location unavailable; player unassigned
 argentina-france-2022,461,1,1342.08,,,,,,,,,,,461,,FREE KICK,,,,,33552,,0.3150634766,,False,,False,pending,,model,30,1078,5554.08,,,pending,low model confidence; ball location unavailable; player unassigned
 argentina-france-2022,462,1,1377.52,,,,,,,,,,,462,,HIGH PASS,,,,,34438,,0.3448944092,,False,,False,pending,,model,31,838,5589.52,,,pending,low model confidence; ball location unavailable; player unassigned

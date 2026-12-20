@@ -6,7 +6,7 @@
     "start": 31350,
     "stop": 32775
   },
-  "tracking_status": "pending",
+  "tracking_status": "ok",
   "tracking_error": null,
   "rows": [
     {
@@ -14,14 +14,14 @@
       "original_event_id": 0,
       "period_id": 1,
       "time_seconds": 17.76,
-      "team_id": null,
-      "team_name": null,
-      "team_side": null,
-      "player_id": null,
+      "team_id": 0,
+      "team_name": "Argentina",
+      "team_side": "left",
+      "player_id": 39,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
+      "start_x": 99.0,
+      "start_y": 43.0,
       "end_x": null,
       "end_y": null,
       "action_id": 0,
@@ -34,13 +34,293 @@
       "tdeed_frame": 444,
       "end_frame": null,
       "tdeed_confidence": 0.3203430176,
-      "player_distance_m": null,
-      "ball_observed_start": false,
+      "player_distance_m": 0.0,
+      "ball_observed_start": true,
       "ball_observed_end": null,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
     }
-  ]
+  ],
+  "tracking_profile": "full-frame Eagle, lazy keypoint cache, adaptive batched object detection",
+  "team_identification": {
+    "method": "match-specific light Argentina / navy France torso color consensus",
+    "named_tracks": {
+      "1": "France",
+      "28": "France",
+      "39": "Argentina",
+      "40": "France",
+      "61": "France",
+      "70": "France",
+      "71": "France",
+      "85": "France",
+      "86": "France",
+      "89": "France",
+      "83": "France",
+      "91": "France",
+      "94": "France",
+      "96": "France",
+      "97": "France",
+      "105": "France",
+      "106": "France",
+      "107": "France",
+      "108": "France",
+      "123": "France",
+      "142": "Argentina",
+      "150": "France",
+      "153": "France",
+      "155": "France",
+      "156": "France",
+      "157": "Argentina",
+      "158": "France",
+      "151": "France",
+      "159": "France",
+      "161": "Argentina",
+      "162": "France",
+      "163": "France",
+      "167": "France",
+      "169": "Argentina",
+      "181": "Argentina",
+      "182": "France",
+      "183": "France",
+      "184": "France",
+      "185": "France",
+      "188": "France",
+      "189": "France",
+      "186": "France",
+      "196": "France",
+      "198": "France",
+      "191": "Argentina"
+    },
+    "cluster_names": {
+      "1": "France"
+    },
+    "track_votes": {
+      "2": {
+        "France": 1
+      },
+      "3": {
+        "Argentina": 1
+      },
+      "6": {
+        "France": 1
+      },
+      "8": {
+        "France": 1
+      },
+      "11": {
+        "France": 1
+      },
+      "15": {
+        "France": 1
+      },
+      "16": {
+        "France": 1
+      },
+      "23": {
+        "France": 1
+      },
+      "20": {
+        "France": 1
+      },
+      "0": {
+        "France": 1
+      },
+      "1": {
+        "France": 3
+      },
+      "27": {
+        "France": 1
+      },
+      "28": {
+        "France": 5,
+        "Argentina": 1
+      },
+      "29": {
+        "Argentina": 1
+      },
+      "32": {
+        "Argentina": 1
+      },
+      "33": {
+        "Argentina": 1,
+        "France": 1
+      },
+      "35": {
+        "Argentina": 1
+      },
+      "39": {
+        "Argentina": 5
+      },
+      "40": {
+        "France": 17
+      },
+      "61": {
+        "France": 10
+      },
+      "70": {
+        "France": 7
+      },
+      "71": {
+        "France": 7
+      },
+      "74": {
+        "France": 1
+      },
+      "80": {
+        "France": 2
+      },
+      "72": {
+        "Argentina": 1
+      },
+      "85": {
+        "France": 5
+      },
+      "86": {
+        "France": 4
+      },
+      "89": {
+        "France": 3
+      },
+      "83": {
+        "France": 3
+      },
+      "91": {
+        "France": 4,
+        "Argentina": 1
+      },
+      "94": {
+        "France": 14
+      },
+      "96": {
+        "France": 4
+      },
+      "97": {
+        "France": 4
+      },
+      "100": {
+        "France": 2
+      },
+      "105": {
+        "France": 13
+      },
+      "106": {
+        "France": 16
+      },
+      "107": {
+        "France": 14
+      },
+      "108": {
+        "France": 17
+      },
+      "123": {
+        "France": 8
+      },
+      "142": {
+        "Argentina": 27
+      },
+      "150": {
+        "France": 17
+      },
+      "153": {
+        "France": 16
+      },
+      "155": {
+        "France": 30
+      },
+      "156": {
+        "France": 30
+      },
+      "157": {
+        "Argentina": 30
+      },
+      "158": {
+        "France": 30
+      },
+      "151": {
+        "France": 4
+      },
+      "159": {
+        "France": 29
+      },
+      "160": {
+        "France": 10,
+        "Argentina": 16
+      },
+      "161": {
+        "Argentina": 4
+      },
+      "162": {
+        "France": 24
+      },
+      "163": {
+        "France": 21
+      },
+      "152": {
+        "Argentina": 2
+      },
+      "167": {
+        "France": 15
+      },
+      "168": {
+        "Argentina": 1
+      },
+      "169": {
+        "Argentina": 8
+      },
+      "172": {
+        "France": 1
+      },
+      "177": {
+        "Argentina": 1
+      },
+      "178": {
+        "Argentina": 1
+      },
+      "176": {
+        "France": 1
+      },
+      "181": {
+        "Argentina": 12
+      },
+      "182": {
+        "France": 28
+      },
+      "183": {
+        "France": 18
+      },
+      "184": {
+        "France": 4
+      },
+      "185": {
+        "France": 25
+      },
+      "188": {
+        "France": 30
+      },
+      "189": {
+        "France": 22
+      },
+      "186": {
+        "France": 5
+      },
+      "196": {
+        "France": 8
+      },
+      "197": {
+        "Argentina": 1
+      },
+      "198": {
+        "France": 5
+      },
+      "191": {
+        "Argentina": 7
+      },
+      "199": {
+        "France": 2
+      }
+    },
+    "named_actions": 1
+  }
 }
