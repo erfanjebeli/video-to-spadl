@@ -39,7 +39,7 @@ def publish(bundle, checkout, partial_reference=None):
             if name == "run_config.json":
                 checkpoint_dirs.add(path.parent)
 
-    if partial_reference and chunks and stage != "complete":
+    if partial_reference and chunks:
         from colab.partial_report import export_progress
 
         for directory in checkpoint_dirs:
