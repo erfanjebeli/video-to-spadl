@@ -6,7 +6,7 @@
     "start": 33600,
     "stop": 35025
   },
-  "tracking_status": "pending",
+  "tracking_status": "ok",
   "tracking_error": null,
   "rows": [
     {
@@ -174,5 +174,291 @@
       "operator_note": null,
       "event_source": "model"
     }
-  ]
+  ],
+  "tracking_profile": "full-frame Eagle, lazy keypoint cache, adaptive batched object detection",
+  "team_identification": {
+    "method": "match-specific light Argentina / navy France torso color consensus",
+    "named_tracks": {
+      "16": "France",
+      "17": "France",
+      "33": "France",
+      "34": "France",
+      "30": "France",
+      "0": "France",
+      "52": "Argentina",
+      "116": "Argentina",
+      "117": "France",
+      "121": "France",
+      "119": "France",
+      "122": "France",
+      "131": "France",
+      "132": "France",
+      "133": "France",
+      "130": "France",
+      "137": "France",
+      "139": "France",
+      "143": "France",
+      "144": "France",
+      "146": "France",
+      "147": "France",
+      "148": "France",
+      "151": "France",
+      "150": "Argentina",
+      "159": "France",
+      "165": "Argentina",
+      "173": "France",
+      "174": "France",
+      "175": "France",
+      "176": "France",
+      "178": "Argentina",
+      "179": "France",
+      "184": "France",
+      "187": "France",
+      "180": "France",
+      "209": "France"
+    },
+    "cluster_names": {
+      "1": "France"
+    },
+    "track_votes": {
+      "1": {
+        "France": 6,
+        "Argentina": 2
+      },
+      "3": {
+        "France": 1
+      },
+      "5": {
+        "France": 1
+      },
+      "16": {
+        "France": 4
+      },
+      "17": {
+        "France": 3
+      },
+      "25": {
+        "France": 1
+      },
+      "9": {
+        "France": 1,
+        "Argentina": 1
+      },
+      "31": {
+        "France": 1
+      },
+      "32": {
+        "France": 2
+      },
+      "33": {
+        "France": 6
+      },
+      "34": {
+        "France": 4
+      },
+      "30": {
+        "France": 4
+      },
+      "22": {
+        "France": 1
+      },
+      "36": {
+        "France": 2
+      },
+      "26": {
+        "Argentina": 1
+      },
+      "0": {
+        "France": 7,
+        "Argentina": 1
+      },
+      "43": {
+        "Argentina": 1
+      },
+      "2": {
+        "Argentina": 1
+      },
+      "52": {
+        "Argentina": 6
+      },
+      "54": {
+        "Argentina": 1
+      },
+      "60": {
+        "Argentina": 1
+      },
+      "62": {
+        "France": 2
+      },
+      "63": {
+        "Argentina": 1
+      },
+      "113": {
+        "Argentina": 1
+      },
+      "116": {
+        "France": 1,
+        "Argentina": 8
+      },
+      "117": {
+        "France": 4
+      },
+      "121": {
+        "France": 8
+      },
+      "119": {
+        "France": 5
+      },
+      "122": {
+        "France": 5
+      },
+      "131": {
+        "France": 11
+      },
+      "132": {
+        "France": 12
+      },
+      "133": {
+        "France": 12
+      },
+      "130": {
+        "France": 10
+      },
+      "137": {
+        "France": 9
+      },
+      "139": {
+        "France": 10
+      },
+      "140": {
+        "France": 3,
+        "Argentina": 2
+      },
+      "143": {
+        "France": 10
+      },
+      "144": {
+        "France": 8
+      },
+      "146": {
+        "France": 4
+      },
+      "147": {
+        "France": 7
+      },
+      "148": {
+        "France": 8
+      },
+      "141": {
+        "Argentina": 1
+      },
+      "151": {
+        "France": 6
+      },
+      "135": {
+        "France": 2
+      },
+      "150": {
+        "Argentina": 3
+      },
+      "136": {
+        "France": 2
+      },
+      "153": {
+        "France": 1
+      },
+      "138": {
+        "France": 1
+      },
+      "154": {
+        "France": 1
+      },
+      "159": {
+        "France": 12
+      },
+      "158": {
+        "France": 1
+      },
+      "164": {
+        "Argentina": 2
+      },
+      "168": {
+        "France": 1
+      },
+      "165": {
+        "Argentina": 3
+      },
+      "169": {
+        "Argentina": 2
+      },
+      "171": {
+        "France": 1
+      },
+      "173": {
+        "France": 15
+      },
+      "170": {
+        "Argentina": 2
+      },
+      "174": {
+        "France": 9
+      },
+      "175": {
+        "France": 14
+      },
+      "176": {
+        "France": 13
+      },
+      "178": {
+        "Argentina": 4
+      },
+      "179": {
+        "France": 15
+      },
+      "182": {
+        "France": 1
+      },
+      "184": {
+        "France": 13
+      },
+      "187": {
+        "France": 12
+      },
+      "180": {
+        "Argentina": 1,
+        "France": 4
+      },
+      "183": {
+        "France": 1
+      },
+      "209": {
+        "France": 3
+      },
+      "220": {
+        "France": 1
+      },
+      "211": {
+        "France": 1
+      },
+      "181": {
+        "France": 1
+      },
+      "219": {
+        "France": 1
+      },
+      "222": {
+        "France": 1
+      },
+      "226": {
+        "France": 2
+      },
+      "227": {
+        "France": 2
+      },
+      "228": {
+        "France": 1
+      }
+    },
+    "named_actions": 0
+  }
 }
