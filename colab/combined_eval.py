@@ -57,7 +57,7 @@ def errors(values):
 
 
 def score_rows(actions, reference, duration, offset, start=0):
-    predicted = actions[actions.time_seconds >= start].copy()
+    predicted = actions[actions.time_seconds.between(start, duration, inclusive="left")].copy()
     actual = reference[reference.time_seconds >= start].copy()
     timing, matches = comparison(predicted, actual, duration, 1.0, offset)
     prediction_count = int(timing.predictions.sum())
@@ -105,6 +105,9 @@ def score_rows(actions, reference, duration, offset, start=0):
                "start_location": errors(matched.start_error_m),
                "end_location": errors(matched.end_error_m),
                "orientation_oracle_start_location": errors(matched.orientation_oracle_start_error_m),
+               "orientation_oracle_on_strict_pairs": errors(matched.loc[matched.start_error_m.notna(), "orientation_oracle_start_error_m"]),
+               "orientation_oracle_within_10m": int((matched.orientation_oracle_start_error_m <= 10).sum()),
+               "orientation_rescued_within_10m": int(((matched.start_error_m > 10) & (matched.orientation_oracle_start_error_m <= 10)).sum()),
                "team_evaluable": int(matched.team_available.sum()), "team_correct": int(matched.team_correct.sum()),
                "team_accuracy_conditional": ratio(int(matched.team_correct.sum()), int(matched.team_available.sum())),
                "player_evaluable": int(matched.player_available.sum()), "player_correct": int(matched.player_correct.sum()),
@@ -131,12 +134,23 @@ def evaluate(checkpoints, reference_csv, output):
     results = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(checkpoints.glob("chunk-*.json"))]
     actions, coverage, removed = merge_chunks(results, config["start"])
     duration = (results[-1]["chunk"]["core_stop"]) / FPS
+    tracked_prefix = 0.0
+    for item in results:
+        if item["tracking_status"] not in {"ok", "no_detections"}:
+            break
+        tracked_prefix = item["chunk"]["core_stop"] / FPS
     reference = pd.read_csv(reference_csv)
     output.mkdir(parents=True, exist_ok=True)
     summaries = {}
     with pd.ExcelWriter(output / "combined_benchmark.xlsx", engine="openpyxl") as writer:
-        for key, offset, start in (("raw_full", 0.0, 0), ("calibrated_holdout", 1.5, 605)):
-            summary, details, classes = score_rows(actions, reference, duration, offset, start)
+        intervals = [("raw_full", 0.0, 0, duration), ("calibrated_holdout", 1.5, 605, duration)]
+        if 0 < tracked_prefix < duration:
+            intervals.append(("tracked_prefix_raw", 0.0, 0, tracked_prefix))
+            if tracked_prefix > 605:
+                intervals.append(("tracked_prefix_holdout", 1.5, 605, tracked_prefix))
+        for key, offset, start, end in intervals:
+            summary, details, classes = score_rows(actions, reference, end, offset, start)
+            summary["end_seconds"] = end
             summaries[key] = summary
             details.to_csv(output / f"{key}_events.csv", index=False)
             classes.to_csv(output / f"{key}_classes.csv", index=False)
@@ -148,7 +162,8 @@ def evaluate(checkpoints, reference_csv, output):
         for sheet in writer.sheets.values():
             sheet.freeze_panes = "A2"
             sheet.auto_filter.ref = sheet.dimensions
-    state = {"analyzed_seconds": duration, "detections": len(actions), "chunks": len(coverage),
+    state = {"analyzed_seconds": duration, "tracked_prefix_seconds": tracked_prefix,
+             "detections": len(actions), "chunks": len(coverage),
              "tracking_status_counts": {key: int(value) for key, value in coverage.tracking_status.value_counts().items()},
              "actions_with_pitch_location": int(actions.start_x.notna().sum()),
              "actions_with_named_team": int(actions.team_name.isin(TEAMS).sum()),
