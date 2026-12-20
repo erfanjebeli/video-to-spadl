@@ -5,10 +5,10 @@
   "chunks": 71,
   "detections": 1045,
   "seam_duplicates_removed": 10,
-  "detections_with_pitch_location": 358,
+  "detections_with_pitch_location": 359,
   "tracking_status_counts": {
-    "ok": 66,
-    "pending": 4,
+    "ok": 67,
+    "pending": 3,
     "no_detections": 1
   },
   "evaluation_tolerance_seconds": 1.0,
