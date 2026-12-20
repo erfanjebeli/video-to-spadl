@@ -175,12 +175,17 @@ Class & Pred. & Ref. & Matches & Precision & Recall & F1 \\\midrule
     session_path = folder / "run_session_snapshot.json"
     if session_path.is_file():
         session = json.loads(session_path.read_text(encoding="utf-8-sig"))
-        elapsed = session["worker_elapsed_seconds"] / 60
+        if "worker_elapsed_seconds" in session:
+            elapsed = session["worker_elapsed_seconds"] / 60
+            elapsed_description = "The worker elapsed time"
+        else:
+            elapsed = session["backup_elapsed_seconds"] / 60
+            elapsed_description = "The elapsed time between the first and final checkpoint backup"
         rate = elapsed / session["new_tracking_chunks"]
         latex += (r"\section{Continuation session and compute resources}" + "\n" +
                   f"The resumed session on {session['date']} processed {session['new_tracking_chunks']} additional chunks, "
                   f"bringing tracking completion from {session['previous_tracking_chunks']} to {session['completed_tracking_chunks']} of 70. "
-                  f"The worker elapsed time was {elapsed:.1f} minutes, averaging {rate:.2f} minutes per newly completed chunk "
+                  f"{elapsed_description} was {elapsed:.1f} minutes, averaging {rate:.2f} minutes per newly completed chunk "
                   "including decoding, model startup, tracking, team naming and checkpoint generation. ")
         if session.get("first_optimized_frame_processing_seconds") is not None:
             latex += f"The first optimized chunk's frame-processing stage took {session['first_optimized_frame_processing_seconds']} seconds. "
