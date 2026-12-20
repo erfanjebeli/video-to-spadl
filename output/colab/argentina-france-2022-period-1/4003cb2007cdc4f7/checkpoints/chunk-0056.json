@@ -6,7 +6,7 @@
     "start": 61724,
     "stop": 63150
   },
-  "tracking_status": "pending",
+  "tracking_status": "ok",
   "tracking_error": null,
   "rows": [
     {
@@ -14,16 +14,16 @@
       "original_event_id": 0,
       "period_id": 1,
       "time_seconds": 0.0,
-      "team_id": null,
-      "team_name": null,
+      "team_id": 1.0,
+      "team_name": "France",
       "team_side": null,
-      "player_id": null,
+      "player_id": 15.0,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
-      "end_x": null,
-      "end_y": null,
+      "start_x": 53.0,
+      "start_y": 65.0,
+      "end_x": 60.4,
+      "end_y": 63.8,
       "action_id": 0,
       "type_id": 21.0,
       "type_name": "DRIVE",
@@ -34,10 +34,10 @@
       "tdeed_frame": 0,
       "end_frame": 32.0,
       "tdeed_confidence": 0.3937988281,
-      "player_distance_m": null,
-      "ball_observed_start": false,
+      "player_distance_m": 2.0,
+      "ball_observed_start": true,
       "ball_observed_end": false,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
@@ -47,14 +47,14 @@
       "original_event_id": 1,
       "period_id": 1,
       "time_seconds": 1.28,
-      "team_id": null,
-      "team_name": null,
+      "team_id": 1.0,
+      "team_name": "France",
       "team_side": null,
-      "player_id": null,
+      "player_id": 15.0,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
+      "start_x": 60.4,
+      "start_y": 63.8,
       "end_x": null,
       "end_y": null,
       "action_id": 1,
@@ -67,10 +67,10 @@
       "tdeed_frame": 32,
       "end_frame": 90.0,
       "tdeed_confidence": 0.767578125,
-      "player_distance_m": null,
+      "player_distance_m": 0.89,
       "ball_observed_start": false,
       "ball_observed_end": false,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
@@ -88,8 +88,8 @@
       "player_name": null,
       "start_x": null,
       "start_y": null,
-      "end_x": null,
-      "end_y": null,
+      "end_x": 86.5,
+      "end_y": 45.0,
       "action_id": 2,
       "type_id": 21.0,
       "type_name": "DRIVE",
@@ -113,14 +113,14 @@
       "original_event_id": 3,
       "period_id": 1,
       "time_seconds": 5.6,
-      "team_id": null,
-      "team_name": null,
+      "team_id": 1.0,
+      "team_name": "France",
       "team_side": null,
-      "player_id": null,
+      "player_id": 20.0,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
+      "start_x": 86.5,
+      "start_y": 45.0,
       "end_x": null,
       "end_y": null,
       "action_id": 3,
@@ -133,10 +133,10 @@
       "tdeed_frame": 140,
       "end_frame": 200.0,
       "tdeed_confidence": 0.3927001953,
-      "player_distance_m": null,
+      "player_distance_m": 1.12,
       "ball_observed_start": false,
       "ball_observed_end": false,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
@@ -253,8 +253,8 @@
       "player_name": null,
       "start_x": null,
       "start_y": null,
-      "end_x": null,
-      "end_y": null,
+      "end_x": 38.0,
+      "end_y": 23.0,
       "action_id": 7,
       "type_id": 0.0,
       "type_name": "PASS",
@@ -267,7 +267,7 @@
       "tdeed_confidence": 0.6484375,
       "player_distance_m": null,
       "ball_observed_start": false,
-      "ball_observed_end": false,
+      "ball_observed_end": true,
       "on_pitch": false,
       "review_status": "pending",
       "operator_note": null,
@@ -278,14 +278,14 @@
       "original_event_id": 8,
       "period_id": 1,
       "time_seconds": 23.36,
-      "team_id": null,
-      "team_name": null,
+      "team_id": 0.0,
+      "team_name": "team_0",
       "team_side": null,
-      "player_id": null,
+      "player_id": 57.0,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
+      "start_x": 38.0,
+      "start_y": 23.0,
       "end_x": null,
       "end_y": null,
       "action_id": 8,
@@ -298,10 +298,10 @@
       "tdeed_frame": 584,
       "end_frame": 622.0,
       "tdeed_confidence": 0.8153076172,
-      "player_distance_m": null,
-      "ball_observed_start": false,
+      "player_distance_m": 1.0,
+      "ball_observed_start": true,
       "ball_observed_end": false,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
@@ -319,8 +319,8 @@
       "player_name": null,
       "start_x": null,
       "start_y": null,
-      "end_x": null,
-      "end_y": null,
+      "end_x": 34.0,
+      "end_y": 49.0,
       "action_id": 9,
       "type_id": 21.0,
       "type_name": "DRIVE",
@@ -333,7 +333,7 @@
       "tdeed_confidence": 0.6712646484,
       "player_distance_m": null,
       "ball_observed_start": false,
-      "ball_observed_end": false,
+      "ball_observed_end": true,
       "on_pitch": false,
       "review_status": "pending",
       "operator_note": null,
@@ -350,8 +350,8 @@
       "player_id": null,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
+      "start_x": 34.0,
+      "start_y": 49.0,
       "end_x": null,
       "end_y": null,
       "action_id": 10,
@@ -364,10 +364,10 @@
       "tdeed_frame": 660,
       "end_frame": 688.0,
       "tdeed_confidence": 0.72265625,
-      "player_distance_m": null,
-      "ball_observed_start": false,
+      "player_distance_m": 4.24,
+      "ball_observed_start": true,
       "ball_observed_end": false,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
@@ -385,8 +385,8 @@
       "player_name": null,
       "start_x": null,
       "start_y": null,
-      "end_x": null,
-      "end_y": null,
+      "end_x": 45.0,
+      "end_y": 63.0,
       "action_id": 11,
       "type_id": 0.0,
       "type_name": "PASS",
@@ -399,7 +399,7 @@
       "tdeed_confidence": 0.3352661133,
       "player_distance_m": null,
       "ball_observed_start": false,
-      "ball_observed_end": false,
+      "ball_observed_end": true,
       "on_pitch": false,
       "review_status": "pending",
       "operator_note": null,
@@ -410,14 +410,14 @@
       "original_event_id": 12,
       "period_id": 1,
       "time_seconds": 27.84,
-      "team_id": null,
-      "team_name": null,
+      "team_id": 0.0,
+      "team_name": "team_0",
       "team_side": null,
-      "player_id": null,
+      "player_id": 73.0,
       "jersey_number": null,
       "player_name": null,
-      "start_x": null,
-      "start_y": null,
+      "start_x": 45.0,
+      "start_y": 63.0,
       "end_x": null,
       "end_y": null,
       "action_id": 12,
@@ -430,10 +430,10 @@
       "tdeed_frame": 696,
       "end_frame": 714.0,
       "tdeed_confidence": 0.3110046387,
-      "player_distance_m": null,
-      "ball_observed_start": false,
+      "player_distance_m": 2.24,
+      "ball_observed_start": true,
       "ball_observed_end": false,
-      "on_pitch": false,
+      "on_pitch": true,
       "review_status": "pending",
       "operator_note": null,
       "event_source": "model"
@@ -570,5 +570,317 @@
       "operator_note": null,
       "event_source": "model"
     }
-  ]
+  ],
+  "tracking_profile": "full-frame Eagle, lazy keypoint cache, adaptive batched object detection",
+  "team_identification": {
+    "method": "match-specific light Argentina / navy France torso color consensus",
+    "named_tracks": {
+      "1": "France",
+      "2": "France",
+      "3": "France",
+      "8": "France",
+      "14": "France",
+      "15": "France",
+      "7": "France",
+      "12": "Argentina",
+      "17": "Argentina",
+      "19": "France",
+      "20": "France",
+      "16": "Argentina",
+      "9": "Argentina",
+      "26": "Argentina",
+      "36": "France",
+      "39": "Argentina",
+      "42": "France",
+      "11": "Argentina",
+      "48": "France",
+      "58": "Argentina",
+      "62": "France",
+      "66": "France",
+      "67": "France",
+      "70": "France",
+      "71": "Argentina",
+      "72": "Argentina",
+      "74": "France",
+      "61": "France",
+      "69": "France",
+      "60": "France",
+      "77": "Argentina",
+      "59": "Argentina",
+      "64": "Argentina",
+      "133": "France",
+      "136": "France",
+      "138": "Argentina",
+      "140": "France",
+      "142": "France",
+      "145": "France",
+      "146": "France",
+      "141": "France",
+      "149": "France",
+      "144": "France",
+      "0": "France",
+      "173": "France",
+      "170": "France",
+      "172": "France",
+      "175": "France",
+      "183": "Argentina",
+      "185": "France",
+      "187": "France",
+      "199": "France",
+      "200": "France",
+      "208": "France",
+      "212": "France",
+      "215": "France",
+      "217": "Argentina",
+      "218": "France",
+      "219": "France"
+    },
+    "cluster_names": {
+      "1": "France"
+    },
+    "track_votes": {
+      "1": {
+        "France": 44
+      },
+      "2": {
+        "France": 30
+      },
+      "3": {
+        "France": 28
+      },
+      "8": {
+        "France": 8
+      },
+      "13": {
+        "France": 1
+      },
+      "14": {
+        "France": 35
+      },
+      "15": {
+        "France": 30
+      },
+      "6": {
+        "Argentina": 2
+      },
+      "7": {
+        "France": 21
+      },
+      "12": {
+        "France": 3,
+        "Argentina": 29
+      },
+      "17": {
+        "Argentina": 37
+      },
+      "19": {
+        "France": 26
+      },
+      "20": {
+        "France": 14
+      },
+      "16": {
+        "Argentina": 6
+      },
+      "9": {
+        "Argentina": 4
+      },
+      "26": {
+        "Argentina": 15
+      },
+      "36": {
+        "France": 8
+      },
+      "39": {
+        "Argentina": 4
+      },
+      "42": {
+        "France": 20
+      },
+      "11": {
+        "Argentina": 8
+      },
+      "45": {
+        "Argentina": 2
+      },
+      "48": {
+        "France": 4
+      },
+      "57": {
+        "Argentina": 1
+      },
+      "58": {
+        "Argentina": 3
+      },
+      "62": {
+        "France": 5
+      },
+      "66": {
+        "France": 16
+      },
+      "67": {
+        "France": 30
+      },
+      "70": {
+        "France": 4
+      },
+      "71": {
+        "Argentina": 19
+      },
+      "72": {
+        "Argentina": 5
+      },
+      "74": {
+        "France": 32
+      },
+      "61": {
+        "France": 28
+      },
+      "69": {
+        "France": 24
+      },
+      "75": {
+        "France": 2
+      },
+      "60": {
+        "France": 23
+      },
+      "68": {
+        "Argentina": 1
+      },
+      "77": {
+        "Argentina": 4
+      },
+      "59": {
+        "Argentina": 3
+      },
+      "64": {
+        "Argentina": 8
+      },
+      "73": {
+        "France": 1
+      },
+      "101": {
+        "France": 2
+      },
+      "108": {
+        "France": 2
+      },
+      "133": {
+        "France": 13
+      },
+      "136": {
+        "France": 15
+      },
+      "137": {
+        "Argentina": 2
+      },
+      "138": {
+        "Argentina": 4
+      },
+      "140": {
+        "France": 15
+      },
+      "142": {
+        "France": 5
+      },
+      "145": {
+        "France": 3
+      },
+      "146": {
+        "France": 3
+      },
+      "141": {
+        "France": 14
+      },
+      "148": {
+        "France": 2
+      },
+      "149": {
+        "France": 14
+      },
+      "144": {
+        "France": 13
+      },
+      "154": {
+        "Argentina": 2
+      },
+      "0": {
+        "France": 3
+      },
+      "173": {
+        "France": 5
+      },
+      "174": {
+        "France": 2
+      },
+      "170": {
+        "France": 4
+      },
+      "172": {
+        "France": 5
+      },
+      "175": {
+        "France": 4
+      },
+      "183": {
+        "Argentina": 3
+      },
+      "185": {
+        "France": 13
+      },
+      "187": {
+        "France": 8
+      },
+      "199": {
+        "France": 16
+      },
+      "200": {
+        "France": 6
+      },
+      "201": {
+        "France": 1
+      },
+      "208": {
+        "France": 3
+      },
+      "211": {
+        "Argentina": 1
+      },
+      "212": {
+        "France": 3
+      },
+      "213": {
+        "France": 2
+      },
+      "214": {
+        "France": 2
+      },
+      "215": {
+        "France": 3
+      },
+      "217": {
+        "Argentina": 3
+      },
+      "218": {
+        "France": 3
+      },
+      "219": {
+        "France": 3
+      },
+      "220": {
+        "Argentina": 2
+      },
+      "225": {
+        "France": 2
+      },
+      "226": {
+        "France": 2
+      },
+      "221": {
+        "France": 1
+      }
+    },
+    "named_actions": 3
+  }
 }
