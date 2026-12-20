@@ -50,7 +50,7 @@ The previous experiment measured temporal event spotting. This continuation eval
                   "A separate tracked-interval comparison below measures performance within the completed coverage.\n")
     latex += r"""
 \section{Engineering changes and evaluation protocol}
-The first eight tracking chunks were restored from the previous run. The resumed worker uses all 25 video frames per second, removes redundant keypoint inference when a cached result exists, batches object detection in groups of up to four frames with CUDA-memory fallback, and maintains sequential tracker updates. A bounded CPU producer prepares upcoming clips while the GPU processes the current clip. Per-chunk checkpoint metadata identifies the tracking profile. For the resumed chunks, a conservative shirt-color vote assigns Argentine light kits and French navy kits to named teams when sufficient consistent evidence is available.
+The first eight tracking chunks used the earlier Eagle integration. Subsequent sessions restored completed checkpoints and tracked the remaining chunks. The optimized worker uses all 25 video frames per second, removes redundant keypoint inference when a cached result exists, batches object detection in groups of up to four frames with CUDA-memory fallback, and maintains sequential tracker updates. A bounded CPU producer prepares upcoming clips while the GPU processes the current clip. Per-chunk checkpoint metadata identifies the tracking profile. For newly optimized chunks, a conservative shirt-color vote assigns Argentine light kits and French navy kits to named teams when sufficient consistent evidence is available.
 
 We compare the six shared event labels by one-to-one time matching with a one-second tolerance. For spatial evaluation, StatsBomb 120-by-80 coordinates are scaled to a 105-by-68-metre pitch. Eagle's native coordinate system is normalized using its predicted defending-goal side. Strict start-location error is computed only when a reference location, a predicted location and an orientation are available. An orientation-oracle diagnostic allows either 180-degree orientation and is an optimistic lower bound on position error. The joint metrics require a valid temporal match and location within five or ten metres; the strictest reported joint criterion also requires the correct named team. Missing required fields count as unsuccessful joint matches. Player naming requires a separate identity mechanism; local track IDs measure association coverage.
 \clearpage
@@ -64,6 +64,8 @@ Metric & Full half & Calibrated holdout \\\midrule
         ("Comparable predictions", raw["predictions"], held["predictions"]),
         ("Reference instances", raw["reference_events"], held["reference_events"]),
         ("Temporal matches", raw["matched"], held["matched"]),
+        ("Temporal precision", percent(raw["timing_precision"]), percent(held["timing_precision"])),
+        ("Temporal recall", percent(raw["timing_recall"]), percent(held["timing_recall"])),
         ("Temporal F1", percent(raw["timing_f1"]), percent(held["timing_f1"])),
         ("Matched events with estimated start", raw["spatial_prediction_available"], held["spatial_prediction_available"]),
         ("Strict orientation-evaluable start locations", raw["start_location"]["count"], held["start_location"]["count"]),
@@ -152,7 +154,16 @@ The final column requires a temporal match, a correctly oriented location within
               f"({percent(prefix_held['team_accuracy_conditional'])} conditional accuracy). "
               f"Only {prefix_held['joint_team_location_10m']['matched']} predictions satisfy the strict timing, location and team criterion "
               f"(joint F1 {percent(prefix_held['joint_team_location_10m']['f1'])}). "
+              f"Joint precision is {percent(prefix_held['joint_team_location_10m']['precision'])} and joint recall is "
+              f"{percent(prefix_held['joint_team_location_10m']['recall'])}. "
               "The gap between temporal F1 and the joint score quantifies the limitations of the combined pipeline.\n")
+    if not partial and data["detections"]:
+        count = data["detections"]
+        latex += (f"Across all {count:,} retained detections, estimated pitch location coverage is "
+                  f"{percent(data['actions_with_pitch_location'] / count)}, named team coverage is "
+                  f"{percent(data['actions_with_named_team'] / count)}, and local player track coverage is "
+                  f"{percent(data['actions_with_local_player_track'] / count)}. "
+                  "The T-DEED event times were reused, so the temporal F1 remains the same as the timing-only benchmark.\n")
     latex += r"""
 \subsection{Full-half unadjusted event-by-event class comparison}
 \begin{table}[h!]\centering\small
