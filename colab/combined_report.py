@@ -214,7 +214,7 @@ Class & Pred. & Ref. & Matches & Precision & Recall & F1 \\\midrule
             latex += "The remaining tracking chunks were completed and the full combined evaluation was generated. "
         if session.get("gpu_released"):
             latex += "The GPU was released after the checkpoint bundle was verified on GitHub. "
-        latex += "\n\n"
+        latex = latex.rstrip() + "\n\n"
         latex += r"""The new implementation is in \texttt{colab/optimize\_eagle.py} (lazy keypoint caching and bounded detector batching), \texttt{colab/team\_identity.py} (shirt-color evidence), \texttt{colab/pipelined\_report.py} (prefetch and team annotation), \texttt{colab/checkpoint\_monitor.py} (verified transfer and GPU release), \texttt{colab/combined\_eval.py} (joint metrics), and \texttt{colab/finish\_combined.py} (automated evaluation and publication). The original T-DEED timings and earlier tracking checkpoints were retained.\par
 """
     token_path = folder / "token_usage_snapshot.json"
