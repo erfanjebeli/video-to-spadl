@@ -6,7 +6,7 @@
     "start": 78600,
     "stop": 78864
   },
-  "tracking_status": "pending",
+  "tracking_status": "ok",
   "tracking_error": null,
   "rows": [
     {
@@ -141,5 +141,138 @@
       "operator_note": null,
       "event_source": "model"
     }
-  ]
+  ],
+  "tracking_profile": "full-frame Eagle, lazy keypoint cache, adaptive batched object detection",
+  "team_identification": {
+    "method": "match-specific light Argentina / navy France torso color consensus",
+    "named_tracks": {
+      "2": "France",
+      "4": "France",
+      "15": "France",
+      "16": "France",
+      "10": "France",
+      "19": "France",
+      "0": "France",
+      "22": "France",
+      "25": "France",
+      "26": "France",
+      "27": "Argentina",
+      "28": "Argentina",
+      "31": "France",
+      "33": "Argentina",
+      "36": "Argentina",
+      "30": "Argentina",
+      "29": "Argentina",
+      "38": "France",
+      "43": "Argentina",
+      "44": "Argentina",
+      "40": "France",
+      "50": "Argentina"
+    },
+    "cluster_names": {
+      "1": "France",
+      "0": "Argentina"
+    },
+    "track_votes": {
+      "2": {
+        "France": 10
+      },
+      "4": {
+        "France": 4
+      },
+      "14": {
+        "Argentina": 1
+      },
+      "15": {
+        "France": 10
+      },
+      "16": {
+        "France": 4
+      },
+      "6": {
+        "France": 2
+      },
+      "13": {
+        "France": 2
+      },
+      "10": {
+        "France": 8
+      },
+      "17": {
+        "France": 1
+      },
+      "19": {
+        "France": 7
+      },
+      "0": {
+        "France": 4
+      },
+      "1": {
+        "France": 2
+      },
+      "22": {
+        "France": 3
+      },
+      "25": {
+        "France": 5
+      },
+      "26": {
+        "France": 9
+      },
+      "27": {
+        "Argentina": 10
+      },
+      "28": {
+        "Argentina": 8
+      },
+      "31": {
+        "France": 10
+      },
+      "33": {
+        "Argentina": 5
+      },
+      "36": {
+        "Argentina": 5
+      },
+      "35": {
+        "France": 1
+      },
+      "39": {
+        "France": 3,
+        "Argentina": 2
+      },
+      "30": {
+        "Argentina": 3
+      },
+      "29": {
+        "Argentina": 5
+      },
+      "38": {
+        "France": 4
+      },
+      "43": {
+        "Argentina": 4
+      },
+      "44": {
+        "Argentina": 6
+      },
+      "45": {
+        "Argentina": 1,
+        "France": 1
+      },
+      "40": {
+        "France": 4
+      },
+      "48": {
+        "Argentina": 1
+      },
+      "50": {
+        "Argentina": 3
+      },
+      "49": {
+        "Argentina": 2
+      }
+    },
+    "named_actions": 0
+  }
 }
