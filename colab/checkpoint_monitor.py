@@ -51,6 +51,13 @@ def monitor_relay(report_process, report_dir, report_log, game_id, period, repos
     last_state, payload = None, None
     while True:
         exit_code = report_process.poll()
+        if not list(report_dir.glob("checkpoints/*/run_config.json")):
+            if exit_code is not None:
+                print(f"Report exited before creating a run configuration ({exit_code}); releasing GPU.", flush=True)
+                runtime.unassign()
+                return
+            time.sleep(2)
+            continue
         files, state = checkpoint_snapshot(report_dir, game_id, period)
         clear_output(wait=True)
         print(f"{sum('chunk-' in name for name in files)} checkpoints; worker exit code {exit_code}", flush=True)
