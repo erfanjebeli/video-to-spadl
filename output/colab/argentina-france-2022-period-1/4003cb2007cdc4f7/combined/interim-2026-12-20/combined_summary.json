@@ -1,0 +1,275 @@
+{
+  "analyzed_seconds": 3154.56,
+  "tracked_prefix_seconds": 2385.0,
+  "detections": 1045,
+  "chunks": 71,
+  "tracking_status_counts": {
+    "ok": 52,
+    "pending": 18,
+    "no_detections": 1
+  },
+  "actions_with_pitch_location": 279,
+  "actions_with_named_team": 160,
+  "actions_with_local_player_track": 221,
+  "evaluation": {
+    "raw_full": {
+      "clock_offset_seconds": 0.0,
+      "start_seconds": 0,
+      "tolerance_seconds": 1.0,
+      "predictions": 587,
+      "reference_events": 523,
+      "matched": 185,
+      "timing_precision": 0.3151618398637138,
+      "timing_recall": 0.35372848948374763,
+      "timing_f1": 0.3333333333333333,
+      "spatial_reference_available": 185,
+      "spatial_prediction_available": 61,
+      "start_location": {
+        "count": 15,
+        "mean_m": 28.40175130162638,
+        "median_m": 25.636122586108836,
+        "rmse_m": 35.705266354092174
+      },
+      "end_location": {
+        "count": 5,
+        "mean_m": 19.02170948202437,
+        "median_m": 16.911309270721766,
+        "rmse_m": 24.2826015647006
+      },
+      "orientation_oracle_start_location": {
+        "count": 61,
+        "mean_m": 13.158991224888505,
+        "median_m": 11.816865330958118,
+        "rmse_m": 14.79864431858651
+      },
+      "orientation_oracle_on_strict_pairs": {
+        "count": 15,
+        "mean_m": 13.427998858732735,
+        "median_m": 10.829382484703366,
+        "rmse_m": 15.924505604570586
+      },
+      "orientation_oracle_within_10m": 22,
+      "orientation_rescued_within_10m": 4,
+      "team_evaluable": 37,
+      "team_correct": 28,
+      "team_accuracy_conditional": 0.7567567567567568,
+      "player_evaluable": 0,
+      "player_correct": 0,
+      "player_accuracy_conditional": null,
+      "joint_location_5m": {
+        "matched": 1,
+        "precision": 0.0017035775127768314,
+        "recall": 0.0019120458891013384,
+        "f1": 0.0018018018018018018
+      },
+      "joint_location_10m": {
+        "matched": 2,
+        "precision": 0.0034071550255536627,
+        "recall": 0.0038240917782026767,
+        "f1": 0.0036036036036036037
+      },
+      "joint_team_location_10m": {
+        "matched": 1,
+        "precision": 0.0017035775127768314,
+        "recall": 0.0019120458891013384,
+        "f1": 0.0018018018018018018
+      },
+      "end_seconds": 3154.56
+    },
+    "calibrated_holdout": {
+      "clock_offset_seconds": 1.5,
+      "start_seconds": 605,
+      "tolerance_seconds": 1.0,
+      "predictions": 466,
+      "reference_events": 421,
+      "matched": 309,
+      "timing_precision": 0.6630901287553648,
+      "timing_recall": 0.7339667458432304,
+      "timing_f1": 0.6967305524239008,
+      "spatial_reference_available": 309,
+      "spatial_prediction_available": 100,
+      "start_location": {
+        "count": 27,
+        "mean_m": 32.310233753257165,
+        "median_m": 23.35609195156587,
+        "rmse_m": 44.06891553504789
+      },
+      "end_location": {
+        "count": 7,
+        "mean_m": 37.70987537262405,
+        "median_m": 12.097144291112675,
+        "rmse_m": 54.538659216258175
+      },
+      "orientation_oracle_start_location": {
+        "count": 100,
+        "mean_m": 5.895438961038504,
+        "median_m": 3.835762684474544,
+        "rmse_m": 8.613394826518753
+      },
+      "orientation_oracle_on_strict_pairs": {
+        "count": 27,
+        "mean_m": 6.229165877000391,
+        "median_m": 3.336469878479348,
+        "rmse_m": 10.365281336072163
+      },
+      "orientation_oracle_within_10m": 85,
+      "orientation_rescued_within_10m": 12,
+      "team_evaluable": 70,
+      "team_correct": 55,
+      "team_accuracy_conditional": 0.7857142857142857,
+      "player_evaluable": 0,
+      "player_correct": 0,
+      "player_accuracy_conditional": null,
+      "joint_location_5m": {
+        "matched": 10,
+        "precision": 0.02145922746781116,
+        "recall": 0.023752969121140142,
+        "f1": 0.02254791431792559
+      },
+      "joint_location_10m": {
+        "matched": 12,
+        "precision": 0.02575107296137339,
+        "recall": 0.028503562945368172,
+        "f1": 0.02705749718151071
+      },
+      "joint_team_location_10m": {
+        "matched": 7,
+        "precision": 0.015021459227467811,
+        "recall": 0.0166270783847981,
+        "f1": 0.015783540022547914
+      },
+      "end_seconds": 3154.56
+    },
+    "tracked_prefix_raw": {
+      "clock_offset_seconds": 0.0,
+      "start_seconds": 0,
+      "tolerance_seconds": 1.0,
+      "predictions": 465,
+      "reference_events": 413,
+      "matched": 154,
+      "timing_precision": 0.3311827956989247,
+      "timing_recall": 0.3728813559322034,
+      "timing_f1": 0.35079726651480636,
+      "spatial_reference_available": 154,
+      "spatial_prediction_available": 61,
+      "start_location": {
+        "count": 15,
+        "mean_m": 28.40175130162638,
+        "median_m": 25.636122586108836,
+        "rmse_m": 35.705266354092174
+      },
+      "end_location": {
+        "count": 5,
+        "mean_m": 19.02170948202437,
+        "median_m": 16.911309270721766,
+        "rmse_m": 24.2826015647006
+      },
+      "orientation_oracle_start_location": {
+        "count": 61,
+        "mean_m": 13.158991224888505,
+        "median_m": 11.816865330958118,
+        "rmse_m": 14.79864431858651
+      },
+      "orientation_oracle_on_strict_pairs": {
+        "count": 15,
+        "mean_m": 13.427998858732735,
+        "median_m": 10.829382484703366,
+        "rmse_m": 15.924505604570586
+      },
+      "orientation_oracle_within_10m": 22,
+      "orientation_rescued_within_10m": 4,
+      "team_evaluable": 37,
+      "team_correct": 28,
+      "team_accuracy_conditional": 0.7567567567567568,
+      "player_evaluable": 0,
+      "player_correct": 0,
+      "player_accuracy_conditional": null,
+      "joint_location_5m": {
+        "matched": 1,
+        "precision": 0.002150537634408602,
+        "recall": 0.002421307506053269,
+        "f1": 0.002277904328018223
+      },
+      "joint_location_10m": {
+        "matched": 2,
+        "precision": 0.004301075268817204,
+        "recall": 0.004842615012106538,
+        "f1": 0.004555808656036446
+      },
+      "joint_team_location_10m": {
+        "matched": 1,
+        "precision": 0.002150537634408602,
+        "recall": 0.002421307506053269,
+        "f1": 0.002277904328018223
+      },
+      "end_seconds": 2385.0
+    },
+    "tracked_prefix_holdout": {
+      "clock_offset_seconds": 1.5,
+      "start_seconds": 605,
+      "tolerance_seconds": 1.0,
+      "predictions": 344,
+      "reference_events": 312,
+      "matched": 232,
+      "timing_precision": 0.6744186046511628,
+      "timing_recall": 0.7435897435897436,
+      "timing_f1": 0.7073170731707317,
+      "spatial_reference_available": 232,
+      "spatial_prediction_available": 100,
+      "start_location": {
+        "count": 27,
+        "mean_m": 32.310233753257165,
+        "median_m": 23.35609195156587,
+        "rmse_m": 44.06891553504789
+      },
+      "end_location": {
+        "count": 7,
+        "mean_m": 37.70987537262405,
+        "median_m": 12.097144291112675,
+        "rmse_m": 54.538659216258175
+      },
+      "orientation_oracle_start_location": {
+        "count": 100,
+        "mean_m": 5.895438961038504,
+        "median_m": 3.835762684474544,
+        "rmse_m": 8.613394826518753
+      },
+      "orientation_oracle_on_strict_pairs": {
+        "count": 27,
+        "mean_m": 6.229165877000391,
+        "median_m": 3.336469878479348,
+        "rmse_m": 10.365281336072163
+      },
+      "orientation_oracle_within_10m": 85,
+      "orientation_rescued_within_10m": 12,
+      "team_evaluable": 70,
+      "team_correct": 55,
+      "team_accuracy_conditional": 0.7857142857142857,
+      "player_evaluable": 0,
+      "player_correct": 0,
+      "player_accuracy_conditional": null,
+      "joint_location_5m": {
+        "matched": 10,
+        "precision": 0.029069767441860465,
+        "recall": 0.03205128205128205,
+        "f1": 0.03048780487804878
+      },
+      "joint_location_10m": {
+        "matched": 12,
+        "precision": 0.03488372093023256,
+        "recall": 0.038461538461538464,
+        "f1": 0.036585365853658534
+      },
+      "joint_team_location_10m": {
+        "matched": 7,
+        "precision": 0.020348837209302327,
+        "recall": 0.022435897435897436,
+        "f1": 0.021341463414634148
+      },
+      "end_seconds": 2385.0
+    }
+  },
+  "orientation": "Eagle native axes converted using predicted defending goal side; 180-degree oracle reported separately",
+  "team_identity": "match-specific independent shirt-color heuristic; older checkpoints may lack named teams",
+  "player_identity": "named identity unavailable unless explicitly present in the action; local IDs are not names"
+}

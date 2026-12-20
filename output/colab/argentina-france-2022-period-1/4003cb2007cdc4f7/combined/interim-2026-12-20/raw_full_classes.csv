@@ -1,0 +1,7 @@
+label,predictions,reference_events,matched,extra_detections,missed_reference,precision,recall,f1,mean_absolute_time_error_seconds,location_evaluable,location_mean_error_m,team_evaluable,team_correct,joint_location_10m,joint_team_location_10m
+PASS,517,465,183,334,282,0.3539651837524178,0.3935483870967742,0.3727087576374745,0.4843770491803278,15,28.40175130162638,37,28,2,1
+CROSS,7,7,0,7,7,0.0,0.0,0.0,,0,,0,0,0,0
+THROW IN,43,20,2,41,18,0.046511627906976744,0.1,0.06349206349206349,0.429,0,,0,0,0,0
+FREE KICK,4,23,0,4,23,0.0,0.0,0.0,,0,,0,0,0,0
+SHOT,12,6,0,12,6,0.0,0.0,0.0,,0,,0,0,0,0
+GOAL,4,2,0,4,2,0.0,0.0,0.0,,0,,0,0,0,0
