@@ -7,7 +7,6 @@ import time
 from pathlib import Path
 
 from colab.combined_eval import evaluate
-from colab.combined_report import make_report
 
 
 def finalize(checkout, run, reference, interval=30):
@@ -34,7 +33,6 @@ def finalize(checkout, run, reference, interval=30):
                     pass
         time.sleep(interval)
     evaluate(base / "checkpoints", reference, output)
-    make_report(output)
     git("add", "--", str(output.relative_to(checkout)))
     git("diff", "--cached", "--check")
     if git("diff", "--cached", "--name-only", capture_output=True, text=True).stdout.strip():
@@ -42,7 +40,7 @@ def finalize(checkout, run, reference, interval=30):
     for _ in range(6):
         try:
             git("-c", "credential.helper=!gh auth git-credential", "push", "origin", "colab-results")
-            print("Combined benchmark, workbook and LaTeX report published.", flush=True)
+            print("Combined benchmark data and workbook published.", flush=True)
             return
         except subprocess.CalledProcessError:
             time.sleep(30)
