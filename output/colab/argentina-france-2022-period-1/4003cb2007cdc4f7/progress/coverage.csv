@@ -43,7 +43,7 @@ chunk_id,start_seconds,stop_seconds,owned_detections,tracking_status,tracking_er
 42,1845.0,1890.0,22,ok,
 43,1890.0,1935.0,16,ok,
 44,1935.0,1980.0,19,ok,
-45,1980.0,2025.0,26,pending,
+45,1980.0,2025.0,26,ok,
 46,2025.0,2070.0,28,pending,
 47,2070.0,2115.0,23,pending,
 48,2115.0,2160.0,10,pending,
