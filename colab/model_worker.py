@@ -146,9 +146,31 @@ def run_tracking(video, output, fps, real_frames):
         (output / f"{name}.json").write_text(json.dumps(payload, default=float), encoding="utf-8")
 
 
+def run_stock(video, output, fps, real_frames):
+    from eagle.models import CoordinateModel
+    from eagle.processor import Processor
+    from eagle.utils.io import read_video
+
+    frames, rate = read_video(str(video), fps)
+    del frames[real_frames:]
+    if rate != fps or len(frames) != real_frames:
+        raise ValueError("Unexpected frame count or FPS")
+    coords = CoordinateModel().get_coordinates(frames, fps, num_homography=1, num_keypoint_detection=3)
+    processor = Processor(coords, frames, fps, filter_ball_detections=False)
+    data, teams = processor.process_data(smooth=False)
+    records = [{} for _ in frames]
+    formatted = json.loads(processor.format_data(data).to_json(orient="records"))
+    for index, record in zip(data.index, formatted, strict=True):
+        records[index] = record
+    output.mkdir(parents=True, exist_ok=True)
+    for name, payload in (("processed_data", records), ("raw_coordinates", coords),
+                          ("metadata", {"fps": fps, "team_mapping": teams})):
+        (output / f"{name}.json").write_text(json.dumps(payload, default=float), encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["spot", "track"])
+    parser.add_argument("mode", choices=["spot", "track", "stock"])
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--video", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
@@ -162,6 +184,8 @@ def main():
     sys.path.insert(0, str(Path.cwd()))
     if args.mode == "spot":
         run_spotting(video, output, args.threshold, args.batch_size)
+    elif args.mode == "stock":
+        run_stock(video, output, args.fps, args.real_frames)
     else:
         run_tracking(video, output, args.fps, args.real_frames)
 

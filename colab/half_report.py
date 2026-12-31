@@ -148,7 +148,7 @@ def process_chunk(args, chunk, video, scratch, checkpoints, total_frames, github
             empty_tracking(track_dir, real_frames)
         else:
             try:
-                worker("track", args.eagle, clip, track_dir, checkpoints / f"{name}-track.log",
+                worker(getattr(args, "tracking_mode", "track"), args.eagle, clip, track_dir, checkpoints / f"{name}-track.log",
                        "--fps", FPS, "--real-frames", real_frames)
             except RuntimeError as error:
                 tracking_status, message = "failed", str(error)

@@ -76,18 +76,19 @@ def setup(args):
 
     args.root.mkdir(parents=True, exist_ok=True)
     args.cache.mkdir(parents=True, exist_ok=True)
-    tdeed = args.root / "T-DEED"
-    checkout(TDEED_REPO, TDEED_REV, tdeed)
-    source = args.cache / "tdeed-SoccerNetBall_challenge1.pt"
-    download(TDEED_DRIVE_ID, source)
-    with source.open("rb") as handle:
-        if hashlib.file_digest(handle, "sha256").hexdigest() != TDEED_SHA256:
-            raise ValueError(f"Unexpected T-DEED checkpoint contents at {source}")
-    copy_weights(source, tdeed / CHECKPOINT)
-    subprocess.run([sys.executable, "-c", "import inference; import cv2; import torch; "
-                    "print('T-DEED imports ready on', torch.cuda.get_device_name(0))"], cwd=tdeed, check=True)
-    if args.spot_only:
-        return
+    if not args.eagle_only:
+        tdeed = args.root / "T-DEED"
+        checkout(TDEED_REPO, TDEED_REV, tdeed)
+        source = args.cache / "tdeed-SoccerNetBall_challenge1.pt"
+        download(TDEED_DRIVE_ID, source)
+        with source.open("rb") as handle:
+            if hashlib.file_digest(handle, "sha256").hexdigest() != TDEED_SHA256:
+                raise ValueError(f"Unexpected T-DEED checkpoint contents at {source}")
+        copy_weights(source, tdeed / CHECKPOINT)
+        subprocess.run([sys.executable, "-c", "import inference; import cv2; import torch; "
+                        "print('T-DEED imports ready on', torch.cuda.get_device_name(0))"], cwd=tdeed, check=True)
+        if args.spot_only:
+            return
 
     eagle = args.root / "Eagle"
     checkout(EAGLE_REPO, EAGLE_REV, eagle)
@@ -112,4 +113,5 @@ if __name__ == "__main__":
     parser.add_argument("--root", type=Path, default=Path("/content/video-models"))
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--spot-only", action="store_true")
+    parser.add_argument("--eagle-only", action="store_true")
     setup(parser.parse_args())
